@@ -1,0 +1,89 @@
+import unittest
+
+from gir import analyze, guac, sbom
+
+
+def comp(purl, ref=None):
+    return {"bom-ref": ref or purl + "?package-id=x", "purl": purl, "name": purl.rsplit("/", 1)[1].split("@")[0]}
+
+
+class AnchorTest(unittest.TestCase):
+    def test_root_becomes_metadata_component_and_first_entry(self):
+        a, b = comp("pkg:npm/a@1.0.0"), comp("pkg:npm/b@1.0.0")
+        bom = {
+            "metadata": {"component": {"name": "/tmp/workspace"}},
+            "components": [b, a],
+            "dependencies": [{"ref": b["bom-ref"], "dependsOn": []}, {"ref": a["bom-ref"], "dependsOn": [b["bom-ref"]]}],
+        }
+        out = sbom.anchor(bom, "pkg:npm/a@1.0.0")
+        self.assertEqual(out["metadata"]["component"]["purl"], "pkg:npm/a@1.0.0")
+        self.assertEqual(out["dependencies"][0]["ref"], a["bom-ref"])
+
+    def test_missing_root_raises(self):
+        with self.assertRaises(ValueError):
+            sbom.anchor({"components": [comp("pkg:npm/b@1.0.0")]}, "pkg:npm/a@1.0.0")
+
+
+class GoEdgesTest(unittest.TestCase):
+    def test_edges_use_selected_versions_only(self):
+        cobra, pflag, old = (comp("pkg:golang/github.com/spf13/cobra@v1.9.1"),
+                             comp("pkg:golang/github.com/spf13/pflag@v1.0.6"),
+                             comp("pkg:golang/github.com/old/dep@v0.1.0"))
+        bom = {"components": [cobra, pflag, old]}
+        graph = "\n".join([
+            "example.com/root github.com/spf13/cobra@v1.9.1",
+            "github.com/spf13/cobra@v1.9.1 github.com/spf13/pflag@v1.0.5",  # MVS picked v1.0.6
+            "github.com/spf13/cobra@v1.8.0 github.com/old/dep@v0.1.0",      # unselected cobra version
+        ])
+        selected = {"github.com/spf13/cobra": "v1.9.1", "github.com/spf13/pflag": "v1.0.6",
+                    "github.com/old/dep": "v0.1.0"}
+        out = sbom.add_go_edges(bom, graph, selected)
+        self.assertEqual(out["dependencies"], [{"ref": cobra["bom-ref"], "dependsOn": [pflag["bom-ref"]]}])
+
+
+class TreeTest(unittest.TestCase):
+    def test_depth_is_shortest_path_and_scoped_to_origin(self):
+        edges = [
+            {"origin": "a.json", "from": "r", "to": "x", "type": "DIRECT"},
+            {"origin": "a.json", "from": "x", "to": "y", "type": "DIRECT"},
+            {"origin": "a.json", "from": "r", "to": "y", "type": "DIRECT"},
+            {"origin": "a.json", "from": "r", "to": "z", "type": "INDIRECT"},
+            {"origin": "b.json", "from": "y", "to": "leak", "type": "DIRECT"},
+        ]
+        self.assertEqual(analyze.tree(edges, "a.json", "r"), {"r": 0, "x": 1, "y": 1})
+
+
+class AliasTest(unittest.TestCase):
+    def test_aliases_merge_across_ids(self):
+        aliases = {"GHSA-1": ["CVE-1", "GHSA-1"], "PYSEC-1": ["CVE-1", "PYSEC-1"], "GHSA-2": ["GHSA-2"]}
+        self.assertEqual(analyze.alias_groups(["GHSA-1", "PYSEC-1", "GHSA-2"], aliases), 2)
+
+
+class StatusTest(unittest.TestCase):
+    def view(self):
+        snap = {"sources": {"pkg:npm/low": "gh/low", "pkg:npm/ok@1": "gh/ok", "pkg:npm/vuln@1": "gh/ok"}}
+        cards = {"gh/low": {"score": 3.0}, "gh/ok": {"score": 8.0}}
+        vulns = {"pkg:npm/vuln@1": ["GHSA-1"], "pkg:npm/ok@1": []}
+        return analyze.View(snap, cards, vulns, {})
+
+    def test_status(self):
+        v = self.view()
+        self.assertEqual(v.status("pkg:npm/low@2"), "weak")      # name-level source link
+        self.assertEqual(v.status("pkg:npm/vuln@1"), "weak")     # good score, but an advisory
+        self.assertEqual(v.status("pkg:npm/ok@1"), "ok")
+        self.assertEqual(v.status("pkg:npm/nolink@1"), "unknown")
+
+
+class PurlTest(unittest.TestCase):
+    def test_purl_key(self):
+        self.assertEqual(guac.purl_key("pkg:npm/%40types/node@1.0.0?package-id=1"), "pkg:npm/@types/node@1.0.0")
+        self.assertEqual(guac.purl_key("pkg:pypi/Typing_Extensions@4.0"), "pkg:pypi/typing-extensions@4.0")
+
+    def test_package_purl_name_level(self):
+        node = {"type": "npm", "namespaces": [{"namespace": "", "names": [{"name": "debug", "versions": []}]}]}
+        self.assertIsNone(guac.package_purl(node))
+        self.assertEqual(guac.package_purl(node, allow_name=True), "pkg:npm/debug")
+
+
+if __name__ == "__main__":
+    unittest.main()

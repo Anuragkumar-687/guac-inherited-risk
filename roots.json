@@ -1,0 +1,20 @@
+{
+  "npm": [
+    {"name": "express"}, {"name": "axios"}, {"name": "eslint"}, {"name": "webpack"},
+    {"name": "mocha"}, {"name": "jsonwebtoken"}, {"name": "socket.io"}, {"name": "winston"}
+  ],
+  "pypi": [
+    {"name": "flask"}, {"name": "requests"}, {"name": "django"}, {"name": "fastapi"},
+    {"name": "httpx"}, {"name": "pytest"}, {"name": "sqlalchemy"}, {"name": "celery"}
+  ],
+  "go": [
+    {"name": "github.com/spf13/cobra"},
+    {"name": "github.com/gin-gonic/gin"},
+    {"name": "github.com/prometheus/client_golang", "import": "github.com/prometheus/client_golang/prometheus"},
+    {"name": "google.golang.org/grpc"},
+    {"name": "github.com/sirupsen/logrus"},
+    {"name": "github.com/stretchr/testify", "import": "github.com/stretchr/testify/assert"},
+    {"name": "go.uber.org/zap"},
+    {"name": "github.com/redis/go-redis/v9"}
+  ]
+}

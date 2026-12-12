@@ -1,0 +1,239 @@
+"""Answer the study's three questions from the GUAC export, then check them against the direct APIs.
+
+Definitions (kept in one place so they are easy to argue with):
+
+* A dependency is *weak* if its repository's aggregate Scorecard is below WEAK,
+  or its exact version has at least one OSV advisory (aliases counted once).
+* It is *unknown* if it is not weak and we have no Scorecard for it. Unknowns are
+  reported next to the results, never folded into "not weak".
+* A root is *well-scored* if its own repository scores at least WELL.
+* A Scorecard check *fails* when it scores 0-4; -1 (not applicable or
+  inconclusive) is excluded from the denominator and reported separately.
+"""
+
+from __future__ import annotations
+
+from collections import Counter, defaultdict, deque
+from datetime import date
+from statistics import median
+
+WEAK = 5.0
+WELL = 7.0
+
+
+def ecosystem_of(purl: str) -> str:
+    return {"npm": "npm", "pypi": "pypi", "golang": "go"}[purl[4:].split("/", 1)[0]]
+
+
+def package_name(purl: str) -> str:
+    return purl.rsplit("@", 1)[0]
+
+
+def tree(edges: list[dict], origin: str, root: str) -> dict[str, int]:
+    """Shortest depth of every package reachable from root, using only this SBOM's declared edges."""
+    adj = defaultdict(set)
+    for e in edges:
+        if e["origin"] == origin and e["type"] == "DIRECT":
+            adj[e["from"]].add(e["to"])
+    depth = {root: 0}
+    queue = deque([root])
+    while queue:
+        node = queue.popleft()
+        for nxt in sorted(adj[node]):
+            if nxt not in depth:
+                depth[nxt] = depth[node] + 1
+                queue.append(nxt)
+    return depth
+
+
+def alias_groups(ids: list[str], aliases: dict[str, list[str]]) -> int:
+    """Number of distinct vulnerabilities once OSV aliases (GHSA/PYSEC/CVE...) are merged."""
+    parent: dict[str, str] = {}
+
+    def find(x: str) -> str:
+        parent.setdefault(x, x)
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    for vid in ids:
+        find(vid)
+        for other in aliases.get(vid, []):
+            parent[find(other)] = find(vid)
+    return len({find(v) for v in ids})
+
+
+class View:
+    """Scorecards and vulnerabilities from one source ("guac" or "direct") over the same graph."""
+
+    def __init__(self, snapshot: dict, cards: dict, vulns: dict, aliases: dict):
+        self.sources = snapshot["sources"]
+        self.cards = {k: v for k, v in cards.items() if v}
+        self.vulns = vulns
+        self.aliases = aliases
+
+    def repo(self, purl: str) -> str | None:
+        """Source repo for a package version, falling back to the name-level link."""
+        return self.sources.get(purl) or self.sources.get(package_name(purl))
+
+    def card(self, purl: str) -> dict | None:
+        repo = self.repo(purl)
+        return self.cards.get(repo) if repo else None
+
+    def vuln_count(self, purl: str) -> int | None:
+        ids = self.vulns.get(purl)
+        return None if ids is None else alias_groups(ids, self.aliases)
+
+    def status(self, purl: str) -> str:
+        card = self.card(purl)
+        if (self.vuln_count(purl) or 0) > 0 or (card and card["score"] < WEAK):
+            return "weak"
+        return "ok" if card else "unknown"
+
+
+def q1_checks(packages_by_eco: dict[str, set[str]], view: View) -> dict:
+    out = {}
+    for eco, purls in sorted(packages_by_eco.items()):
+        repos = {view.repo(p) for p in purls} & set(view.cards)
+        stats: dict[str, Counter] = defaultdict(Counter)
+        for repo in repos:
+            for check, score in view.cards[repo]["checks"].items():
+                stats[check]["na" if score < 0 else ("fail" if score < 5 else "pass")] += 1
+        rows = []
+        for check, c in stats.items():
+            scored = c["fail"] + c["pass"]
+            rows.append({
+                "check": check,
+                "repos": len(repos),
+                "scored": scored,
+                "fail": c["fail"],
+                "fail_rate": round(c["fail"] / scored, 3) if scored else None,
+                "na": c["na"],
+            })
+        rows.sort(key=lambda r: (-(r["fail_rate"] or 0), r["check"]))
+        out[eco] = rows
+    return out
+
+
+def q2_roots(roots: list[dict], trees: dict[str, dict[str, int]], view: View) -> list[dict]:
+    rows = []
+    for r in roots:
+        depth = trees[r["purl"]]
+        deps = [p for p in depth if p != r["purl"]]
+        status = {p: view.status(p) for p in deps}
+        weak = [p for p in deps if status[p] == "weak"]
+        card = view.card(r["purl"])
+        rows.append({
+            "root": r["purl"],
+            "ecosystem": r["ecosystem"],
+            "root_score": card["score"] if card else None,
+            "well_scored": bool(card and card["score"] >= WELL),
+            "deps": len(deps),
+            "weak": len(weak),
+            "vulnerable": sum(1 for p in deps if (view.vuln_count(p) or 0) > 0),
+            "unknown": sum(1 for p in deps if status[p] == "unknown"),
+            "shallowest_weak": min((depth[p] for p in weak), default=None),
+        })
+    return rows
+
+
+def q3_shared(roots: list[dict], trees: dict[str, dict[str, int]], view: View, top: int = 15) -> list[dict]:
+    users: dict[str, set[str]] = defaultdict(set)
+    reason: dict[str, str] = {}
+    for r in roots:
+        for p in trees[r["purl"]]:
+            if p != r["purl"] and view.status(p) == "weak":
+                name = package_name(p)
+                users[name].add(r["purl"])
+                card = view.card(p)
+                if (view.vuln_count(p) or 0) > 0:
+                    reason[name] = "osv"
+                elif name not in reason:
+                    reason[name] = f"scorecard {card['score']}" if card else "?"
+    ranked = sorted(users.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:top]
+    return [{"package": n, "roots": len(rs), "reason": reason[n]} for n, rs in ranked]
+
+
+def days_between(a: str, b: str) -> int:
+    return (date.fromisoformat(b) - date.fromisoformat(a)).days
+
+
+def crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edges) -> dict:
+    repos = sorted(set(snapshot["sources"].values()))
+    g, d = guac_view.cards, direct_view.cards
+    both = [r for r in repos if r in g and r in d]
+    lag = [days_between(g[r]["date"], d[r]["date"]) for r in both]
+    delta = [abs(d[r]["score"] - g[r]["score"]) for r in both]
+    flips = [r for r in both if (g[r]["score"] < WEAK) != (d[r]["score"] < WEAK)]
+
+    all_pkgs = sorted({p for t in trees.values() for p in t})
+    queryable = [p for p in all_pkgs if not p.startswith("pkg:golang/stdlib")]
+    no_guac_vuln_node = [p for p in queryable if p not in snapshot["vulns"]]
+    osv_disagree = [
+        p for p in queryable
+        if p in snapshot["vulns"]
+        and (guac_view.vuln_count(p) or 0) != (direct_view.vuln_count(p) or 0)
+    ]
+    raw_vs_dedup = sum(len(snapshot["vulns"].get(p, [])) for p in queryable), sum(
+        guac_view.vuln_count(p) or 0 for p in queryable
+    )
+
+    q2_g = {r["root"]: r for r in q2_roots(roots, trees, guac_view)}
+    q2_d = {r["root"]: r for r in q2_roots(roots, trees, direct_view)}
+    q2_changes = [
+        {"root": k, "guac_weak": q2_g[k]["weak"], "direct_weak": q2_d[k]["weak"],
+         "guac_well": q2_g[k]["well_scored"], "direct_well": q2_d[k]["well_scored"]}
+        for k in q2_g
+        if (q2_g[k]["weak"] > 0) != (q2_d[k]["weak"] > 0) or q2_g[k]["well_scored"] != q2_d[k]["well_scored"]
+    ]
+
+    guac_direct_edges = Counter(e["origin"] for e in snapshot["edges"] if e["type"] == "DIRECT")
+    edge_gaps = {o: {"sbom": n, "guac": guac_direct_edges.get(o, 0)} for o, n in sbom_edges.items()
+                 if guac_direct_edges.get(o, 0) != n}
+
+    packages_without_source = [p for p in queryable if not guac_view.repo(p)]
+    return {
+        "repos_mapped": len(repos),
+        "packages": len(queryable),
+        "packages_without_source": len(packages_without_source),
+        "packages_without_source_by_eco": dict(Counter(ecosystem_of(p) for p in packages_without_source)),
+        "scorecard_coverage": {
+            "both": len(both),
+            "guac_only": sum(1 for r in repos if r in g and r not in d),
+            "api_only": sum(1 for r in repos if r in d and r not in g),
+            "neither": sum(1 for r in repos if r not in g and r not in d),
+        },
+        "guac_scorecard_age_days_median": median(days_between(g[r]["date"], date.today().isoformat()) for r in g) if g else None,
+        "api_scorecard_age_days_median": median(days_between(d[r]["date"], date.today().isoformat()) for r in d) if d else None,
+        "api_newer_by_days": {"median": median(lag) if lag else None, "max": max(lag) if lag else None,
+                              "over_30": sum(1 for x in lag if x > 30)},
+        "score_abs_delta": {"median": round(median(delta), 2) if delta else None,
+                            "at_least_1": sum(1 for x in delta if x >= 1)},
+        "weak_flips": [{"repo": r, "guac": g[r]["score"], "api": d[r]["score"]} for r in flips],
+        "osv": {"packages_with_no_guac_vuln_node": len(no_guac_vuln_node),
+                "packages_count_disagrees": osv_disagree,
+                "guac_raw_ids_vs_distinct": raw_vs_dedup},
+        "q2_changes": q2_changes,
+        "edge_gaps": edge_gaps,
+    }
+
+
+def analyze(roots: list[dict], snapshot: dict, direct: dict, sbom_edges: dict[str, int]) -> dict:
+    trees = {r["purl"]: tree(snapshot["edges"], r["origin"], r["purl"]) for r in roots}
+    guac_view = View(snapshot, snapshot["scorecards"], snapshot["vulns"], direct["aliases"])
+    direct_view = View(snapshot, direct["scorecards"], direct["vulns"], direct["aliases"])
+
+    by_eco: dict[str, set[str]] = defaultdict(set)
+    for r in roots:
+        by_eco[r["ecosystem"]].update(trees[r["purl"]])
+
+    return {
+        "definitions": {"weak_below": WEAK, "well_scored_at_least": WELL, "check_fail_below": 5},
+        "roots": len(roots),
+        "q1_checks_guac": q1_checks(by_eco, guac_view),
+        "q1_checks_api": q1_checks(by_eco, direct_view),
+        "q2_guac": q2_roots(roots, trees, guac_view),
+        "q3_guac": q3_shared(roots, trees, guac_view),
+        "crosscheck": crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edges),
+    }
