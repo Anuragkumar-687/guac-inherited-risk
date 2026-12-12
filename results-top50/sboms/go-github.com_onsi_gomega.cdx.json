@@ -1,0 +1,240 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:fb1eab03-3a34-453f-bfb8-51f96fcae1f9",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:53:37+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/onsi/gomega@v1.45.0?package-id=f9e2ba7e7d2be740",
+   "type": "library",
+   "name": "github.com/onsi/gomega",
+   "version": "v1.45.0",
+   "cpe": "cpe:2.3:a:onsi:gomega:v1.45.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/onsi/gomega@v1.45.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/google/go-cmp@v0.7.0?package-id=473d0adb4b419c7e",
+   "type": "library",
+   "name": "github.com/google/go-cmp",
+   "version": "v0.7.0",
+   "cpe": "cpe:2.3:a:google:go-cmp:v0.7.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/google/go-cmp@v0.7.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:google:go_cmp:v0.7.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/onsi/gomega@v1.45.0?package-id=f9e2ba7e7d2be740",
+   "type": "library",
+   "name": "github.com/onsi/gomega",
+   "version": "v1.45.0",
+   "cpe": "cpe:2.3:a:onsi:gomega:v1.45.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/onsi/gomega@v1.45.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:xpeWdsohlUzRxFUutPre5uxBMq/Nf/P4WjkD652KCsc="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/go.yaml.in/yaml/v3@v3.0.6?package-id=d13c491ca1206efc",
+   "type": "library",
+   "name": "go.yaml.in/yaml/v3",
+   "version": "v3.0.6",
+   "cpe": "cpe:2.3:a:yaml:v3:v3.0.6:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/go.yaml.in/yaml/v3@v3.0.6",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/net@v0.63.0?package-id=af9dfe84b247cc9b",
+   "type": "library",
+   "name": "golang.org/x/net",
+   "version": "v0.63.0",
+   "cpe": "cpe:2.3:a:golang:networking:v0.63.0:*:*:*:*:go:*:*",
+   "purl": "pkg:golang/golang.org/x/net@v0.63.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:golang:net:v0.63.0:*:*:*:*:go:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:HCoTmNh9EpD1PpK8gBNFY4gcTY4N+KQEO8ylfIKqFJ0="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/text@v0.44.0?package-id=c3d8b14429bf4664",
+   "type": "library",
+   "name": "golang.org/x/text",
+   "version": "v0.44.0",
+   "cpe": "cpe:2.3:a:golang:text:v0.44.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/text@v0.44.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "9aff68244b8bdeca23c14b02db71bbe8cc41ee2e"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "32f8eaac83f04283f02881d490a2979d64a37fe31c72356c1147eee298039e2f"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/onsi/gomega@v1.45.0?package-id=f9e2ba7e7d2be740",
+   "dependsOn": [
+    "pkg:golang/github.com/google/go-cmp@v0.7.0?package-id=473d0adb4b419c7e",
+    "pkg:golang/go.yaml.in/yaml/v3@v3.0.6?package-id=d13c491ca1206efc",
+    "pkg:golang/golang.org/x/net@v0.63.0?package-id=af9dfe84b247cc9b",
+    "pkg:golang/golang.org/x/text@v0.44.0?package-id=c3d8b14429bf4664"
+   ]
+  },
+  {
+   "ref": "pkg:golang/golang.org/x/net@v0.63.0?package-id=af9dfe84b247cc9b",
+   "dependsOn": [
+    "pkg:golang/golang.org/x/text@v0.44.0?package-id=c3d8b14429bf4664"
+   ]
+  }
+ ]
+}

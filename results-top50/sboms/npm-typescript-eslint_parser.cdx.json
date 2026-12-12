@@ -1,0 +1,4973 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:b499d52b-22fe-4573-b711-d30ed76b8b6c",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:35:10+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:npm/%40typescript-eslint/parser@8.75.0?package-id=7c83dab628739b0b",
+   "type": "library",
+   "name": "@typescript-eslint/parser",
+   "version": "8.75.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@typescript-eslint\\/parser:\\@typescript-eslint\\/parser:8.75.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40typescript-eslint/parser@8.75.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:npm/%40cacheable/memory@2.2.0?package-id=7df1212734813034",
+   "type": "library",
+   "name": "@cacheable/memory",
+   "version": "2.2.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@cacheable\\/memory:\\@cacheable\\/memory:2.2.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40cacheable/memory@2.2.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40cacheable/utils@2.5.0?package-id=fecfb4351671fce4",
+   "type": "library",
+   "name": "@cacheable/utils",
+   "version": "2.5.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@cacheable\\/utils:\\@cacheable\\/utils:2.5.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40cacheable/utils@2.5.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40eslint-community/eslint-utils@4.10.1?package-id=3cdb04087c0ca8a6",
+   "type": "library",
+   "name": "@eslint-community/eslint-utils",
+   "version": "4.10.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@eslint-community\\/eslint-utils:\\@eslint-community\\/eslint-utils:4.10.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40eslint-community/eslint-utils@4.10.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint-community\\/eslint-utils:\\@eslint_community\\/eslint_utils:4.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint_community\\/eslint_utils:\\@eslint-community\\/eslint-utils:4.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint_community\\/eslint_utils:\\@eslint_community\\/eslint_utils:4.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint-community\\/eslint:\\@eslint-community\\/eslint-utils:4.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint-community\\/eslint:\\@eslint_community\\/eslint_utils:4.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint_community\\/eslint:\\@eslint-community\\/eslint-utils:4.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint_community\\/eslint:\\@eslint_community\\/eslint_utils:4.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint:\\@eslint-community\\/eslint-utils:4.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint:\\@eslint_community\\/eslint_utils:4.10.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40eslint-community/regexpp@4.12.4?package-id=c2066f42c86f95f0",
+   "type": "library",
+   "name": "@eslint-community/regexpp",
+   "version": "4.12.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@eslint-community\\/regexpp:\\@eslint-community\\/regexpp:4.12.4:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40eslint-community/regexpp@4.12.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint-community\\/regexpp:\\@eslint_community\\/regexpp:4.12.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint_community\\/regexpp:\\@eslint-community\\/regexpp:4.12.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint_community\\/regexpp:\\@eslint_community\\/regexpp:4.12.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint:\\@eslint-community\\/regexpp:4.12.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint:\\@eslint_community\\/regexpp:4.12.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40eslint/config-array@0.23.7?package-id=1baf8e7636099c8b",
+   "type": "library",
+   "name": "@eslint/config-array",
+   "version": "0.23.7",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@eslint\\/config-array:\\@eslint\\/config-array:0.23.7:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40eslint/config-array@0.23.7",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/config-array:\\@eslint\\/config_array:0.23.7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/config_array:\\@eslint\\/config-array:0.23.7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/config_array:\\@eslint\\/config_array:0.23.7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/config:\\@eslint\\/config-array:0.23.7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/config:\\@eslint\\/config_array:0.23.7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40eslint/config-helpers@0.7.0?package-id=5fcdfbcbc1e56cb8",
+   "type": "library",
+   "name": "@eslint/config-helpers",
+   "version": "0.7.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@eslint\\/config-helpers:\\@eslint\\/config-helpers:0.7.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40eslint/config-helpers@0.7.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/config-helpers:\\@eslint\\/config_helpers:0.7.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/config_helpers:\\@eslint\\/config-helpers:0.7.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/config_helpers:\\@eslint\\/config_helpers:0.7.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/config:\\@eslint\\/config-helpers:0.7.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/config:\\@eslint\\/config_helpers:0.7.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40eslint/core@1.2.1?package-id=94b41c11dc78b99b",
+   "type": "library",
+   "name": "@eslint/core",
+   "version": "1.2.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@eslint\\/core:\\@eslint\\/core:1.2.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40eslint/core@1.2.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40eslint/object-schema@3.0.5?package-id=819601db1bb37da7",
+   "type": "library",
+   "name": "@eslint/object-schema",
+   "version": "3.0.5",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@eslint\\/object-schema:\\@eslint\\/object-schema:3.0.5:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40eslint/object-schema@3.0.5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/object-schema:\\@eslint\\/object_schema:3.0.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/object_schema:\\@eslint\\/object-schema:3.0.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/object_schema:\\@eslint\\/object_schema:3.0.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/object:\\@eslint\\/object-schema:3.0.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/object:\\@eslint\\/object_schema:3.0.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40eslint/plugin-kit@0.7.3?package-id=71add253635a0818",
+   "type": "library",
+   "name": "@eslint/plugin-kit",
+   "version": "0.7.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@eslint\\/plugin-kit:\\@eslint\\/plugin-kit:0.7.3:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40eslint/plugin-kit@0.7.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/plugin-kit:\\@eslint\\/plugin_kit:0.7.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/plugin_kit:\\@eslint\\/plugin-kit:0.7.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/plugin_kit:\\@eslint\\/plugin_kit:0.7.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/plugin:\\@eslint\\/plugin-kit:0.7.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@eslint\\/plugin:\\@eslint\\/plugin_kit:0.7.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40humanfs/core@0.19.2?package-id=0aa69b00319208ce",
+   "type": "library",
+   "name": "@humanfs/core",
+   "version": "0.19.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@humanfs\\/core:\\@humanfs\\/core:0.19.2:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40humanfs/core@0.19.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40humanfs/node@0.16.8?package-id=63ac054aaca0f64d",
+   "type": "library",
+   "name": "@humanfs/node",
+   "version": "0.16.8",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@humanfs\\/node:\\@humanfs\\/node:0.16.8:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40humanfs/node@0.16.8",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40humanfs/types@0.15.0?package-id=bbb11ed5c6ff0b5b",
+   "type": "library",
+   "name": "@humanfs/types",
+   "version": "0.15.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@humanfs\\/types:\\@humanfs\\/types:0.15.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40humanfs/types@0.15.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40humanwhocodes/module-importer@1.0.1?package-id=cc0e4105ab5c13c2",
+   "type": "library",
+   "name": "@humanwhocodes/module-importer",
+   "version": "1.0.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@humanwhocodes\\/module-importer:\\@humanwhocodes\\/module-importer:1.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40humanwhocodes/module-importer@1.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@humanwhocodes\\/module-importer:\\@humanwhocodes\\/module_importer:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@humanwhocodes\\/module_importer:\\@humanwhocodes\\/module-importer:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@humanwhocodes\\/module_importer:\\@humanwhocodes\\/module_importer:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@humanwhocodes\\/module:\\@humanwhocodes\\/module-importer:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@humanwhocodes\\/module:\\@humanwhocodes\\/module_importer:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40humanwhocodes/retry@0.4.3?package-id=0d93bc811a31af26",
+   "type": "library",
+   "name": "@humanwhocodes/retry",
+   "version": "0.4.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@humanwhocodes\\/retry:\\@humanwhocodes\\/retry:0.4.3:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40humanwhocodes/retry@0.4.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0?package-id=a39aab703f09f16b",
+   "type": "library",
+   "name": "@isaacs/nonrecursive-glob-match",
+   "version": "1.1.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "BlueOak-1.0.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@isaacs\\/nonrecursive-glob-match:\\@isaacs\\/nonrecursive-glob-match:1.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive-glob-match:\\@isaacs\\/nonrecursive_glob_match:1.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive_glob_match:\\@isaacs\\/nonrecursive-glob-match:1.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive_glob_match:\\@isaacs\\/nonrecursive_glob_match:1.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive-glob:\\@isaacs\\/nonrecursive-glob-match:1.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive-glob:\\@isaacs\\/nonrecursive_glob_match:1.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive_glob:\\@isaacs\\/nonrecursive-glob-match:1.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive_glob:\\@isaacs\\/nonrecursive_glob_match:1.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive:\\@isaacs\\/nonrecursive-glob-match:1.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive:\\@isaacs\\/nonrecursive_glob_match:1.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40keyv/bigmap@1.3.1?package-id=6b503e28d88355b7",
+   "type": "library",
+   "name": "@keyv/bigmap",
+   "version": "1.3.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@keyv\\/bigmap:\\@keyv\\/bigmap:1.3.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40keyv/bigmap@1.3.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40keyv/serialize@1.1.1?package-id=8f3f6c041e554e48",
+   "type": "library",
+   "name": "@keyv/serialize",
+   "version": "1.1.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@keyv\\/serialize:\\@keyv\\/serialize:1.1.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40keyv/serialize@1.1.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40types/estree@1.0.11?package-id=c39659d24e07a1e9",
+   "type": "library",
+   "name": "@types/estree",
+   "version": "1.0.11",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@types\\/estree:\\@types\\/estree:1.0.11:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40types/estree@1.0.11",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40types/json-schema@7.0.15?package-id=226022ad3e774ebd",
+   "type": "library",
+   "name": "@types/json-schema",
+   "version": "7.0.15",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@types\\/json-schema:\\@types\\/json-schema:7.0.15:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40types/json-schema@7.0.15",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@types\\/json-schema:\\@types\\/json_schema:7.0.15:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@types\\/json_schema:\\@types\\/json-schema:7.0.15:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@types\\/json_schema:\\@types\\/json_schema:7.0.15:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@types\\/json:\\@types\\/json-schema:7.0.15:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@types\\/json:\\@types\\/json_schema:7.0.15:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40typescript-eslint/parser@8.75.0?package-id=7c83dab628739b0b",
+   "type": "library",
+   "name": "@typescript-eslint/parser",
+   "version": "8.75.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@typescript-eslint\\/parser:\\@typescript-eslint\\/parser:8.75.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40typescript-eslint/parser@8.75.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/parser:\\@typescript_eslint\\/parser:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/parser:\\@typescript-eslint\\/parser:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/parser:\\@typescript_eslint\\/parser:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript-eslint\\/parser:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript_eslint\\/parser:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40typescript-eslint/project-service@8.75.0?package-id=c83bfa44bd1b530a",
+   "type": "library",
+   "name": "@typescript-eslint/project-service",
+   "version": "8.75.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@typescript-eslint\\/project-service:\\@typescript-eslint\\/project-service:8.75.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40typescript-eslint/project-service@8.75.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/project-service:\\@typescript_eslint\\/project_service:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/project_service:\\@typescript-eslint\\/project-service:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/project_service:\\@typescript_eslint\\/project_service:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/project:\\@typescript-eslint\\/project-service:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/project:\\@typescript_eslint\\/project_service:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/project:\\@typescript-eslint\\/project-service:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/project:\\@typescript_eslint\\/project_service:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript-eslint\\/project-service:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript_eslint\\/project_service:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40typescript-eslint/scope-manager@8.75.0?package-id=f7152462506dc8ae",
+   "type": "library",
+   "name": "@typescript-eslint/scope-manager",
+   "version": "8.75.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@typescript-eslint\\/scope-manager:\\@typescript-eslint\\/scope-manager:8.75.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40typescript-eslint/scope-manager@8.75.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/scope-manager:\\@typescript_eslint\\/scope_manager:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/scope_manager:\\@typescript-eslint\\/scope-manager:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/scope_manager:\\@typescript_eslint\\/scope_manager:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/scope:\\@typescript-eslint\\/scope-manager:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/scope:\\@typescript_eslint\\/scope_manager:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/scope:\\@typescript-eslint\\/scope-manager:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/scope:\\@typescript_eslint\\/scope_manager:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript-eslint\\/scope-manager:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript_eslint\\/scope_manager:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40typescript-eslint/tsconfig-utils@8.75.0?package-id=9c8e2a342912948b",
+   "type": "library",
+   "name": "@typescript-eslint/tsconfig-utils",
+   "version": "8.75.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@typescript-eslint\\/tsconfig-utils:\\@typescript-eslint\\/tsconfig-utils:8.75.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40typescript-eslint/tsconfig-utils@8.75.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/tsconfig-utils:\\@typescript_eslint\\/tsconfig_utils:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/tsconfig_utils:\\@typescript-eslint\\/tsconfig-utils:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/tsconfig_utils:\\@typescript_eslint\\/tsconfig_utils:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/tsconfig:\\@typescript-eslint\\/tsconfig-utils:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/tsconfig:\\@typescript_eslint\\/tsconfig_utils:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/tsconfig:\\@typescript-eslint\\/tsconfig-utils:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/tsconfig:\\@typescript_eslint\\/tsconfig_utils:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript-eslint\\/tsconfig-utils:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript_eslint\\/tsconfig_utils:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
+   "type": "library",
+   "name": "@typescript-eslint/types",
+   "version": "8.75.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@typescript-eslint\\/types:\\@typescript-eslint\\/types:8.75.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40typescript-eslint/types@8.75.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/types:\\@typescript_eslint\\/types:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/types:\\@typescript-eslint\\/types:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/types:\\@typescript_eslint\\/types:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript-eslint\\/types:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript_eslint\\/types:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40typescript-eslint/typescript-estree@8.75.0?package-id=053ff280cdc69151",
+   "type": "library",
+   "name": "@typescript-eslint/typescript-estree",
+   "version": "8.75.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@typescript-eslint\\/typescript-estree:\\@typescript-eslint\\/typescript-estree:8.75.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40typescript-eslint/typescript-estree@8.75.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/typescript-estree:\\@typescript_eslint\\/typescript_estree:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/typescript_estree:\\@typescript-eslint\\/typescript-estree:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/typescript_estree:\\@typescript_eslint\\/typescript_estree:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/typescript:\\@typescript-eslint\\/typescript-estree:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/typescript:\\@typescript_eslint\\/typescript_estree:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/typescript:\\@typescript-eslint\\/typescript-estree:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/typescript:\\@typescript_eslint\\/typescript_estree:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript-eslint\\/typescript-estree:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript_eslint\\/typescript_estree:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/%40typescript-eslint/visitor-keys@8.75.0?package-id=134012247e69740b",
+   "type": "library",
+   "name": "@typescript-eslint/visitor-keys",
+   "version": "8.75.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@typescript-eslint\\/visitor-keys:\\@typescript-eslint\\/visitor-keys:8.75.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40typescript-eslint/visitor-keys@8.75.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/visitor-keys:\\@typescript_eslint\\/visitor_keys:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/visitor_keys:\\@typescript-eslint\\/visitor-keys:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/visitor_keys:\\@typescript_eslint\\/visitor_keys:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/visitor:\\@typescript-eslint\\/visitor-keys:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript-eslint\\/visitor:\\@typescript_eslint\\/visitor_keys:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/visitor:\\@typescript-eslint\\/visitor-keys:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript_eslint\\/visitor:\\@typescript_eslint\\/visitor_keys:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript-eslint\\/visitor-keys:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\@typescript:\\@typescript_eslint\\/visitor_keys:8.75.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/acorn@8.19.2?package-id=9a8c2089c072244b",
+   "type": "library",
+   "name": "acorn",
+   "version": "8.19.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:acorn:acorn:8.19.2:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/acorn@8.19.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/acorn-jsx@5.3.2?package-id=ce1cd2bfc526c0fd",
+   "type": "library",
+   "name": "acorn-jsx",
+   "version": "5.3.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:acorn-jsx:acorn-jsx:5.3.2:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/acorn-jsx@5.3.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:acorn-jsx:acorn_jsx:5.3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:acorn_jsx:acorn-jsx:5.3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:acorn_jsx:acorn_jsx:5.3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:acorn:acorn-jsx:5.3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:acorn:acorn_jsx:5.3.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/ajv@6.15.0?package-id=327b8f21d33cf86f",
+   "type": "library",
+   "name": "ajv",
+   "version": "6.15.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:ajv:ajv:6.15.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/ajv@6.15.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/balanced-match@4.0.4?package-id=702d5c544613a42c",
+   "type": "library",
+   "name": "balanced-match",
+   "version": "4.0.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:balanced-match:balanced-match:4.0.4:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/balanced-match@4.0.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:balanced-match:balanced_match:4.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:balanced_match:balanced-match:4.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:balanced_match:balanced_match:4.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:balanced:balanced-match:4.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:balanced:balanced_match:4.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/brace-expansion@5.1.4?package-id=cdc9503de98586b3",
+   "type": "library",
+   "name": "brace-expansion",
+   "version": "5.1.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:juliangruber:brace-expansion:5.1.4:*:*:*:*:node.js:*:*",
+   "purl": "pkg:npm/brace-expansion@5.1.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/cacheable@2.5.0?package-id=4beebebc3201d776",
+   "type": "library",
+   "name": "cacheable",
+   "version": "2.5.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:cacheable:cacheable:2.5.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/cacheable@2.5.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/cross-spawn@7.1.2?package-id=7c0d679190eefd84",
+   "type": "library",
+   "name": "cross-spawn",
+   "version": "7.1.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:cross-spawn:cross-spawn:7.1.2:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/cross-spawn@7.1.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:cross-spawn:cross_spawn:7.1.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:cross_spawn:cross-spawn:7.1.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:cross_spawn:cross_spawn:7.1.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:cross:cross-spawn:7.1.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:cross:cross_spawn:7.1.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
+   "type": "library",
+   "name": "debug",
+   "version": "4.4.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:debug_project:debug:4.4.3:*:*:*:*:node.js:*:*",
+   "purl": "pkg:npm/debug@4.4.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/deep-is@0.1.4?package-id=d99c7818c786a3dd",
+   "type": "library",
+   "name": "deep-is",
+   "version": "0.1.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:deep-is:deep-is:0.1.4:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/deep-is@0.1.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:deep-is:deep_is:0.1.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:deep_is:deep-is:0.1.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:deep_is:deep_is:0.1.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:deep:deep-is:0.1.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:deep:deep_is:0.1.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/escape-string-regexp@4.0.0?package-id=187134a6087c893e",
+   "type": "library",
+   "name": "escape-string-regexp",
+   "version": "4.0.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:escape-string-regexp:escape-string-regexp:4.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/escape-string-regexp@4.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:escape-string-regexp:escape_string_regexp:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:escape_string_regexp:escape-string-regexp:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:escape_string_regexp:escape_string_regexp:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:escape-string:escape-string-regexp:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:escape-string:escape_string_regexp:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:escape_string:escape-string-regexp:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:escape_string:escape_string_regexp:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:escape:escape-string-regexp:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:escape:escape_string_regexp:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/eslint@10.17.0?package-id=dab2d2a9bde39edc",
+   "type": "library",
+   "name": "eslint",
+   "version": "10.17.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:eslint:eslint:10.17.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/eslint@10.17.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/eslint-scope@9.1.3?package-id=2baf82a2dcce3465",
+   "type": "library",
+   "name": "eslint-scope",
+   "version": "9.1.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-2-Clause"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:eslint-scope:eslint-scope:9.1.3:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/eslint-scope@9.1.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint-scope:eslint_scope:9.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint_scope:eslint-scope:9.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint_scope:eslint_scope:9.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint:eslint-scope:9.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint:eslint_scope:9.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
+   "type": "library",
+   "name": "eslint-visitor-keys",
+   "version": "3.4.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:eslint-visitor-keys:eslint-visitor-keys:3.4.3:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/eslint-visitor-keys@3.4.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint-visitor-keys:eslint_visitor_keys:3.4.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint_visitor_keys:eslint-visitor-keys:3.4.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint_visitor_keys:eslint_visitor_keys:3.4.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint-visitor:eslint-visitor-keys:3.4.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint-visitor:eslint_visitor_keys:3.4.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint_visitor:eslint-visitor-keys:3.4.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint_visitor:eslint_visitor_keys:3.4.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint:eslint-visitor-keys:3.4.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint:eslint_visitor_keys:3.4.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf",
+   "type": "library",
+   "name": "eslint-visitor-keys",
+   "version": "5.0.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:eslint-visitor-keys:eslint-visitor-keys:5.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/eslint-visitor-keys@5.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint-visitor-keys:eslint_visitor_keys:5.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint_visitor_keys:eslint-visitor-keys:5.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint_visitor_keys:eslint_visitor_keys:5.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint-visitor:eslint-visitor-keys:5.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint-visitor:eslint_visitor_keys:5.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint_visitor:eslint-visitor-keys:5.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint_visitor:eslint_visitor_keys:5.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint:eslint-visitor-keys:5.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:eslint:eslint_visitor_keys:5.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/espree@11.2.0?package-id=85593a3226db0c86",
+   "type": "library",
+   "name": "espree",
+   "version": "11.2.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-2-Clause"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:espree:espree:11.2.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/espree@11.2.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/esquery@1.7.0?package-id=91d7a515c5c689da",
+   "type": "library",
+   "name": "esquery",
+   "version": "1.7.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:esquery:esquery:1.7.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/esquery@1.7.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/estraverse@5.3.0?package-id=9b8d7f03494d21cb",
+   "type": "library",
+   "name": "estraverse",
+   "version": "5.3.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-2-Clause"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:estraverse:estraverse:5.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/estraverse@5.3.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/esutils@2.0.3?package-id=846774107b5a29fd",
+   "type": "library",
+   "name": "esutils",
+   "version": "2.0.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-2-Clause"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:esutils:esutils:2.0.3:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/esutils@2.0.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/fast-deep-equal@3.1.3?package-id=5dcd27213b9411fd",
+   "type": "library",
+   "name": "fast-deep-equal",
+   "version": "3.1.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:fast-deep-equal:fast-deep-equal:3.1.3:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/fast-deep-equal@3.1.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast-deep-equal:fast_deep_equal:3.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_deep_equal:fast-deep-equal:3.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_deep_equal:fast_deep_equal:3.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast-deep:fast-deep-equal:3.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast-deep:fast_deep_equal:3.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_deep:fast-deep-equal:3.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_deep:fast_deep_equal:3.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast:fast-deep-equal:3.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast:fast_deep_equal:3.1.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/fast-json-stable-stringify@2.1.0?package-id=d66f357193339d8b",
+   "type": "library",
+   "name": "fast-json-stable-stringify",
+   "version": "2.1.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:fast-json-stable-stringify:fast-json-stable-stringify:2.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/fast-json-stable-stringify@2.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast-json-stable-stringify:fast_json_stable_stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_json_stable_stringify:fast-json-stable-stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_json_stable_stringify:fast_json_stable_stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast-json-stable:fast-json-stable-stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast-json-stable:fast_json_stable_stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_json_stable:fast-json-stable-stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_json_stable:fast_json_stable_stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast-json:fast-json-stable-stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast-json:fast_json_stable_stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_json:fast-json-stable-stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_json:fast_json_stable_stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast:fast-json-stable-stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast:fast_json_stable_stringify:2.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/fast-levenshtein@2.0.6?package-id=ea6494cbb297ebd7",
+   "type": "library",
+   "name": "fast-levenshtein",
+   "version": "2.0.6",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:fast-levenshtein:fast-levenshtein:2.0.6:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/fast-levenshtein@2.0.6",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast-levenshtein:fast_levenshtein:2.0.6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_levenshtein:fast-levenshtein:2.0.6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast_levenshtein:fast_levenshtein:2.0.6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast:fast-levenshtein:2.0.6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fast:fast_levenshtein:2.0.6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/fdir@6.5.0?package-id=4d9064c107e69a4e",
+   "type": "library",
+   "name": "fdir",
+   "version": "6.5.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:fdir:fdir:6.5.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/fdir@6.5.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/file-entry-cache@11.1.5?package-id=8c587e4b86021a41",
+   "type": "library",
+   "name": "file-entry-cache",
+   "version": "11.1.5",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:file-entry-cache:file-entry-cache:11.1.5:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/file-entry-cache@11.1.5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:file-entry-cache:file_entry_cache:11.1.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:file_entry_cache:file-entry-cache:11.1.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:file_entry_cache:file_entry_cache:11.1.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:file-entry:file-entry-cache:11.1.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:file-entry:file_entry_cache:11.1.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:file_entry:file-entry-cache:11.1.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:file_entry:file_entry_cache:11.1.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:file:file-entry-cache:11.1.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:file:file_entry_cache:11.1.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/find-up@5.0.0?package-id=57bb88830be127a9",
+   "type": "library",
+   "name": "find-up",
+   "version": "5.0.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:find-up:find-up:5.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/find-up@5.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:find-up:find_up:5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:find_up:find-up:5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:find_up:find_up:5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:find:find-up:5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:find:find_up:5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/flat-cache@6.1.23?package-id=a304bd11e7212768",
+   "type": "library",
+   "name": "flat-cache",
+   "version": "6.1.23",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:flat-cache:flat-cache:6.1.23:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/flat-cache@6.1.23",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:flat-cache:flat_cache:6.1.23:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:flat_cache:flat-cache:6.1.23:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:flat_cache:flat_cache:6.1.23:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:flat:flat-cache:6.1.23:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:flat:flat_cache:6.1.23:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/flatted@3.6.1?package-id=daf15240afcfd7a5",
+   "type": "library",
+   "name": "flatted",
+   "version": "3.6.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:flatted:flatted:3.6.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/flatted@3.6.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/gir-root@0.0.0?package-id=9c76d1e98623b8d8",
+   "type": "library",
+   "name": "gir-root",
+   "version": "0.0.0",
+   "cpe": "cpe:2.3:a:gir-root:gir-root:0.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/gir-root@0.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir-root:gir_root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir_root:gir-root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir_root:gir_root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir:gir-root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir:gir_root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/glob-parent@6.0.2?package-id=1644b4942c7696f6",
+   "type": "library",
+   "name": "glob-parent",
+   "version": "6.0.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:gulpjs:glob-parent:6.0.2:*:*:*:*:node.js:*:*",
+   "purl": "pkg:npm/glob-parent@6.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/hashery@1.5.1?package-id=4388c761d063d97d",
+   "type": "library",
+   "name": "hashery",
+   "version": "1.5.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:hashery:hashery:1.5.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/hashery@1.5.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
+   "type": "library",
+   "name": "hookified",
+   "version": "1.15.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:hookified:hookified:1.15.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/hookified@1.15.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376",
+   "type": "library",
+   "name": "hookified",
+   "version": "2.2.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:hookified:hookified:2.2.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/hookified@2.2.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/ignore@5.3.2?package-id=003647bf04ac7b3e",
+   "type": "library",
+   "name": "ignore",
+   "version": "5.3.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:ignore:ignore:5.3.2:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/ignore@5.3.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/imurmurhash@0.1.4?package-id=569dd93d7117b5fb",
+   "type": "library",
+   "name": "imurmurhash",
+   "version": "0.1.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:imurmurhash:imurmurhash:0.1.4:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/imurmurhash@0.1.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/is-extglob@2.1.1?package-id=b2879743f62f2c47",
+   "type": "library",
+   "name": "is-extglob",
+   "version": "2.1.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:is-extglob:is-extglob:2.1.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/is-extglob@2.1.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:is-extglob:is_extglob:2.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:is_extglob:is-extglob:2.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:is_extglob:is_extglob:2.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:is:is-extglob:2.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:is:is_extglob:2.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/is-glob@4.0.3?package-id=6a2e0a343ed2b45b",
+   "type": "library",
+   "name": "is-glob",
+   "version": "4.0.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:is-glob:is-glob:4.0.3:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/is-glob@4.0.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:is-glob:is_glob:4.0.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:is_glob:is-glob:4.0.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:is_glob:is_glob:4.0.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:is:is-glob:4.0.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:is:is_glob:4.0.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/isexe@2.0.0?package-id=18556628c2ed871d",
+   "type": "library",
+   "name": "isexe",
+   "version": "2.0.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:isexe:isexe:2.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/isexe@2.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/json-schema-traverse@0.4.1?package-id=f588fc0627ad6a47",
+   "type": "library",
+   "name": "json-schema-traverse",
+   "version": "0.4.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:json-schema-traverse:json-schema-traverse:0.4.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/json-schema-traverse@0.4.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json-schema-traverse:json_schema_traverse:0.4.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_schema_traverse:json-schema-traverse:0.4.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_schema_traverse:json_schema_traverse:0.4.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json-schema:json-schema-traverse:0.4.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json-schema:json_schema_traverse:0.4.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_schema:json-schema-traverse:0.4.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_schema:json_schema_traverse:0.4.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json:json-schema-traverse:0.4.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json:json_schema_traverse:0.4.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/json-stable-stringify-without-jsonify@1.0.1?package-id=82f3712232782f20",
+   "type": "library",
+   "name": "json-stable-stringify-without-jsonify",
+   "version": "1.0.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:json-stable-stringify-without-jsonify:json-stable-stringify-without-jsonify:1.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/json-stable-stringify-without-jsonify@1.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json-stable-stringify-without-jsonify:json_stable_stringify_without_jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_stable_stringify_without_jsonify:json-stable-stringify-without-jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_stable_stringify_without_jsonify:json_stable_stringify_without_jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json-stable-stringify-without:json-stable-stringify-without-jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json-stable-stringify-without:json_stable_stringify_without_jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_stable_stringify_without:json-stable-stringify-without-jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_stable_stringify_without:json_stable_stringify_without_jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json-stable-stringify:json-stable-stringify-without-jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json-stable-stringify:json_stable_stringify_without_jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_stable_stringify:json-stable-stringify-without-jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_stable_stringify:json_stable_stringify_without_jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json-stable:json-stable-stringify-without-jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json-stable:json_stable_stringify_without_jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_stable:json-stable-stringify-without-jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json_stable:json_stable_stringify_without_jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json:json-stable-stringify-without-jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:json:json_stable_stringify_without_jsonify:1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/keyv@5.6.0?package-id=c4dc93e9e18af7dc",
+   "type": "library",
+   "name": "keyv",
+   "version": "5.6.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:keyv:keyv:5.6.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/keyv@5.6.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/levn@0.4.1?package-id=41275752e011cad2",
+   "type": "library",
+   "name": "levn",
+   "version": "0.4.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:levn:levn:0.4.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/levn@0.4.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/locate-path@6.0.0?package-id=af42871661964f9a",
+   "type": "library",
+   "name": "locate-path",
+   "version": "6.0.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:locate-path:locate-path:6.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/locate-path@6.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:locate-path:locate_path:6.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:locate_path:locate-path:6.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:locate_path:locate_path:6.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:locate:locate-path:6.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:locate:locate_path:6.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/minimatch@11.0.12?package-id=5574a65f0f79f943",
+   "type": "library",
+   "name": "minimatch",
+   "version": "11.0.12",
+   "licenses": [
+    {
+     "license": {
+      "id": "BlueOak-1.0.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:minimatch_project:minimatch:11.0.12:*:*:*:*:node.js:*:*",
+   "purl": "pkg:npm/minimatch@11.0.12",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/ms@2.1.3?package-id=bb1077662b3cb7e0",
+   "type": "library",
+   "name": "ms",
+   "version": "2.1.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:vercel:ms:2.1.3:*:*:*:*:node.js:*:*",
+   "purl": "pkg:npm/ms@2.1.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/natural-compare@1.4.0?package-id=da3a9ae8896b29c2",
+   "type": "library",
+   "name": "natural-compare",
+   "version": "1.4.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:natural-compare:natural-compare:1.4.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/natural-compare@1.4.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:natural-compare:natural_compare:1.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:natural_compare:natural-compare:1.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:natural_compare:natural_compare:1.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:natural:natural-compare:1.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:natural:natural_compare:1.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/optionator@0.9.4?package-id=003b7af4e51db83f",
+   "type": "library",
+   "name": "optionator",
+   "version": "0.9.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:optionator:optionator:0.9.4:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/optionator@0.9.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/p-limit@3.1.0?package-id=bdf7b3073a60eac3",
+   "type": "library",
+   "name": "p-limit",
+   "version": "3.1.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:p-limit:p-limit:3.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/p-limit@3.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:p-limit:p_limit:3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:p_limit:p-limit:3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:p_limit:p_limit:3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:p:p-limit:3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:p:p_limit:3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/p-locate@5.0.0?package-id=5ae0e6d2f158b829",
+   "type": "library",
+   "name": "p-locate",
+   "version": "5.0.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:p-locate:p-locate:5.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/p-locate@5.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:p-locate:p_locate:5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:p_locate:p-locate:5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:p_locate:p_locate:5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:p:p-locate:5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:p:p_locate:5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/path-exists@4.0.0?package-id=7c130f49f1f39739",
+   "type": "library",
+   "name": "path-exists",
+   "version": "4.0.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:path-exists:path-exists:4.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/path-exists@4.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:path-exists:path_exists:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:path_exists:path-exists:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:path_exists:path_exists:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:path:path-exists:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:path:path_exists:4.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/path-key@3.1.1?package-id=f9cf628256388076",
+   "type": "library",
+   "name": "path-key",
+   "version": "3.1.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:path-key:path-key:3.1.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/path-key@3.1.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:path-key:path_key:3.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:path_key:path-key:3.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:path_key:path_key:3.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:path:path-key:3.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:path:path_key:3.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/picomatch@4.0.7?package-id=d27ea56c3adb6f6f",
+   "type": "library",
+   "name": "picomatch",
+   "version": "4.0.7",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:jonschlinkert:picomatch:4.0.7:*:*:*:*:node.js:*:*",
+   "purl": "pkg:npm/picomatch@4.0.7",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/prelude-ls@1.2.1?package-id=ff4ba682fadccfd7",
+   "type": "library",
+   "name": "prelude-ls",
+   "version": "1.2.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:prelude-ls:prelude-ls:1.2.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/prelude-ls@1.2.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:prelude-ls:prelude_ls:1.2.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:prelude_ls:prelude-ls:1.2.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:prelude_ls:prelude_ls:1.2.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:prelude:prelude-ls:1.2.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:prelude:prelude_ls:1.2.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/punycode@2.3.1?package-id=6a23e69bfea7fad3",
+   "type": "library",
+   "name": "punycode",
+   "version": "2.3.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:punycode:punycode:2.3.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/punycode@2.3.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/qified@0.10.1?package-id=6a25e13795eacb8f",
+   "type": "library",
+   "name": "qified",
+   "version": "0.10.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:qified:qified:0.10.1:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/qified@0.10.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/semver@7.8.6?package-id=0be4804fb6e23f3b",
+   "type": "library",
+   "name": "semver",
+   "version": "7.8.6",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:npmjs:semver:7.8.6:*:*:*:*:node.js:*:*",
+   "purl": "pkg:npm/semver@7.8.6",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/shebang-command@2.0.0?package-id=14d8b5cbe6162ddd",
+   "type": "library",
+   "name": "shebang-command",
+   "version": "2.0.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:shebang-command:shebang-command:2.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/shebang-command@2.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:shebang-command:shebang_command:2.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:shebang_command:shebang-command:2.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:shebang_command:shebang_command:2.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:shebang:shebang-command:2.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:shebang:shebang_command:2.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/shebang-regex@3.0.0?package-id=b86e26fe1fc6c7c9",
+   "type": "library",
+   "name": "shebang-regex",
+   "version": "3.0.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:shebang-regex:shebang-regex:3.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/shebang-regex@3.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:shebang-regex:shebang_regex:3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:shebang_regex:shebang-regex:3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:shebang_regex:shebang_regex:3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:shebang:shebang-regex:3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:shebang:shebang_regex:3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/tinyglobby@0.2.17?package-id=bb22278e2058089b",
+   "type": "library",
+   "name": "tinyglobby",
+   "version": "0.2.17",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:tinyglobby:tinyglobby:0.2.17:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/tinyglobby@0.2.17",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/ts-api-utils@2.5.0?package-id=ae72f17b6951bc05",
+   "type": "library",
+   "name": "ts-api-utils",
+   "version": "2.5.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:ts-api-utils:ts-api-utils:2.5.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/ts-api-utils@2.5.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ts-api-utils:ts_api_utils:2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ts_api_utils:ts-api-utils:2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ts_api_utils:ts_api_utils:2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ts-api:ts-api-utils:2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ts-api:ts_api_utils:2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ts_api:ts-api-utils:2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ts_api:ts_api_utils:2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ts:ts-api-utils:2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ts:ts_api_utils:2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/type-check@0.4.0?package-id=eddf5c9020bedb8c",
+   "type": "library",
+   "name": "type-check",
+   "version": "0.4.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:type-check:type-check:0.4.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/type-check@0.4.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:type-check:type_check:0.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:type_check:type-check:0.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:type_check:type_check:0.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:type:type-check:0.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:type:type_check:0.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/typescript@6.0.3?package-id=05478577af159d4e",
+   "type": "library",
+   "name": "typescript",
+   "version": "6.0.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:typescript:typescript:6.0.3:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/typescript@6.0.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/uri-js@4.4.1?package-id=c0f1479e898f3810",
+   "type": "library",
+   "name": "uri-js",
+   "version": "4.4.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-2-Clause"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:garycourt:uri-js:4.4.1:*:*:*:*:node.js:*:*",
+   "purl": "pkg:npm/uri-js@4.4.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/which@2.0.2?package-id=414763db2a64d1aa",
+   "type": "library",
+   "name": "which",
+   "version": "2.0.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:which:which:2.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/which@2.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/word-wrap@1.2.5?package-id=4e5db7d18474301e",
+   "type": "library",
+   "name": "word-wrap",
+   "version": "1.2.5",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:word-wrap_project:word-wrap:1.2.5:*:*:*:*:node.js:*:*",
+   "purl": "pkg:npm/word-wrap@1.2.5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/yocto-queue@0.1.0?package-id=813268dedfe3539f",
+   "type": "library",
+   "name": "yocto-queue",
+   "version": "0.1.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:yocto-queue:yocto-queue:0.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/yocto-queue@0.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:yocto-queue:yocto_queue:0.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:yocto_queue:yocto-queue:0.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:yocto_queue:yocto_queue:0.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:yocto:yocto-queue:0.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:yocto:yocto_queue:0.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "fd71c2238fc07657",
+   "type": "file",
+   "name": "/package-lock.json",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "152701be0aab6bc285cb5929475f58a8c16d7446"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "5426dec5e38532e2297beab4142399d1ea7f4990e09390256311772e4d3f092f"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:npm/%40typescript-eslint/parser@8.75.0?package-id=7c83dab628739b0b",
+   "dependsOn": [
+    "pkg:npm/%40typescript-eslint/scope-manager@8.75.0?package-id=f7152462506dc8ae",
+    "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
+    "pkg:npm/%40typescript-eslint/typescript-estree@8.75.0?package-id=053ff280cdc69151",
+    "pkg:npm/%40typescript-eslint/visitor-keys@8.75.0?package-id=134012247e69740b",
+    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40cacheable/memory@2.2.0?package-id=7df1212734813034",
+   "dependsOn": [
+    "pkg:npm/%40cacheable/utils@2.5.0?package-id=fecfb4351671fce4",
+    "pkg:npm/%40keyv/bigmap@1.3.1?package-id=6b503e28d88355b7",
+    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
+    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376",
+    "pkg:npm/keyv@5.6.0?package-id=c4dc93e9e18af7dc"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40cacheable/utils@2.5.0?package-id=fecfb4351671fce4",
+   "dependsOn": [
+    "pkg:npm/hashery@1.5.1?package-id=4388c761d063d97d",
+    "pkg:npm/keyv@5.6.0?package-id=c4dc93e9e18af7dc"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40eslint-community/eslint-utils@4.10.1?package-id=3cdb04087c0ca8a6",
+   "dependsOn": [
+    "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
+    "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40eslint/config-array@0.23.7?package-id=1baf8e7636099c8b",
+   "dependsOn": [
+    "pkg:npm/%40eslint/object-schema@3.0.5?package-id=819601db1bb37da7",
+    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
+    "pkg:npm/minimatch@11.0.12?package-id=5574a65f0f79f943"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40eslint/config-helpers@0.7.0?package-id=5fcdfbcbc1e56cb8",
+   "dependsOn": [
+    "pkg:npm/%40eslint/core@1.2.1?package-id=94b41c11dc78b99b"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40eslint/core@1.2.1?package-id=94b41c11dc78b99b",
+   "dependsOn": [
+    "pkg:npm/%40types/json-schema@7.0.15?package-id=226022ad3e774ebd"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40eslint/plugin-kit@0.7.3?package-id=71add253635a0818",
+   "dependsOn": [
+    "pkg:npm/%40eslint/core@1.2.1?package-id=94b41c11dc78b99b",
+    "pkg:npm/levn@0.4.1?package-id=41275752e011cad2"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40humanfs/core@0.19.2?package-id=0aa69b00319208ce",
+   "dependsOn": [
+    "pkg:npm/%40humanfs/types@0.15.0?package-id=bbb11ed5c6ff0b5b"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40humanfs/node@0.16.8?package-id=63ac054aaca0f64d",
+   "dependsOn": [
+    "pkg:npm/%40humanfs/core@0.19.2?package-id=0aa69b00319208ce",
+    "pkg:npm/%40humanfs/types@0.15.0?package-id=bbb11ed5c6ff0b5b",
+    "pkg:npm/%40humanwhocodes/retry@0.4.3?package-id=0d93bc811a31af26"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40keyv/bigmap@1.3.1?package-id=6b503e28d88355b7",
+   "dependsOn": [
+    "pkg:npm/hashery@1.5.1?package-id=4388c761d063d97d",
+    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
+    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40typescript-eslint/project-service@8.75.0?package-id=c83bfa44bd1b530a",
+   "dependsOn": [
+    "pkg:npm/%40typescript-eslint/tsconfig-utils@8.75.0?package-id=9c8e2a342912948b",
+    "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
+    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40typescript-eslint/scope-manager@8.75.0?package-id=f7152462506dc8ae",
+   "dependsOn": [
+    "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
+    "pkg:npm/%40typescript-eslint/visitor-keys@8.75.0?package-id=134012247e69740b"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40typescript-eslint/typescript-estree@8.75.0?package-id=053ff280cdc69151",
+   "dependsOn": [
+    "pkg:npm/%40typescript-eslint/project-service@8.75.0?package-id=c83bfa44bd1b530a",
+    "pkg:npm/%40typescript-eslint/tsconfig-utils@8.75.0?package-id=9c8e2a342912948b",
+    "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
+    "pkg:npm/%40typescript-eslint/visitor-keys@8.75.0?package-id=134012247e69740b",
+    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
+    "pkg:npm/minimatch@11.0.12?package-id=5574a65f0f79f943",
+    "pkg:npm/semver@7.8.6?package-id=0be4804fb6e23f3b",
+    "pkg:npm/tinyglobby@0.2.17?package-id=bb22278e2058089b",
+    "pkg:npm/ts-api-utils@2.5.0?package-id=ae72f17b6951bc05"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40typescript-eslint/visitor-keys@8.75.0?package-id=134012247e69740b",
+   "dependsOn": [
+    "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
+    "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
+    "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf"
+   ]
+  },
+  {
+   "ref": "pkg:npm/ajv@6.15.0?package-id=327b8f21d33cf86f",
+   "dependsOn": [
+    "pkg:npm/fast-deep-equal@3.1.3?package-id=5dcd27213b9411fd",
+    "pkg:npm/fast-json-stable-stringify@2.1.0?package-id=d66f357193339d8b",
+    "pkg:npm/json-schema-traverse@0.4.1?package-id=f588fc0627ad6a47",
+    "pkg:npm/uri-js@4.4.1?package-id=c0f1479e898f3810"
+   ]
+  },
+  {
+   "ref": "pkg:npm/brace-expansion@5.1.4?package-id=cdc9503de98586b3",
+   "dependsOn": [
+    "pkg:npm/balanced-match@4.0.4?package-id=702d5c544613a42c"
+   ]
+  },
+  {
+   "ref": "pkg:npm/cacheable@2.5.0?package-id=4beebebc3201d776",
+   "dependsOn": [
+    "pkg:npm/%40cacheable/memory@2.2.0?package-id=7df1212734813034",
+    "pkg:npm/%40cacheable/utils@2.5.0?package-id=fecfb4351671fce4",
+    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
+    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376",
+    "pkg:npm/keyv@5.6.0?package-id=c4dc93e9e18af7dc",
+    "pkg:npm/qified@0.10.1?package-id=6a25e13795eacb8f"
+   ]
+  },
+  {
+   "ref": "pkg:npm/cross-spawn@7.1.2?package-id=7c0d679190eefd84",
+   "dependsOn": [
+    "pkg:npm/path-key@3.1.1?package-id=f9cf628256388076",
+    "pkg:npm/shebang-command@2.0.0?package-id=14d8b5cbe6162ddd",
+    "pkg:npm/which@2.0.2?package-id=414763db2a64d1aa"
+   ]
+  },
+  {
+   "ref": "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
+   "dependsOn": [
+    "pkg:npm/ms@2.1.3?package-id=bb1077662b3cb7e0"
+   ]
+  },
+  {
+   "ref": "pkg:npm/eslint-scope@9.1.3?package-id=2baf82a2dcce3465",
+   "dependsOn": [
+    "pkg:npm/%40types/estree@1.0.11?package-id=c39659d24e07a1e9",
+    "pkg:npm/estraverse@5.3.0?package-id=9b8d7f03494d21cb"
+   ]
+  },
+  {
+   "ref": "pkg:npm/eslint@10.17.0?package-id=dab2d2a9bde39edc",
+   "dependsOn": [
+    "pkg:npm/%40eslint-community/eslint-utils@4.10.1?package-id=3cdb04087c0ca8a6",
+    "pkg:npm/%40eslint-community/regexpp@4.12.4?package-id=c2066f42c86f95f0",
+    "pkg:npm/%40eslint/config-array@0.23.7?package-id=1baf8e7636099c8b",
+    "pkg:npm/%40eslint/config-helpers@0.7.0?package-id=5fcdfbcbc1e56cb8",
+    "pkg:npm/%40eslint/core@1.2.1?package-id=94b41c11dc78b99b",
+    "pkg:npm/%40eslint/plugin-kit@0.7.3?package-id=71add253635a0818",
+    "pkg:npm/%40humanfs/node@0.16.8?package-id=63ac054aaca0f64d",
+    "pkg:npm/%40humanwhocodes/module-importer@1.0.1?package-id=cc0e4105ab5c13c2",
+    "pkg:npm/%40humanwhocodes/retry@0.4.3?package-id=0d93bc811a31af26",
+    "pkg:npm/%40types/estree@1.0.11?package-id=c39659d24e07a1e9",
+    "pkg:npm/ajv@6.15.0?package-id=327b8f21d33cf86f",
+    "pkg:npm/cross-spawn@7.1.2?package-id=7c0d679190eefd84",
+    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
+    "pkg:npm/escape-string-regexp@4.0.0?package-id=187134a6087c893e",
+    "pkg:npm/eslint-scope@9.1.3?package-id=2baf82a2dcce3465",
+    "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
+    "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf",
+    "pkg:npm/espree@11.2.0?package-id=85593a3226db0c86",
+    "pkg:npm/esquery@1.7.0?package-id=91d7a515c5c689da",
+    "pkg:npm/esutils@2.0.3?package-id=846774107b5a29fd",
+    "pkg:npm/fast-deep-equal@3.1.3?package-id=5dcd27213b9411fd",
+    "pkg:npm/file-entry-cache@11.1.5?package-id=8c587e4b86021a41",
+    "pkg:npm/find-up@5.0.0?package-id=57bb88830be127a9",
+    "pkg:npm/glob-parent@6.0.2?package-id=1644b4942c7696f6",
+    "pkg:npm/ignore@5.3.2?package-id=003647bf04ac7b3e",
+    "pkg:npm/imurmurhash@0.1.4?package-id=569dd93d7117b5fb",
+    "pkg:npm/is-glob@4.0.3?package-id=6a2e0a343ed2b45b",
+    "pkg:npm/json-stable-stringify-without-jsonify@1.0.1?package-id=82f3712232782f20",
+    "pkg:npm/minimatch@11.0.12?package-id=5574a65f0f79f943",
+    "pkg:npm/natural-compare@1.4.0?package-id=da3a9ae8896b29c2",
+    "pkg:npm/optionator@0.9.4?package-id=003b7af4e51db83f"
+   ]
+  },
+  {
+   "ref": "pkg:npm/espree@11.2.0?package-id=85593a3226db0c86",
+   "dependsOn": [
+    "pkg:npm/acorn-jsx@5.3.2?package-id=ce1cd2bfc526c0fd",
+    "pkg:npm/acorn@8.19.2?package-id=9a8c2089c072244b",
+    "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
+    "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf"
+   ]
+  },
+  {
+   "ref": "pkg:npm/esquery@1.7.0?package-id=91d7a515c5c689da",
+   "dependsOn": [
+    "pkg:npm/estraverse@5.3.0?package-id=9b8d7f03494d21cb"
+   ]
+  },
+  {
+   "ref": "pkg:npm/file-entry-cache@11.1.5?package-id=8c587e4b86021a41",
+   "dependsOn": [
+    "pkg:npm/flat-cache@6.1.23?package-id=a304bd11e7212768"
+   ]
+  },
+  {
+   "ref": "pkg:npm/find-up@5.0.0?package-id=57bb88830be127a9",
+   "dependsOn": [
+    "pkg:npm/locate-path@6.0.0?package-id=af42871661964f9a",
+    "pkg:npm/path-exists@4.0.0?package-id=7c130f49f1f39739"
+   ]
+  },
+  {
+   "ref": "pkg:npm/flat-cache@6.1.23?package-id=a304bd11e7212768",
+   "dependsOn": [
+    "pkg:npm/cacheable@2.5.0?package-id=4beebebc3201d776",
+    "pkg:npm/flatted@3.6.1?package-id=daf15240afcfd7a5",
+    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
+    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376"
+   ]
+  },
+  {
+   "ref": "pkg:npm/gir-root@0.0.0?package-id=9c76d1e98623b8d8",
+   "dependsOn": [
+    "pkg:npm/%40typescript-eslint/parser@8.75.0?package-id=7c83dab628739b0b"
+   ]
+  },
+  {
+   "ref": "pkg:npm/glob-parent@6.0.2?package-id=1644b4942c7696f6",
+   "dependsOn": [
+    "pkg:npm/is-glob@4.0.3?package-id=6a2e0a343ed2b45b"
+   ]
+  },
+  {
+   "ref": "pkg:npm/hashery@1.5.1?package-id=4388c761d063d97d",
+   "dependsOn": [
+    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
+    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376"
+   ]
+  },
+  {
+   "ref": "pkg:npm/is-glob@4.0.3?package-id=6a2e0a343ed2b45b",
+   "dependsOn": [
+    "pkg:npm/is-extglob@2.1.1?package-id=b2879743f62f2c47"
+   ]
+  },
+  {
+   "ref": "pkg:npm/keyv@5.6.0?package-id=c4dc93e9e18af7dc",
+   "dependsOn": [
+    "pkg:npm/%40keyv/serialize@1.1.1?package-id=8f3f6c041e554e48"
+   ]
+  },
+  {
+   "ref": "pkg:npm/levn@0.4.1?package-id=41275752e011cad2",
+   "dependsOn": [
+    "pkg:npm/prelude-ls@1.2.1?package-id=ff4ba682fadccfd7",
+    "pkg:npm/type-check@0.4.0?package-id=eddf5c9020bedb8c"
+   ]
+  },
+  {
+   "ref": "pkg:npm/locate-path@6.0.0?package-id=af42871661964f9a",
+   "dependsOn": [
+    "pkg:npm/p-locate@5.0.0?package-id=5ae0e6d2f158b829"
+   ]
+  },
+  {
+   "ref": "pkg:npm/minimatch@11.0.12?package-id=5574a65f0f79f943",
+   "dependsOn": [
+    "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0?package-id=a39aab703f09f16b",
+    "pkg:npm/brace-expansion@5.1.4?package-id=cdc9503de98586b3"
+   ]
+  },
+  {
+   "ref": "pkg:npm/optionator@0.9.4?package-id=003b7af4e51db83f",
+   "dependsOn": [
+    "pkg:npm/deep-is@0.1.4?package-id=d99c7818c786a3dd",
+    "pkg:npm/fast-levenshtein@2.0.6?package-id=ea6494cbb297ebd7",
+    "pkg:npm/levn@0.4.1?package-id=41275752e011cad2",
+    "pkg:npm/prelude-ls@1.2.1?package-id=ff4ba682fadccfd7",
+    "pkg:npm/type-check@0.4.0?package-id=eddf5c9020bedb8c",
+    "pkg:npm/word-wrap@1.2.5?package-id=4e5db7d18474301e"
+   ]
+  },
+  {
+   "ref": "pkg:npm/p-limit@3.1.0?package-id=bdf7b3073a60eac3",
+   "dependsOn": [
+    "pkg:npm/yocto-queue@0.1.0?package-id=813268dedfe3539f"
+   ]
+  },
+  {
+   "ref": "pkg:npm/p-locate@5.0.0?package-id=5ae0e6d2f158b829",
+   "dependsOn": [
+    "pkg:npm/p-limit@3.1.0?package-id=bdf7b3073a60eac3"
+   ]
+  },
+  {
+   "ref": "pkg:npm/qified@0.10.1?package-id=6a25e13795eacb8f",
+   "dependsOn": [
+    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
+    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376"
+   ]
+  },
+  {
+   "ref": "pkg:npm/shebang-command@2.0.0?package-id=14d8b5cbe6162ddd",
+   "dependsOn": [
+    "pkg:npm/shebang-regex@3.0.0?package-id=b86e26fe1fc6c7c9"
+   ]
+  },
+  {
+   "ref": "pkg:npm/tinyglobby@0.2.17?package-id=bb22278e2058089b",
+   "dependsOn": [
+    "pkg:npm/fdir@6.5.0?package-id=4d9064c107e69a4e",
+    "pkg:npm/picomatch@4.0.7?package-id=d27ea56c3adb6f6f"
+   ]
+  },
+  {
+   "ref": "pkg:npm/type-check@0.4.0?package-id=eddf5c9020bedb8c",
+   "dependsOn": [
+    "pkg:npm/prelude-ls@1.2.1?package-id=ff4ba682fadccfd7"
+   ]
+  },
+  {
+   "ref": "pkg:npm/uri-js@4.4.1?package-id=c0f1479e898f3810",
+   "dependsOn": [
+    "pkg:npm/punycode@2.3.1?package-id=6a23e69bfea7fad3"
+   ]
+  },
+  {
+   "ref": "pkg:npm/which@2.0.2?package-id=414763db2a64d1aa",
+   "dependsOn": [
+    "pkg:npm/isexe@2.0.0?package-id=18556628c2ed871d"
+   ]
+  }
+ ]
+}

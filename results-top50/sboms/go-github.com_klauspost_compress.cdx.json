@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:078c450b-cb72-43b2-a34a-5c635789b422",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:53:22+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/klauspost/compress@v1.20.5?package-id=6ad5aaf53a902dba",
+   "type": "library",
+   "name": "github.com/klauspost/compress",
+   "version": "v1.20.5",
+   "cpe": "cpe:2.3:a:klauspost:compress:v1.20.5:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/klauspost/compress@v1.20.5"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/klauspost/compress@v1.20.5?package-id=6ad5aaf53a902dba",
+   "type": "library",
+   "name": "github.com/klauspost/compress",
+   "version": "v1.20.5",
+   "cpe": "cpe:2.3:a:klauspost:compress:v1.20.5:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/klauspost/compress@v1.20.5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXlrwSs="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "a6b19ec3a97bc83f326e8538d011eb81c85cc035"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "9b61cf178a26c0070a5948829f29166a80dddd6c93c2c43d5cd3494d69036bcc"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

@@ -1,0 +1,118 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:a483f317-1b00-47cf-b9ce-b9f8a9808071",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:53:13+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/go.uber.org/zap@v1.28.0?package-id=25dd85e1ded5b566",
+   "type": "library",
+   "name": "go.uber.org/zap",
+   "version": "v1.28.0",
+   "purl": "pkg:golang/go.uber.org/zap@v1.28.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/go.uber.org/multierr@v1.10.0?package-id=2c5c0a8694f23925",
+   "type": "library",
+   "name": "go.uber.org/multierr",
+   "version": "v1.10.0",
+   "purl": "pkg:golang/go.uber.org/multierr@v1.10.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:S0h4aNzvfcFsC3dRF1jLoaov7oRaKqRGC/pUEJ2yvPQ="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/go.uber.org/zap@v1.28.0?package-id=25dd85e1ded5b566",
+   "type": "library",
+   "name": "go.uber.org/zap",
+   "version": "v1.28.0",
+   "purl": "pkg:golang/go.uber.org/zap@v1.28.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:IZzaP1Fv73/T/pBMLk4VutPl36uNC+OSUh3JLG3FIjo="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "f23127d092a84b4199f3d727aadcee5a03b3fa91"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "46c5927ac270938b84338182a1790325d76283a1ff6f4a509c3eb86694617865"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/go.uber.org/zap@v1.28.0?package-id=25dd85e1ded5b566",
+   "dependsOn": [
+    "pkg:golang/go.uber.org/multierr@v1.10.0?package-id=2c5c0a8694f23925"
+   ]
+  }
+ ]
+}

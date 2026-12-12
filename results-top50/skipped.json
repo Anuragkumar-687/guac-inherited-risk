@@ -1,0 +1,17 @@
+[
+  {
+    "ecosystem": "pypi",
+    "name": "odoo",
+    "reason": "  cause: Because there is no version of odoo==1.0 and your project depends on odoo==1.0, we can conclude that your project's requirements are unsatisfiable."
+  },
+  {
+    "ecosystem": "pypi",
+    "name": "sphinx",
+    "reason": "hint: The `requires-python` value (>=3.12) includes Python versions that are not supported by your dependencies (e.g., sphinx==9.2.0 only supports >=3.13). Consider using a more restrictive `requires-"
+  },
+  {
+    "ecosystem": "go",
+    "name": "google.golang.org/genproto",
+    "reason": "\tgoogle.golang.org/genproto/...: malformed import path \"google.golang.org/genproto/...\": invalid path element \"...\""
+  }
+]

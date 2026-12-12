@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:120c9ff0-0cb5-4512-9982-105a4b1d082a",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:50:10+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/stretchr/testify@v1.12.1?package-id=d64a25dace8d069c",
+   "type": "library",
+   "name": "github.com/stretchr/testify",
+   "version": "v1.12.1",
+   "cpe": "cpe:2.3:a:stretchr:testify:v1.12.1:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/stretchr/testify@v1.12.1"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/stretchr/testify@v1.12.1?package-id=d64a25dace8d069c",
+   "type": "library",
+   "name": "github.com/stretchr/testify",
+   "version": "v1.12.1",
+   "cpe": "cpe:2.3:a:stretchr:testify:v1.12.1:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/stretchr/testify@v1.12.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3444ddee820b08cf29fd7561d809c3dd877c7c73"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "8d1098f8660889de02eca55ecaad3b3da0abe3239f61d040cbdd3efb8f366fdf"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:0b5735ee-1811-4e86-911c-24c6c36a6b5d",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:51:13+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/google/uuid@v1.6.0?package-id=f6424607fde0264b",
+   "type": "library",
+   "name": "github.com/google/uuid",
+   "version": "v1.6.0",
+   "cpe": "cpe:2.3:a:google:uuid:v1.6.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/google/uuid@v1.6.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/google/uuid@v1.6.0?package-id=f6424607fde0264b",
+   "type": "library",
+   "name": "github.com/google/uuid",
+   "version": "v1.6.0",
+   "cpe": "cpe:2.3:a:google:uuid:v1.6.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/google/uuid@v1.6.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "8f0b92c713288f8425fac17b7f31a444d96af0e0"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "34703ed005a1a20c934f62972b55b415a055d7bd17b92c947a829fd4d63d998d"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:a1c4e844-6715-413a-a8e9-bcf255a03e83",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:53:31+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/spf13/cast@v1.10.0?package-id=b759ce340b0f2e0e",
+   "type": "library",
+   "name": "github.com/spf13/cast",
+   "version": "v1.10.0",
+   "cpe": "cpe:2.3:a:spf13:cast:v1.10.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/cast@v1.10.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/spf13/cast@v1.10.0?package-id=b759ce340b0f2e0e",
+   "type": "library",
+   "name": "github.com/spf13/cast",
+   "version": "v1.10.0",
+   "cpe": "cpe:2.3:a:spf13:cast:v1.10.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/cast@v1.10.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:h2x0u2shc1QuLHfxi+cTJvs30+ZAHOGRic8uyGTDWxY="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "5ccc63cf1eb7aefde31b99e7af41d410415857f6"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ad6efa6d3497dd5693ca5742564d7afaa65b0a59d0c7f72b2a17f714245a309f"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

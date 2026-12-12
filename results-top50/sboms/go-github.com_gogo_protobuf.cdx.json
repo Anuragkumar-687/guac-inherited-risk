@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:3b21338d-497c-419e-9c73-e6b62de97403",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:50:54+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/gogo/protobuf@v1.3.2?package-id=bd0ec7045718a6c6",
+   "type": "library",
+   "name": "github.com/gogo/protobuf",
+   "version": "v1.3.2",
+   "cpe": "cpe:2.3:a:gogo:protobuf:v1.3.2:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/gogo/protobuf@v1.3.2"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/gogo/protobuf@v1.3.2?package-id=bd0ec7045718a6c6",
+   "type": "library",
+   "name": "github.com/gogo/protobuf",
+   "version": "v1.3.2",
+   "cpe": "cpe:2.3:a:gogo:protobuf:v1.3.2:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/gogo/protobuf@v1.3.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:Ov1cvc58UF3b5XjBnZv7+opcTcQFZebYjWzi34vdm4Q="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "13d69d7573c341bb507950cea41081d4fd654d0f"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "649998394c96089d0a22f137831e7c793f23bf1fe12de5f7b480ad4947798677"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

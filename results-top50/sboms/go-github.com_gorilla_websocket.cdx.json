@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:9601029a-5325-40fe-99b2-a92f2b480cba",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:52:49+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/gorilla/websocket@v1.5.3?package-id=d0ddfa4986a26dab",
+   "type": "library",
+   "name": "github.com/gorilla/websocket",
+   "version": "v1.5.3",
+   "cpe": "cpe:2.3:a:gorilla:websocket:v1.5.3:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/gorilla/websocket@v1.5.3"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/gorilla/websocket@v1.5.3?package-id=d0ddfa4986a26dab",
+   "type": "library",
+   "name": "github.com/gorilla/websocket",
+   "version": "v1.5.3",
+   "cpe": "cpe:2.3:a:gorilla:websocket:v1.5.3:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/gorilla/websocket@v1.5.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:saDtZ6Pbx/0u+bgYQ3q96pZgCzfhKXGPqt7kZ72aNNg="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "d386b453507baf068ca8e99cca1b50e3694a44c1"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2860c11fe67d0ff4c320f31ad9c70cfaf2194b21496c4d7f2c3ab14082e78a52"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

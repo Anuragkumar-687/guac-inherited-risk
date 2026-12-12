@@ -1,0 +1,78 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:7cdb167d-d9bc-4257-9b8d-03487df69df0",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:52:07+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/go.uber.org/atomic@v1.12.0?package-id=f73e83b438801ee2",
+   "type": "library",
+   "name": "go.uber.org/atomic",
+   "version": "v1.12.0",
+   "purl": "pkg:golang/go.uber.org/atomic@v1.12.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/go.uber.org/atomic@v1.12.0?package-id=f73e83b438801ee2",
+   "type": "library",
+   "name": "go.uber.org/atomic",
+   "version": "v1.12.0",
+   "purl": "pkg:golang/go.uber.org/atomic@v1.12.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:BvcXdFKuviU4fTL/f+SxdQ5qJX/Jix8pAkgdUcb3XOE="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "35a913aab42770d82eef63b0dcb23381906abb30"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2dd15fa610231a5af4d2293001f3362e5eb19b164148f24e67ed60b8610b3d2d"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

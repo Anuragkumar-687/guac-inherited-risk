@@ -1,0 +1,84 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:e6f814e1-fae3-4099-92eb-4aab8649d012",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:50:42+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/google/go-cmp@v0.7.0?package-id=473d0adb4b419c7e",
+   "type": "library",
+   "name": "github.com/google/go-cmp",
+   "version": "v0.7.0",
+   "cpe": "cpe:2.3:a:google:go-cmp:v0.7.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/google/go-cmp@v0.7.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/google/go-cmp@v0.7.0?package-id=473d0adb4b419c7e",
+   "type": "library",
+   "name": "github.com/google/go-cmp",
+   "version": "v0.7.0",
+   "cpe": "cpe:2.3:a:google:go-cmp:v0.7.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/google/go-cmp@v0.7.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:google:go_cmp:v0.7.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "a7bd544a99281e8c199ca09e4b4d2042b16c7d70"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b2338e8d02c022dfc47a24951a18d8fec4f5a865a12c8ae946ba463bbbfe5565"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

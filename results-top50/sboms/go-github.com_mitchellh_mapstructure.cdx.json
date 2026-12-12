@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:3064e2e2-9d84-453b-985c-996a0eb8315b",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:53:26+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/mitchellh/mapstructure@v1.5.0?package-id=d7dc97acead2de58",
+   "type": "library",
+   "name": "github.com/mitchellh/mapstructure",
+   "version": "v1.5.0",
+   "cpe": "cpe:2.3:a:mitchellh:mapstructure:v1.5.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/mitchellh/mapstructure@v1.5.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/mitchellh/mapstructure@v1.5.0?package-id=d7dc97acead2de58",
+   "type": "library",
+   "name": "github.com/mitchellh/mapstructure",
+   "version": "v1.5.0",
+   "cpe": "cpe:2.3:a:mitchellh:mapstructure:v1.5.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/mitchellh/mapstructure@v1.5.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:jeMsZIYE/09sWLaz43PL7Gy6RuMjD2eJVyuac5Z2hdY="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3e6b756e5804287b0b902f2df0c787c3504bbdb8"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "154ae828229eac765dc4d49865a85f713fa769b743fc224146df25d5040e4366"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

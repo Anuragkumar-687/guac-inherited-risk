@@ -1,0 +1,212 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:9dcdd05c-54f1-4fcd-aa8f-bc6970311fe7",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:52:22+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/fatih/color@v1.19.0?package-id=71360e4063543be3",
+   "type": "library",
+   "name": "github.com/fatih/color",
+   "version": "v1.19.0",
+   "cpe": "cpe:2.3:a:fatih:color:v1.19.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/fatih/color@v1.19.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/fatih/color@v1.19.0?package-id=71360e4063543be3",
+   "type": "library",
+   "name": "github.com/fatih/color",
+   "version": "v1.19.0",
+   "cpe": "cpe:2.3:a:fatih:color:v1.19.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/fatih/color@v1.19.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:Zp3PiM21/9Ld6FzSKyL5c/BULoe/ONr9KlbYVOfG8+w="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/mattn/go-colorable@v0.1.14?package-id=08b5338f302cc464",
+   "type": "library",
+   "name": "github.com/mattn/go-colorable",
+   "version": "v0.1.14",
+   "cpe": "cpe:2.3:a:mattn:go-colorable:v0.1.14:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/mattn/go-colorable@v0.1.14",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:mattn:go_colorable:v0.1.14:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:9A9LHSqF/7dyVVX6g0U9cwm9pG3kP9gSzcuIPHPsaIE="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/mattn/go-isatty@v0.0.20?package-id=f4619afab7c4111c",
+   "type": "library",
+   "name": "github.com/mattn/go-isatty",
+   "version": "v0.0.20",
+   "cpe": "cpe:2.3:a:mattn:go-isatty:v0.0.20:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/mattn/go-isatty@v0.0.20",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:mattn:go_isatty:v0.0.20:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:xfD0iDuEKnDkl03q4limB+vH+GxLEtL/jb4xVJSWWEY="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/sys@v0.42.0?package-id=2e73d546efc74130",
+   "type": "library",
+   "name": "golang.org/x/sys",
+   "version": "v0.42.0",
+   "cpe": "cpe:2.3:a:golang:x\\/sys:v0.42.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/sys@v0.42.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:omrd2nAlyT5ESRdCLYdm3+fMfNFE/+Rf4bDIQImRJeo="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ee0c99eff7addcab3ef91c7c6349413f023ff40b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "13fadcabe41014a97f3daf8e89ad52d712fc6d9cd4dc42f1fabc1cddd46eab11"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/fatih/color@v1.19.0?package-id=71360e4063543be3",
+   "dependsOn": [
+    "pkg:golang/github.com/mattn/go-colorable@v0.1.14?package-id=08b5338f302cc464",
+    "pkg:golang/github.com/mattn/go-isatty@v0.0.20?package-id=f4619afab7c4111c",
+    "pkg:golang/golang.org/x/sys@v0.42.0?package-id=2e73d546efc74130"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/mattn/go-colorable@v0.1.14?package-id=08b5338f302cc464",
+   "dependsOn": [
+    "pkg:golang/github.com/mattn/go-isatty@v0.0.20?package-id=f4619afab7c4111c",
+    "pkg:golang/golang.org/x/sys@v0.42.0?package-id=2e73d546efc74130"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/mattn/go-isatty@v0.0.20?package-id=f4619afab7c4111c",
+   "dependsOn": [
+    "pkg:golang/golang.org/x/sys@v0.42.0?package-id=2e73d546efc74130"
+   ]
+  }
+ ]
+}

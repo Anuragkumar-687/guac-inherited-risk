@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:8a0cfdfd-b91c-4786-acc3-20de623fa8d3",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:51:30+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/golang.org/x/sync@v0.25.0?package-id=647cfacac7c845fd",
+   "type": "library",
+   "name": "golang.org/x/sync",
+   "version": "v0.25.0",
+   "cpe": "cpe:2.3:a:golang:x\\/sync:v0.25.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/sync@v0.25.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/golang.org/x/sync@v0.25.0?package-id=647cfacac7c845fd",
+   "type": "library",
+   "name": "golang.org/x/sync",
+   "version": "v0.25.0",
+   "cpe": "cpe:2.3:a:golang:x\\/sync:v0.25.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/sync@v0.25.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:dJnifr0nMV8/SBnBvdo4eSGGnrc3O4FFx6IqvtLcmRs="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "8836f6543f1a388d0c71be1dfda23b41a1613415"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "40fb03cf63e7719eabf5ce32ac31a530e31abd9e879158c069d9c9e4492aaa55"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

@@ -1,0 +1,159 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:cdeed442-9821-49d1-a475-0044c062a780",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:52:39+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/gopkg.in/check.v1@v1.0.0-20201130134442-10cb98267c6c?package-id=f3606cbd54002165",
+   "type": "library",
+   "name": "gopkg.in/check.v1",
+   "version": "v1.0.0-20201130134442-10cb98267c6c",
+   "purl": "pkg:golang/gopkg.in/check.v1@v1.0.0-20201130134442-10cb98267c6c"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/kr/pretty@v0.2.1?package-id=9e2d6cbaa766f720",
+   "type": "library",
+   "name": "github.com/kr/pretty",
+   "version": "v0.2.1",
+   "cpe": "cpe:2.3:a:kr:pretty:v0.2.1:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/kr/pretty@v0.2.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:Fmg33tUaq4/8ym9TJN1x7sLJnHVwhP33CNkpYV/7rwI="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/kr/text@v0.1.0?package-id=1fade211bb746857",
+   "type": "library",
+   "name": "github.com/kr/text",
+   "version": "v0.1.0",
+   "cpe": "cpe:2.3:a:kr:text:v0.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/kr/text@v0.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:45sCR5RtlFHMR4UwH9sdQ5TC8v0qDQCHnXt+kaKSTVE="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/gopkg.in/check.v1@v1.0.0-20201130134442-10cb98267c6c?package-id=f3606cbd54002165",
+   "type": "library",
+   "name": "gopkg.in/check.v1",
+   "version": "v1.0.0-20201130134442-10cb98267c6c",
+   "purl": "pkg:golang/gopkg.in/check.v1@v1.0.0-20201130134442-10cb98267c6c",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:Hei/4ADfdWqJk1ZMxUNpqntNwaWcugrBjAiHlqqRiVk="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "6269f4bb6d60b8cfc363b00a6c5d358bf2038634"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "15f6f464b00d258d9fc3e7f207345b28933c87d27280fe1b9ea4e9bc00f5c547"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/gopkg.in/check.v1@v1.0.0-20201130134442-10cb98267c6c?package-id=f3606cbd54002165",
+   "dependsOn": [
+    "pkg:golang/github.com/kr/pretty@v0.2.1?package-id=9e2d6cbaa766f720"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/kr/pretty@v0.2.1?package-id=9e2d6cbaa766f720",
+   "dependsOn": [
+    "pkg:golang/github.com/kr/text@v0.1.0?package-id=1fade211bb746857"
+   ]
+  }
+ ]
+}

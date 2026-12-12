@@ -1,0 +1,84 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:1e5bcaf7-8d64-474a-ba3d-191133205280",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:50:27+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/golang.org/x/net@v0.65.0?package-id=aae948b1ac7e1326",
+   "type": "library",
+   "name": "golang.org/x/net",
+   "version": "v0.65.0",
+   "cpe": "cpe:2.3:a:golang:networking:v0.65.0:*:*:*:*:go:*:*",
+   "purl": "pkg:golang/golang.org/x/net@v0.65.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/golang.org/x/net@v0.65.0?package-id=aae948b1ac7e1326",
+   "type": "library",
+   "name": "golang.org/x/net",
+   "version": "v0.65.0",
+   "cpe": "cpe:2.3:a:golang:networking:v0.65.0:*:*:*:*:go:*:*",
+   "purl": "pkg:golang/golang.org/x/net@v0.65.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:golang:net:v0.65.0:*:*:*:*:go:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:NiZK95UyWpPSIeZVsl5H2z+a8qIkbdgqW0FklA2Bpmw="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "24bed2188549af51b5d0d8f3abcc0023d4f67743"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "68929e68596ee571088771dc93bbd3cb1eb04488c07f5a0d24303902139838a2"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

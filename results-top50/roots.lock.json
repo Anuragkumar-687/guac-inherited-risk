@@ -1,0 +1,1325 @@
+[
+  {
+    "components": 23,
+    "ecosystem": "npm",
+    "name": "typescript",
+    "origin": "file:///sboms/npm-typescript.cdx.json",
+    "purl": "pkg:npm/typescript@7.0.2",
+    "sbom_edges": 1,
+    "version": "7.0.2"
+  },
+  {
+    "components": 78,
+    "ecosystem": "npm",
+    "name": "eslint",
+    "origin": "file:///sboms/npm-eslint.cdx.json",
+    "purl": "pkg:npm/eslint@10.17.0",
+    "sbom_edges": 108,
+    "version": "10.17.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "npm",
+    "name": "react",
+    "origin": "file:///sboms/npm-react.cdx.json",
+    "purl": "pkg:npm/react@19.3.1",
+    "sbom_edges": 1,
+    "version": "19.3.1"
+  },
+  {
+    "components": 27,
+    "ecosystem": "npm",
+    "name": "mocha",
+    "origin": "file:///sboms/npm-mocha.cdx.json",
+    "purl": "pkg:npm/mocha@12.0.3",
+    "sbom_edges": 28,
+    "version": "12.0.3"
+  },
+  {
+    "components": 4,
+    "ecosystem": "npm",
+    "name": "@types/node",
+    "origin": "file:///sboms/npm-types_node.cdx.json",
+    "purl": "pkg:npm/@types/node@26.6.12",
+    "sbom_edges": 2,
+    "version": "26.6.12"
+  },
+  {
+    "components": 305,
+    "ecosystem": "npm",
+    "name": "jest",
+    "origin": "file:///sboms/npm-jest.cdx.json",
+    "purl": "pkg:npm/jest@30.5.2",
+    "sbom_edges": 653,
+    "version": "30.5.2"
+  },
+  {
+    "components": 3,
+    "ecosystem": "npm",
+    "name": "prettier",
+    "origin": "file:///sboms/npm-prettier.cdx.json",
+    "purl": "pkg:npm/prettier@3.10.2",
+    "sbom_edges": 1,
+    "version": "3.10.2"
+  },
+  {
+    "components": 64,
+    "ecosystem": "npm",
+    "name": "webpack",
+    "origin": "file:///sboms/npm-webpack.cdx.json",
+    "purl": "pkg:npm/webpack@5.113.0",
+    "sbom_edges": 93,
+    "version": "5.113.0"
+  },
+  {
+    "components": 5,
+    "ecosystem": "npm",
+    "name": "react-dom",
+    "origin": "file:///sboms/npm-react-dom.cdx.json",
+    "purl": "pkg:npm/react-dom@19.3.1",
+    "sbom_edges": 2,
+    "version": "19.3.1"
+  },
+  {
+    "components": 41,
+    "ecosystem": "npm",
+    "name": "@babel/core",
+    "origin": "file:///sboms/npm-babel_core.cdx.json",
+    "purl": "pkg:npm/@babel/core@8.1.7",
+    "sbom_edges": 57,
+    "version": "8.1.7"
+  },
+  {
+    "components": 48,
+    "ecosystem": "npm",
+    "name": "babel-loader",
+    "origin": "file:///sboms/npm-babel-loader.cdx.json",
+    "purl": "pkg:npm/babel-loader@10.1.1",
+    "sbom_edges": 63,
+    "version": "10.1.1"
+  },
+  {
+    "components": 205,
+    "ecosystem": "npm",
+    "name": "eslint-plugin-import",
+    "origin": "file:///sboms/npm-eslint-plugin-import.cdx.json",
+    "purl": "pkg:npm/eslint-plugin-import@2.32.0",
+    "sbom_edges": 506,
+    "version": "2.32.0"
+  },
+  {
+    "components": 12,
+    "ecosystem": "npm",
+    "name": "rimraf",
+    "origin": "file:///sboms/npm-rimraf.cdx.json",
+    "purl": "pkg:npm/rimraf@6.1.4",
+    "sbom_edges": 11,
+    "version": "6.1.4"
+  },
+  {
+    "components": 3,
+    "ecosystem": "npm",
+    "name": "chai",
+    "origin": "file:///sboms/npm-chai.cdx.json",
+    "purl": "pkg:npm/chai@6.3.0",
+    "sbom_edges": 1,
+    "version": "6.3.0"
+  },
+  {
+    "components": 45,
+    "ecosystem": "npm",
+    "name": "@types/jest",
+    "origin": "file:///sboms/npm-types_jest.cdx.json",
+    "purl": "pkg:npm/@types/jest@30.0.0",
+    "sbom_edges": 65,
+    "version": "30.0.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "npm",
+    "name": "lodash",
+    "origin": "file:///sboms/npm-lodash.cdx.json",
+    "purl": "pkg:npm/lodash@4.18.1",
+    "sbom_edges": 1,
+    "version": "4.18.1"
+  },
+  {
+    "components": 122,
+    "ecosystem": "npm",
+    "name": "@babel/preset-env",
+    "origin": "file:///sboms/npm-babel_preset-env.cdx.json",
+    "purl": "pkg:npm/@babel/preset-env@8.1.5",
+    "sbom_edges": 263,
+    "version": "8.1.5"
+  },
+  {
+    "components": 103,
+    "ecosystem": "npm",
+    "name": "babel-eslint",
+    "origin": "file:///sboms/npm-babel-eslint.cdx.json",
+    "purl": "pkg:npm/babel-eslint@10.1.0",
+    "sbom_edges": 150,
+    "version": "10.1.0"
+  },
+  {
+    "components": 52,
+    "ecosystem": "npm",
+    "name": "babel-core",
+    "origin": "file:///sboms/npm-babel-core.cdx.json",
+    "purl": "pkg:npm/babel-core@6.26.3",
+    "sbom_edges": 80,
+    "version": "6.26.3"
+  },
+  {
+    "components": 3,
+    "ecosystem": "npm",
+    "name": "husky",
+    "origin": "file:///sboms/npm-husky.cdx.json",
+    "purl": "pkg:npm/husky@9.1.7",
+    "sbom_edges": 1,
+    "version": "9.1.7"
+  },
+  {
+    "components": 31,
+    "ecosystem": "npm",
+    "name": "rollup",
+    "origin": "file:///sboms/npm-rollup.cdx.json",
+    "purl": "pkg:npm/rollup@4.70.2",
+    "sbom_edges": 2,
+    "version": "4.70.2"
+  },
+  {
+    "components": 3,
+    "ecosystem": "npm",
+    "name": "chalk",
+    "origin": "file:///sboms/npm-chalk.cdx.json",
+    "purl": "pkg:npm/chalk@6.0.1",
+    "sbom_edges": 1,
+    "version": "6.0.1"
+  },
+  {
+    "components": 95,
+    "ecosystem": "npm",
+    "name": "@typescript-eslint/eslint-plugin",
+    "origin": "file:///sboms/npm-typescript-eslint_eslint-plugin.cdx.json",
+    "purl": "pkg:npm/@typescript-eslint/eslint-plugin@8.75.0",
+    "sbom_edges": 151,
+    "version": "8.75.0"
+  },
+  {
+    "components": 91,
+    "ecosystem": "npm",
+    "name": "@typescript-eslint/parser",
+    "origin": "file:///sboms/npm-typescript-eslint_parser.cdx.json",
+    "purl": "pkg:npm/@typescript-eslint/parser@8.75.0",
+    "sbom_edges": 132,
+    "version": "8.75.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "npm",
+    "name": "tslib",
+    "origin": "file:///sboms/npm-tslib.cdx.json",
+    "purl": "pkg:npm/tslib@2.9.1",
+    "sbom_edges": 1,
+    "version": "2.9.1"
+  },
+  {
+    "components": 42,
+    "ecosystem": "npm",
+    "name": "ts-node",
+    "origin": "file:///sboms/npm-ts-node.cdx.json",
+    "purl": "pkg:npm/ts-node@10.9.2",
+    "sbom_edges": 19,
+    "version": "10.9.2"
+  },
+  {
+    "components": 79,
+    "ecosystem": "npm",
+    "name": "eslint-config-prettier",
+    "origin": "file:///sboms/npm-eslint-config-prettier.cdx.json",
+    "purl": "pkg:npm/eslint-config-prettier@10.2.0",
+    "sbom_edges": 108,
+    "version": "10.2.0"
+  },
+  {
+    "components": 78,
+    "ecosystem": "npm",
+    "name": "webpack-cli",
+    "origin": "file:///sboms/npm-webpack-cli.cdx.json",
+    "purl": "pkg:npm/webpack-cli@7.3.3",
+    "sbom_edges": 109,
+    "version": "7.3.3"
+  },
+  {
+    "components": 4,
+    "ecosystem": "npm",
+    "name": "@types/react",
+    "origin": "file:///sboms/npm-types_react.cdx.json",
+    "purl": "pkg:npm/@types/react@19.3.3",
+    "sbom_edges": 2,
+    "version": "19.3.3"
+  },
+  {
+    "components": 317,
+    "ecosystem": "npm",
+    "name": "ts-jest",
+    "origin": "file:///sboms/npm-ts-jest.cdx.json",
+    "purl": "pkg:npm/ts-jest@29.4.15",
+    "sbom_edges": 670,
+    "version": "29.4.15"
+  },
+  {
+    "components": 16,
+    "ecosystem": "npm",
+    "name": "css-loader",
+    "origin": "file:///sboms/npm-css-loader.cdx.json",
+    "purl": "pkg:npm/css-loader@7.1.5",
+    "sbom_edges": 18,
+    "version": "7.1.5"
+  },
+  {
+    "components": 206,
+    "ecosystem": "npm",
+    "name": "eslint-plugin-react",
+    "origin": "file:///sboms/npm-eslint-plugin-react.cdx.json",
+    "purl": "pkg:npm/eslint-plugin-react@7.37.5",
+    "sbom_edges": 535,
+    "version": "7.37.5"
+  },
+  {
+    "components": 85,
+    "ecosystem": "npm",
+    "name": "eslint-plugin-prettier",
+    "origin": "file:///sboms/npm-eslint-plugin-prettier.cdx.json",
+    "purl": "pkg:npm/eslint-plugin-prettier@5.5.7",
+    "sbom_edges": 113,
+    "version": "5.5.7"
+  },
+  {
+    "components": 10,
+    "ecosystem": "npm",
+    "name": "cross-env",
+    "origin": "file:///sboms/npm-cross-env.cdx.json",
+    "purl": "pkg:npm/cross-env@10.1.0",
+    "sbom_edges": 8,
+    "version": "10.1.0"
+  },
+  {
+    "components": 190,
+    "ecosystem": "npm",
+    "name": "babel-cli",
+    "origin": "file:///sboms/npm-babel-cli.cdx.json",
+    "purl": "pkg:npm/babel-cli@6.26.0",
+    "sbom_edges": 439,
+    "version": "6.26.0"
+  },
+  {
+    "components": 28,
+    "ecosystem": "npm",
+    "name": "axios",
+    "origin": "file:///sboms/npm-axios.cdx.json",
+    "purl": "pkg:npm/axios@1.22.0",
+    "sbom_edges": 39,
+    "version": "1.22.0"
+  },
+  {
+    "components": 25,
+    "ecosystem": "npm",
+    "name": "vue",
+    "origin": "file:///sboms/npm-vue.cdx.json",
+    "purl": "pkg:npm/vue@3.5.47",
+    "sbom_edges": 41,
+    "version": "3.5.47"
+  },
+  {
+    "components": 67,
+    "ecosystem": "npm",
+    "name": "express",
+    "origin": "file:///sboms/npm-express.cdx.json",
+    "purl": "pkg:npm/express@5.3.0",
+    "sbom_edges": 125,
+    "version": "5.3.0"
+  },
+  {
+    "components": 68,
+    "ecosystem": "npm",
+    "name": "babel-preset-es2015",
+    "origin": "file:///sboms/npm-babel-preset-es2015.cdx.json",
+    "purl": "pkg:npm/babel-preset-es2015@6.24.1",
+    "sbom_edges": 156,
+    "version": "6.24.1"
+  },
+  {
+    "components": 16,
+    "ecosystem": "npm",
+    "name": "autoprefixer",
+    "origin": "file:///sboms/npm-autoprefixer.cdx.json",
+    "purl": "pkg:npm/autoprefixer@10.7.1",
+    "sbom_edges": 16,
+    "version": "10.7.1"
+  },
+  {
+    "components": 199,
+    "ecosystem": "npm",
+    "name": "webpack-dev-server",
+    "origin": "file:///sboms/npm-webpack-dev-server.cdx.json",
+    "purl": "pkg:npm/webpack-dev-server@6.2.1",
+    "sbom_edges": 458,
+    "version": "6.2.1"
+  },
+  {
+    "components": 80,
+    "ecosystem": "npm",
+    "name": "babel-preset-env",
+    "origin": "file:///sboms/npm-babel-preset-env.cdx.json",
+    "purl": "pkg:npm/babel-preset-env@1.7.0",
+    "sbom_edges": 181,
+    "version": "1.7.0"
+  },
+  {
+    "components": 65,
+    "ecosystem": "npm",
+    "name": "style-loader",
+    "origin": "file:///sboms/npm-style-loader.cdx.json",
+    "purl": "pkg:npm/style-loader@4.0.0",
+    "sbom_edges": 93,
+    "version": "4.0.0"
+  },
+  {
+    "components": 65,
+    "ecosystem": "npm",
+    "name": "tslint",
+    "origin": "file:///sboms/npm-tslint.cdx.json",
+    "purl": "pkg:npm/tslint@6.1.3",
+    "sbom_edges": 46,
+    "version": "6.1.3"
+  },
+  {
+    "components": 52,
+    "ecosystem": "npm",
+    "name": "@babel/cli",
+    "origin": "file:///sboms/npm-babel_cli.cdx.json",
+    "purl": "pkg:npm/@babel/cli@8.1.7",
+    "sbom_edges": 69,
+    "version": "8.1.7"
+  },
+  {
+    "components": 7,
+    "ecosystem": "npm",
+    "name": "lint-staged",
+    "origin": "file:///sboms/npm-lint-staged.cdx.json",
+    "purl": "pkg:npm/lint-staged@17.7.0",
+    "sbom_edges": 4,
+    "version": "17.7.0"
+  },
+  {
+    "components": 146,
+    "ecosystem": "npm",
+    "name": "gulp",
+    "origin": "file:///sboms/npm-gulp.cdx.json",
+    "purl": "pkg:npm/gulp@5.0.1",
+    "sbom_edges": 191,
+    "version": "5.0.1"
+  },
+  {
+    "components": 3,
+    "ecosystem": "npm",
+    "name": "sass-loader",
+    "origin": "file:///sboms/npm-sass-loader.cdx.json",
+    "purl": "pkg:npm/sass-loader@17.1.1",
+    "sbom_edges": 1,
+    "version": "17.1.1"
+  },
+  {
+    "components": 203,
+    "ecosystem": "npm",
+    "name": "node-sass",
+    "origin": "file:///sboms/npm-node-sass.cdx.json",
+    "purl": "pkg:npm/node-sass@9.0.0",
+    "sbom_edges": 407,
+    "version": "9.0.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "npm",
+    "name": "commander",
+    "origin": "file:///sboms/npm-commander.cdx.json",
+    "purl": "pkg:npm/commander@15.1.0",
+    "sbom_edges": 1,
+    "version": "15.1.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "numpy",
+    "origin": "file:///sboms/pypi-numpy.cdx.json",
+    "purl": "pkg:pypi/numpy@2.5.5",
+    "sbom_edges": 1,
+    "version": "2.5.5"
+  },
+  {
+    "components": 7,
+    "ecosystem": "pypi",
+    "name": "requests",
+    "origin": "file:///sboms/pypi-requests.cdx.json",
+    "purl": "pkg:pypi/requests@2.34.2",
+    "sbom_edges": 5,
+    "version": "2.34.2"
+  },
+  {
+    "components": 8,
+    "ecosystem": "pypi",
+    "name": "pytest",
+    "origin": "file:///sboms/pypi-pytest.cdx.json",
+    "purl": "pkg:pypi/pytest@9.2.0",
+    "sbom_edges": 6,
+    "version": "9.2.0"
+  },
+  {
+    "components": 6,
+    "ecosystem": "pypi",
+    "name": "pandas",
+    "origin": "file:///sboms/pypi-pandas.cdx.json",
+    "purl": "pkg:pypi/pandas@3.1.2",
+    "sbom_edges": 5,
+    "version": "3.1.2"
+  },
+  {
+    "components": 13,
+    "ecosystem": "pypi",
+    "name": "matplotlib",
+    "origin": "file:///sboms/pypi-matplotlib.cdx.json",
+    "purl": "pkg:pypi/matplotlib@3.11.2",
+    "sbom_edges": 12,
+    "version": "3.11.2"
+  },
+  {
+    "components": 4,
+    "ecosystem": "pypi",
+    "name": "scipy",
+    "origin": "file:///sboms/pypi-scipy.cdx.json",
+    "purl": "pkg:pypi/scipy@1.18.1",
+    "sbom_edges": 2,
+    "version": "1.18.1"
+  },
+  {
+    "components": 10,
+    "ecosystem": "pypi",
+    "name": "pytest-cov",
+    "origin": "file:///sboms/pypi-pytest-cov.cdx.json",
+    "purl": "pkg:pypi/pytest-cov@7.1.0",
+    "sbom_edges": 9,
+    "version": "7.1.0"
+  },
+  {
+    "components": 4,
+    "ecosystem": "pypi",
+    "name": "tqdm",
+    "origin": "file:///sboms/pypi-tqdm.cdx.json",
+    "purl": "pkg:pypi/tqdm@4.70.1",
+    "sbom_edges": 2,
+    "version": "4.70.1"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "click",
+    "origin": "file:///sboms/pypi-click.cdx.json",
+    "purl": "pkg:pypi/click@8.5.1",
+    "sbom_edges": 1,
+    "version": "8.5.1"
+  },
+  {
+    "components": 7,
+    "ecosystem": "pypi",
+    "name": "pydantic",
+    "origin": "file:///sboms/pypi-pydantic.cdx.json",
+    "purl": "pkg:pypi/pydantic@2.14.4",
+    "sbom_edges": 7,
+    "version": "2.14.4"
+  },
+  {
+    "components": 9,
+    "ecosystem": "pypi",
+    "name": "black",
+    "origin": "file:///sboms/pypi-black.cdx.json",
+    "purl": "pkg:pypi/black@26.12.0",
+    "sbom_edges": 7,
+    "version": "26.12.0"
+  },
+  {
+    "components": 9,
+    "ecosystem": "pypi",
+    "name": "scikit-learn",
+    "origin": "file:///sboms/pypi-scikit-learn.cdx.json",
+    "purl": "pkg:pypi/scikit-learn@1.10.0",
+    "sbom_edges": 8,
+    "version": "1.10.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "pyyaml",
+    "origin": "file:///sboms/pypi-pyyaml.cdx.json",
+    "purl": "pkg:pypi/pyyaml@6.0.4",
+    "sbom_edges": 1,
+    "version": "6.0.4"
+  },
+  {
+    "components": 6,
+    "ecosystem": "pypi",
+    "name": "flake8",
+    "origin": "file:///sboms/pypi-flake8.cdx.json",
+    "purl": "pkg:pypi/flake8@7.5.0",
+    "sbom_edges": 4,
+    "version": "7.5.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "setuptools",
+    "origin": "file:///sboms/pypi-setuptools.cdx.json",
+    "purl": "pkg:pypi/setuptools@84.2.1",
+    "sbom_edges": 1,
+    "version": "84.2.1"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "typing-extensions",
+    "origin": "file:///sboms/pypi-typing-extensions.cdx.json",
+    "purl": "pkg:pypi/typing-extensions@4.16.0",
+    "sbom_edges": 1,
+    "version": "4.16.0"
+  },
+  {
+    "components": 31,
+    "ecosystem": "pypi",
+    "name": "torch",
+    "origin": "file:///sboms/pypi-torch.cdx.json",
+    "purl": "pkg:pypi/torch@2.15.0",
+    "sbom_edges": 36,
+    "version": "2.15.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "six",
+    "origin": "file:///sboms/pypi-six.cdx.json",
+    "purl": "pkg:pypi/six@1.17.0",
+    "sbom_edges": 1,
+    "version": "1.17.0"
+  },
+  {
+    "components": 8,
+    "ecosystem": "pypi",
+    "name": "mypy",
+    "origin": "file:///sboms/pypi-mypy.cdx.json",
+    "purl": "pkg:pypi/mypy@2.4.1",
+    "sbom_edges": 7,
+    "version": "2.4.1"
+  },
+  {
+    "components": 4,
+    "ecosystem": "pypi",
+    "name": "python-dateutil",
+    "origin": "file:///sboms/pypi-python-dateutil.cdx.json",
+    "purl": "pkg:pypi/python-dateutil@4.0.0",
+    "sbom_edges": 2,
+    "version": "4.0.0"
+  },
+  {
+    "components": 5,
+    "ecosystem": "pypi",
+    "name": "beautifulsoup4",
+    "origin": "file:///sboms/pypi-beautifulsoup4.cdx.json",
+    "purl": "pkg:pypi/beautifulsoup4@4.15.0",
+    "sbom_edges": 3,
+    "version": "4.15.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "coverage",
+    "origin": "file:///sboms/pypi-coverage.cdx.json",
+    "purl": "pkg:pypi/coverage@7.18.0",
+    "sbom_edges": 1,
+    "version": "7.18.0"
+  },
+  {
+    "components": 30,
+    "ecosystem": "pypi",
+    "name": "twine",
+    "origin": "file:///sboms/pypi-twine.cdx.json",
+    "purl": "pkg:pypi/twine@7.0.0",
+    "sbom_edges": 34,
+    "version": "7.0.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "urllib3",
+    "origin": "file:///sboms/pypi-urllib3.cdx.json",
+    "purl": "pkg:pypi/urllib3@2.8.0",
+    "sbom_edges": 1,
+    "version": "2.8.0"
+  },
+  {
+    "components": 6,
+    "ecosystem": "pypi",
+    "name": "rich",
+    "origin": "file:///sboms/pypi-rich.cdx.json",
+    "purl": "pkg:pypi/rich@15.0.0",
+    "sbom_edges": 4,
+    "version": "15.0.0"
+  },
+  {
+    "components": 13,
+    "ecosystem": "pypi",
+    "name": "pre-commit",
+    "origin": "file:///sboms/pypi-pre-commit.cdx.json",
+    "purl": "pkg:pypi/pre-commit@4.7.0",
+    "sbom_edges": 12,
+    "version": "4.7.0"
+  },
+  {
+    "components": 4,
+    "ecosystem": "pypi",
+    "name": "isort",
+    "origin": "file:///sboms/pypi-isort.cdx.json",
+    "purl": "pkg:pypi/isort@9.0.2",
+    "sbom_edges": 2,
+    "version": "9.0.2"
+  },
+  {
+    "components": 12,
+    "ecosystem": "pypi",
+    "name": "aiohttp",
+    "origin": "file:///sboms/pypi-aiohttp.cdx.json",
+    "purl": "pkg:pypi/aiohttp@3.14.5",
+    "sbom_edges": 14,
+    "version": "3.14.5"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "packaging",
+    "origin": "file:///sboms/pypi-packaging.cdx.json",
+    "purl": "pkg:pypi/packaging@26.4",
+    "sbom_edges": 1,
+    "version": "26.4"
+  },
+  {
+    "components": 5,
+    "ecosystem": "pypi",
+    "name": "importlib-metadata",
+    "origin": "file:///sboms/pypi-importlib-metadata.cdx.json",
+    "purl": "pkg:pypi/importlib-metadata@10.2.0",
+    "sbom_edges": 3,
+    "version": "10.2.0"
+  },
+  {
+    "components": 28,
+    "ecosystem": "pypi",
+    "name": "sphinx-rtd-theme",
+    "origin": "file:///sboms/pypi-sphinx-rtd-theme.cdx.json",
+    "purl": "pkg:pypi/sphinx-rtd-theme@3.1.0",
+    "sbom_edges": 46,
+    "version": "3.1.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "pillow",
+    "origin": "file:///sboms/pypi-pillow.cdx.json",
+    "purl": "pkg:pypi/pillow@13.0.0",
+    "sbom_edges": 1,
+    "version": "13.0.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "python-dotenv",
+    "origin": "file:///sboms/pypi-python-dotenv.cdx.json",
+    "purl": "pkg:pypi/python-dotenv@1.2.4",
+    "sbom_edges": 1,
+    "version": "1.2.4"
+  },
+  {
+    "components": 4,
+    "ecosystem": "pypi",
+    "name": "wheel",
+    "origin": "file:///sboms/pypi-wheel.cdx.json",
+    "purl": "pkg:pypi/wheel@0.48.0",
+    "sbom_edges": 2,
+    "version": "0.48.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "lxml",
+    "origin": "file:///sboms/pypi-lxml.cdx.json",
+    "purl": "pkg:pypi/lxml@6.2.1",
+    "sbom_edges": 1,
+    "version": "6.2.1"
+  },
+  {
+    "components": 4,
+    "ecosystem": "pypi",
+    "name": "jinja2",
+    "origin": "file:///sboms/pypi-jinja2.cdx.json",
+    "purl": "pkg:pypi/jinja2@3.1.6",
+    "sbom_edges": 2,
+    "version": "3.1.6"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "psutil",
+    "origin": "file:///sboms/pypi-psutil.cdx.json",
+    "purl": "pkg:pypi/psutil@7.2.2",
+    "sbom_edges": 1,
+    "version": "7.2.2"
+  },
+  {
+    "components": 9,
+    "ecosystem": "pypi",
+    "name": "boto3",
+    "origin": "file:///sboms/pypi-boto3.cdx.json",
+    "purl": "pkg:pypi/boto3@1.44.23",
+    "sbom_edges": 9,
+    "version": "1.44.23"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "certifi",
+    "origin": "file:///sboms/pypi-certifi.cdx.json",
+    "purl": "pkg:pypi/certifi@2026.11.20",
+    "sbom_edges": 1,
+    "version": "2026.11.20"
+  },
+  {
+    "components": 9,
+    "ecosystem": "pypi",
+    "name": "httpx",
+    "origin": "file:///sboms/pypi-httpx.cdx.json",
+    "purl": "pkg:pypi/httpx@0.29.0",
+    "sbom_edges": 9,
+    "version": "0.29.0"
+  },
+  {
+    "components": 15,
+    "ecosystem": "pypi",
+    "name": "seaborn",
+    "origin": "file:///sboms/pypi-seaborn.cdx.json",
+    "purl": "pkg:pypi/seaborn@0.13.2",
+    "sbom_edges": 18,
+    "version": "0.13.2"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "pytz",
+    "origin": "file:///sboms/pypi-pytz.cdx.json",
+    "purl": "pkg:pypi/pytz@2026.6",
+    "sbom_edges": 1,
+    "version": "2026.6"
+  },
+  {
+    "components": 4,
+    "ecosystem": "pypi",
+    "name": "opencv-python",
+    "origin": "file:///sboms/pypi-opencv-python.cdx.json",
+    "purl": "pkg:pypi/opencv-python@5.1.0.95",
+    "sbom_edges": 2,
+    "version": "5.1.0.95"
+  },
+  {
+    "components": 3,
+    "ecosystem": "pypi",
+    "name": "colorama",
+    "origin": "file:///sboms/pypi-colorama.cdx.json",
+    "purl": "pkg:pypi/colorama@0.4.6",
+    "sbom_edges": 1,
+    "version": "0.4.6"
+  },
+  {
+    "components": 5,
+    "ecosystem": "pypi",
+    "name": "cryptography",
+    "origin": "file:///sboms/pypi-cryptography.cdx.json",
+    "purl": "pkg:pypi/cryptography@51.0.1",
+    "sbom_edges": 3,
+    "version": "51.0.1"
+  },
+  {
+    "components": 15,
+    "ecosystem": "pypi",
+    "name": "tox",
+    "origin": "file:///sboms/pypi-tox.cdx.json",
+    "purl": "pkg:pypi/tox@4.68.3",
+    "sbom_edges": 19,
+    "version": "4.68.3"
+  },
+  {
+    "components": 11,
+    "ecosystem": "pypi",
+    "name": "pylint",
+    "origin": "file:///sboms/pypi-pylint.cdx.json",
+    "purl": "pkg:pypi/pylint@4.2.0",
+    "sbom_edges": 9,
+    "version": "4.2.0"
+  },
+  {
+    "components": 6,
+    "ecosystem": "pypi",
+    "name": "build",
+    "origin": "file:///sboms/pypi-build.cdx.json",
+    "purl": "pkg:pypi/build@1.6.1",
+    "sbom_edges": 4,
+    "version": "1.6.1"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "golang.org/x/sys",
+    "origin": "file:///sboms/go-golang.org_x_sys.cdx.json",
+    "purl": "pkg:golang/golang.org/x/sys@v0.51.0",
+    "sbom_edges": 0,
+    "version": "v0.51.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/stretchr/testify",
+    "origin": "file:///sboms/go-github.com_stretchr_testify.cdx.json",
+    "purl": "pkg:golang/github.com/stretchr/testify@v1.12.1",
+    "sbom_edges": 0,
+    "version": "v1.12.1"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "golang.org/x/crypto",
+    "origin": "file:///sboms/go-golang.org_x_crypto.cdx.json",
+    "purl": "pkg:golang/golang.org/x/crypto@v0.61.0",
+    "sbom_edges": 0,
+    "version": "v0.61.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "go",
+    "name": "github.com/golang/protobuf",
+    "origin": "file:///sboms/go-github.com_golang_protobuf.cdx.json",
+    "purl": "pkg:golang/github.com/golang/protobuf@v1.5.4",
+    "sbom_edges": 2,
+    "version": "v1.5.4"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/davecgh/go-spew",
+    "origin": "file:///sboms/go-github.com_davecgh_go-spew.cdx.json",
+    "purl": "pkg:golang/github.com/davecgh/go-spew@v1.1.1",
+    "sbom_edges": 0,
+    "version": "v1.1.1"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "golang.org/x/text",
+    "origin": "file:///sboms/go-golang.org_x_text.cdx.json",
+    "purl": "pkg:golang/golang.org/x/text@v0.45.0",
+    "sbom_edges": 0,
+    "version": "v0.45.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "golang.org/x/net",
+    "origin": "file:///sboms/go-golang.org_x_net.cdx.json",
+    "purl": "pkg:golang/golang.org/x/net@v0.65.0",
+    "sbom_edges": 0,
+    "version": "v0.65.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/pkg/errors",
+    "origin": "file:///sboms/go-github.com_pkg_errors.cdx.json",
+    "purl": "pkg:golang/github.com/pkg/errors@v0.9.1",
+    "sbom_edges": 0,
+    "version": "v0.9.1"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "gopkg.in/yaml.v3",
+    "origin": "file:///sboms/go-gopkg.in_yaml.v3.cdx.json",
+    "purl": "pkg:golang/gopkg.in/yaml.v3@v3.0.1",
+    "sbom_edges": 0,
+    "version": "v3.0.1"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "gopkg.in/yaml.v2",
+    "origin": "file:///sboms/go-gopkg.in_yaml.v2.cdx.json",
+    "purl": "pkg:golang/gopkg.in/yaml.v2@v2.4.0",
+    "sbom_edges": 0,
+    "version": "v2.4.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "google.golang.org/protobuf",
+    "origin": "file:///sboms/go-google.golang.org_protobuf.cdx.json",
+    "purl": "pkg:golang/google.golang.org/protobuf@v1.36.12",
+    "sbom_edges": 0,
+    "version": "v1.36.12"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/google/go-cmp",
+    "origin": "file:///sboms/go-github.com_google_go-cmp.cdx.json",
+    "purl": "pkg:golang/github.com/google/go-cmp@v0.7.0",
+    "sbom_edges": 0,
+    "version": "v0.7.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/pmezard/go-difflib",
+    "origin": "file:///sboms/go-github.com_pmezard_go-difflib.cdx.json",
+    "purl": "pkg:golang/github.com/pmezard/go-difflib@v1.0.0",
+    "sbom_edges": 0,
+    "version": "v1.0.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "go",
+    "name": "github.com/sirupsen/logrus",
+    "origin": "file:///sboms/go-github.com_sirupsen_logrus.cdx.json",
+    "purl": "pkg:golang/github.com/sirupsen/logrus@v1.10.2",
+    "sbom_edges": 1,
+    "version": "v1.10.2"
+  },
+  {
+    "components": 3,
+    "ecosystem": "go",
+    "name": "github.com/fsnotify/fsnotify",
+    "origin": "file:///sboms/go-github.com_fsnotify_fsnotify.cdx.json",
+    "purl": "pkg:golang/github.com/fsnotify/fsnotify@v1.10.1",
+    "sbom_edges": 1,
+    "version": "v1.10.1"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/gogo/protobuf",
+    "origin": "file:///sboms/go-github.com_gogo_protobuf.cdx.json",
+    "purl": "pkg:golang/github.com/gogo/protobuf@v1.3.2",
+    "sbom_edges": 0,
+    "version": "v1.3.2"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/spf13/pflag",
+    "origin": "file:///sboms/go-github.com_spf13_pflag.cdx.json",
+    "purl": "pkg:golang/github.com/spf13/pflag@v1.1.0",
+    "sbom_edges": 0,
+    "version": "v1.1.0"
+  },
+  {
+    "components": 7,
+    "ecosystem": "go",
+    "name": "google.golang.org/grpc",
+    "origin": "file:///sboms/go-google.golang.org_grpc.cdx.json",
+    "purl": "pkg:golang/google.golang.org/grpc@v1.86.0",
+    "sbom_edges": 8,
+    "version": "v1.86.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "golang.org/x/tools",
+    "origin": "file:///sboms/go-golang.org_x_tools.cdx.json",
+    "purl": "pkg:golang/golang.org/x/tools@v0.54.0",
+    "sbom_edges": 0,
+    "version": "v0.54.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/google/uuid",
+    "origin": "file:///sboms/go-github.com_google_uuid.cdx.json",
+    "purl": "pkg:golang/github.com/google/uuid@v1.6.0",
+    "sbom_edges": 0,
+    "version": "v1.6.0"
+  },
+  {
+    "components": 4,
+    "ecosystem": "go",
+    "name": "github.com/mattn/go-colorable",
+    "origin": "file:///sboms/go-github.com_mattn_go-colorable.cdx.json",
+    "purl": "pkg:golang/github.com/mattn/go-colorable@v0.1.16",
+    "sbom_edges": 3,
+    "version": "v0.1.16"
+  },
+  {
+    "components": 4,
+    "ecosystem": "go",
+    "name": "github.com/spf13/cobra",
+    "origin": "file:///sboms/go-github.com_spf13_cobra.cdx.json",
+    "purl": "pkg:golang/github.com/spf13/cobra@v1.10.2",
+    "sbom_edges": 2,
+    "version": "v1.10.2"
+  },
+  {
+    "components": 3,
+    "ecosystem": "go",
+    "name": "github.com/mattn/go-isatty",
+    "origin": "file:///sboms/go-github.com_mattn_go-isatty.cdx.json",
+    "purl": "pkg:golang/github.com/mattn/go-isatty@v0.0.24",
+    "sbom_edges": 1,
+    "version": "v0.0.24"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "golang.org/x/sync",
+    "origin": "file:///sboms/go-golang.org_x_sync.cdx.json",
+    "purl": "pkg:golang/golang.org/x/sync@v0.25.0",
+    "sbom_edges": 0,
+    "version": "v0.25.0"
+  },
+  {
+    "components": 4,
+    "ecosystem": "go",
+    "name": "github.com/json-iterator/go",
+    "origin": "file:///sboms/go-github.com_json-iterator_go.cdx.json",
+    "purl": "pkg:golang/github.com/json-iterator/go@v1.1.12",
+    "sbom_edges": 2,
+    "version": "v1.1.12"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/cespare/xxhash/v2",
+    "origin": "file:///sboms/go-github.com_cespare_xxhash_v2.cdx.json",
+    "purl": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0",
+    "sbom_edges": 0,
+    "version": "v2.3.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/modern-go/reflect2",
+    "origin": "file:///sboms/go-github.com_modern-go_reflect2.cdx.json",
+    "purl": "pkg:golang/github.com/modern-go/reflect2@v1.0.2",
+    "sbom_edges": 0,
+    "version": "v1.0.2"
+  },
+  {
+    "components": 4,
+    "ecosystem": "go",
+    "name": "google.golang.org/appengine",
+    "origin": "file:///sboms/go-google.golang.org_appengine.cdx.json",
+    "purl": "pkg:golang/google.golang.org/appengine@v1.6.8",
+    "sbom_edges": 4,
+    "version": "v1.6.8"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/modern-go/concurrent",
+    "origin": "file:///sboms/go-github.com_modern-go_concurrent.cdx.json",
+    "purl": "pkg:golang/github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
+    "sbom_edges": 0,
+    "version": "v0.0.0-20180306012644-bacd9c7ef1dd"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "go.uber.org/atomic",
+    "origin": "file:///sboms/go-go.uber.org_atomic.cdx.json",
+    "purl": "pkg:golang/go.uber.org/atomic@v1.12.0",
+    "sbom_edges": 0,
+    "version": "v1.12.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/golang/snappy",
+    "origin": "file:///sboms/go-github.com_golang_snappy.cdx.json",
+    "purl": "pkg:golang/github.com/golang/snappy@v1.0.0",
+    "sbom_edges": 0,
+    "version": "v1.0.0"
+  },
+  {
+    "components": 4,
+    "ecosystem": "go",
+    "name": "github.com/golang/groupcache",
+    "origin": "file:///sboms/go-github.com_golang_groupcache.cdx.json",
+    "purl": "pkg:golang/github.com/golang/groupcache@v0.0.0-20241129210726-2c02b8208cf8",
+    "sbom_edges": 4,
+    "version": "v0.0.0-20241129210726-2c02b8208cf8"
+  },
+  {
+    "components": 5,
+    "ecosystem": "go",
+    "name": "github.com/fatih/color",
+    "origin": "file:///sboms/go-github.com_fatih_color.cdx.json",
+    "purl": "pkg:golang/github.com/fatih/color@v1.19.0",
+    "sbom_edges": 6,
+    "version": "v1.19.0"
+  },
+  {
+    "components": 19,
+    "ecosystem": "go",
+    "name": "github.com/prometheus/common",
+    "origin": "file:///sboms/go-github.com_prometheus_common.cdx.json",
+    "purl": "pkg:golang/github.com/prometheus/common@v0.74.0",
+    "sbom_edges": 35,
+    "version": "v0.74.0"
+  },
+  {
+    "components": 4,
+    "ecosystem": "go",
+    "name": "gopkg.in/check.v1",
+    "origin": "file:///sboms/go-gopkg.in_check.v1.cdx.json",
+    "purl": "pkg:golang/gopkg.in/check.v1@v1.0.0-20201130134442-10cb98267c6c",
+    "sbom_edges": 2,
+    "version": "v1.0.0-20201130134442-10cb98267c6c"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "golang.org/x/time",
+    "origin": "file:///sboms/go-golang.org_x_time.cdx.json",
+    "purl": "pkg:golang/golang.org/x/time@v0.16.0",
+    "sbom_edges": 0,
+    "version": "v0.16.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/beorn7/perks",
+    "origin": "file:///sboms/go-github.com_beorn7_perks.cdx.json",
+    "purl": "pkg:golang/github.com/beorn7/perks@v1.0.1",
+    "sbom_edges": 0,
+    "version": "v1.0.1"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/gorilla/websocket",
+    "origin": "file:///sboms/go-github.com_gorilla_websocket.cdx.json",
+    "purl": "pkg:golang/github.com/gorilla/websocket@v1.5.3",
+    "sbom_edges": 0,
+    "version": "v1.5.3"
+  },
+  {
+    "components": 14,
+    "ecosystem": "go",
+    "name": "github.com/spf13/viper",
+    "origin": "file:///sboms/go-github.com_spf13_viper.cdx.json",
+    "purl": "pkg:golang/github.com/spf13/viper@v1.21.0",
+    "sbom_edges": 18,
+    "version": "v1.21.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/go-logr/logr",
+    "origin": "file:///sboms/go-github.com_go-logr_logr.cdx.json",
+    "purl": "pkg:golang/github.com/go-logr/logr@v1.4.4",
+    "sbom_edges": 0,
+    "version": "v1.4.4"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/prometheus/client_golang",
+    "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
+    "purl": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
+    "sbom_edges": 0,
+    "version": "v1.25.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "golang.org/x/oauth2",
+    "origin": "file:///sboms/go-golang.org_x_oauth2.cdx.json",
+    "purl": "pkg:golang/golang.org/x/oauth2@v0.38.0",
+    "sbom_edges": 0,
+    "version": "v0.38.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "go",
+    "name": "go.uber.org/zap",
+    "origin": "file:///sboms/go-go.uber.org_zap.cdx.json",
+    "purl": "pkg:golang/go.uber.org/zap@v1.28.0",
+    "sbom_edges": 1,
+    "version": "v1.28.0"
+  },
+  {
+    "components": 3,
+    "ecosystem": "go",
+    "name": "github.com/prometheus/procfs",
+    "origin": "file:///sboms/go-github.com_prometheus_procfs.cdx.json",
+    "purl": "pkg:golang/github.com/prometheus/procfs@v0.23.0",
+    "sbom_edges": 1,
+    "version": "v0.23.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/klauspost/compress",
+    "origin": "file:///sboms/go-github.com_klauspost_compress.cdx.json",
+    "purl": "pkg:golang/github.com/klauspost/compress@v1.20.5",
+    "sbom_edges": 0,
+    "version": "v1.20.5"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/mitchellh/mapstructure",
+    "origin": "file:///sboms/go-github.com_mitchellh_mapstructure.cdx.json",
+    "purl": "pkg:golang/github.com/mitchellh/mapstructure@v1.5.0",
+    "sbom_edges": 0,
+    "version": "v1.5.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "gopkg.in/ini.v1",
+    "origin": "file:///sboms/go-gopkg.in_ini.v1.cdx.json",
+    "purl": "pkg:golang/gopkg.in/ini.v1@v1.68.0",
+    "sbom_edges": 0,
+    "version": "v1.68.0"
+  },
+  {
+    "components": 2,
+    "ecosystem": "go",
+    "name": "github.com/spf13/cast",
+    "origin": "file:///sboms/go-github.com_spf13_cast.cdx.json",
+    "purl": "pkg:golang/github.com/spf13/cast@v1.10.0",
+    "sbom_edges": 0,
+    "version": "v1.10.0"
+  },
+  {
+    "components": 6,
+    "ecosystem": "go",
+    "name": "github.com/onsi/gomega",
+    "origin": "file:///sboms/go-github.com_onsi_gomega.cdx.json",
+    "purl": "pkg:golang/github.com/onsi/gomega@v1.45.0",
+    "sbom_edges": 5,
+    "version": "v1.45.0"
+  }
+]

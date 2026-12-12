@@ -1,0 +1,88 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:c61d5152-b81a-4f08-96a1-894a2b8cf026",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:51:49+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/modern-go/reflect2@v1.0.2?package-id=d0740b2e48ecb514",
+   "type": "library",
+   "name": "github.com/modern-go/reflect2",
+   "version": "v1.0.2",
+   "cpe": "cpe:2.3:a:modern-go:reflect2:v1.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/modern-go/reflect2@v1.0.2"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/modern-go/reflect2@v1.0.2?package-id=d0740b2e48ecb514",
+   "type": "library",
+   "name": "github.com/modern-go/reflect2",
+   "version": "v1.0.2",
+   "cpe": "cpe:2.3:a:modern-go:reflect2:v1.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/modern-go/reflect2@v1.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:modern_go:reflect2:v1.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:modern:reflect2:v1.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:xBagoLtFs94CBntxluKeaWgTMpvLxC4ur3nMaC9Gz0M="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "58f800bf767fd448a7de214a445d17d168bfcc7b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "604ffc636570a14651dad730d59dc8cca8fa5b1e3269f54bdd85e8540daaecd6"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

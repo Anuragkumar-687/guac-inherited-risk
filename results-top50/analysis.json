@@ -1,0 +1,2950 @@
+{
+  "crosscheck": {
+    "api_newer_by_days": {
+      "max": 110,
+      "median": 98.0,
+      "over_30": 726
+    },
+    "api_scorecard_age_days_median": 13.0,
+    "edge_gaps": {},
+    "guac_scorecard_age_days_median": 111.0,
+    "osv": {
+      "guac_raw_ids_vs_distinct": [
+        60,
+        59
+      ],
+      "packages_count_disagrees": [],
+      "packages_with_no_guac_vuln_node": 0
+    },
+    "packages": 1473,
+    "packages_without_source": 138,
+    "packages_without_source_by_eco": {
+      "go": 4,
+      "npm": 111,
+      "pypi": 23
+    },
+    "q2_changes": [
+      {
+        "direct_weak": 0,
+        "direct_well": false,
+        "guac_weak": 0,
+        "guac_well": true,
+        "root": "pkg:npm/typescript@7.0.2"
+      },
+      {
+        "direct_weak": 14,
+        "direct_well": false,
+        "guac_weak": 16,
+        "guac_well": true,
+        "root": "pkg:npm/mocha@12.0.3"
+      },
+      {
+        "direct_weak": 36,
+        "direct_well": true,
+        "guac_weak": 37,
+        "guac_well": false,
+        "root": "pkg:npm/webpack@5.113.0"
+      },
+      {
+        "direct_weak": 11,
+        "direct_well": false,
+        "guac_weak": 12,
+        "guac_well": true,
+        "root": "pkg:npm/@babel/core@8.1.7"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": true,
+        "guac_weak": 0,
+        "guac_well": false,
+        "root": "pkg:npm/chai@6.3.0"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": false,
+        "guac_weak": 0,
+        "guac_well": true,
+        "root": "pkg:npm/lodash@4.18.1"
+      },
+      {
+        "direct_weak": 18,
+        "direct_well": false,
+        "guac_weak": 20,
+        "guac_well": true,
+        "root": "pkg:npm/@babel/preset-env@8.1.5"
+      },
+      {
+        "direct_weak": 28,
+        "direct_well": false,
+        "guac_weak": 27,
+        "guac_well": true,
+        "root": "pkg:npm/babel-core@6.26.3"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": true,
+        "guac_weak": 0,
+        "guac_well": false,
+        "root": "pkg:npm/rollup@4.70.2"
+      },
+      {
+        "direct_weak": 6,
+        "direct_well": true,
+        "guac_weak": 6,
+        "guac_well": false,
+        "root": "pkg:npm/@typescript-eslint/eslint-plugin@8.75.0"
+      },
+      {
+        "direct_weak": 4,
+        "direct_well": true,
+        "guac_weak": 4,
+        "guac_well": false,
+        "root": "pkg:npm/@typescript-eslint/parser@8.75.0"
+      },
+      {
+        "direct_weak": 38,
+        "direct_well": false,
+        "guac_weak": 38,
+        "guac_well": true,
+        "root": "pkg:npm/babel-cli@6.26.0"
+      },
+      {
+        "direct_weak": 17,
+        "direct_well": false,
+        "guac_weak": 21,
+        "guac_well": true,
+        "root": "pkg:npm/babel-preset-es2015@6.24.1"
+      },
+      {
+        "direct_weak": 3,
+        "direct_well": false,
+        "guac_weak": 4,
+        "guac_well": true,
+        "root": "pkg:npm/@babel/cli@8.1.7"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": true,
+        "guac_weak": 1,
+        "guac_well": true,
+        "root": "pkg:pypi/pandas@3.1.2"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": true,
+        "guac_weak": 0,
+        "guac_well": false,
+        "root": "pkg:pypi/scipy@1.18.1"
+      },
+      {
+        "direct_weak": 1,
+        "direct_well": false,
+        "guac_weak": 1,
+        "guac_well": true,
+        "root": "pkg:pypi/tqdm@4.70.1"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": false,
+        "guac_weak": 1,
+        "guac_well": false,
+        "root": "pkg:pypi/pydantic@2.14.4"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": false,
+        "guac_weak": 2,
+        "guac_well": false,
+        "root": "pkg:pypi/flake8@7.5.0"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": false,
+        "guac_weak": 0,
+        "guac_well": true,
+        "root": "pkg:pypi/aiohttp@3.14.5"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": false,
+        "guac_weak": 1,
+        "guac_well": false,
+        "root": "pkg:pypi/importlib-metadata@10.2.0"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": false,
+        "guac_weak": 0,
+        "guac_well": true,
+        "root": "pkg:pypi/pillow@13.0.0"
+      },
+      {
+        "direct_weak": 2,
+        "direct_well": true,
+        "guac_weak": 2,
+        "guac_well": false,
+        "root": "pkg:pypi/tox@4.68.3"
+      },
+      {
+        "direct_weak": 1,
+        "direct_well": true,
+        "guac_weak": 1,
+        "guac_well": false,
+        "root": "pkg:pypi/build@1.6.1"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": true,
+        "guac_weak": 0,
+        "guac_well": false,
+        "root": "pkg:golang/go.uber.org/atomic@v1.12.0"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": true,
+        "guac_weak": 0,
+        "guac_well": false,
+        "root": "pkg:golang/go.uber.org/zap@v1.28.0"
+      },
+      {
+        "direct_weak": 0,
+        "direct_well": true,
+        "guac_weak": 0,
+        "guac_well": false,
+        "root": "pkg:golang/github.com/klauspost/compress@v1.20.5"
+      }
+    ],
+    "repos_mapped": 968,
+    "score_abs_delta": {
+      "at_least_1": 93,
+      "median": 0.1
+    },
+    "scorecard_coverage": {
+      "api_only": 12,
+      "both": 746,
+      "guac_only": 101,
+      "neither": 109
+    },
+    "weak_flips": [
+      {
+        "api": 6,
+        "guac": 2.1,
+        "repo": "github.com/andris9/encoding"
+      },
+      {
+        "api": 5.2,
+        "guac": 4.2,
+        "repo": "github.com/annotated-types/annotated-types"
+      },
+      {
+        "api": 7.6,
+        "guac": 3.8,
+        "repo": "github.com/aseemk/json5"
+      },
+      {
+        "api": 5.4,
+        "guac": 4.3,
+        "repo": "github.com/bnjmnt4n/regjsgen"
+      },
+      {
+        "api": 6.6,
+        "guac": 4.4,
+        "repo": "github.com/dateutil/dateutil"
+      },
+      {
+        "api": 5.6,
+        "guac": 4.9,
+        "repo": "github.com/encode/httpx"
+      },
+      {
+        "api": 4.4,
+        "guac": 5,
+        "repo": "github.com/es-shims/iterator-helpers"
+      },
+      {
+        "api": 4.6,
+        "guac": 5.4,
+        "repo": "github.com/fatih/color"
+      },
+      {
+        "api": 5.7,
+        "guac": 4.6,
+        "repo": "github.com/follow-redirects/follow-redirects"
+      },
+      {
+        "api": 5.5,
+        "guac": 3.8,
+        "repo": "github.com/gulpjs/fined"
+      },
+      {
+        "api": 5.2,
+        "guac": 3.8,
+        "repo": "github.com/gulpjs/flagged-respawn"
+      },
+      {
+        "api": 5.6,
+        "guac": 3.7,
+        "repo": "github.com/gulpjs/glob-parent"
+      },
+      {
+        "api": 5.5,
+        "guac": 3.6,
+        "repo": "github.com/gulpjs/glob-stream"
+      },
+      {
+        "api": 5.5,
+        "guac": 3.6,
+        "repo": "github.com/gulpjs/last-run"
+      },
+      {
+        "api": 5,
+        "guac": 3.4,
+        "repo": "github.com/gulpjs/mute-stdout"
+      },
+      {
+        "api": 5,
+        "guac": 3.6,
+        "repo": "github.com/gulpjs/replace-ext"
+      },
+      {
+        "api": 5.6,
+        "guac": 3.6,
+        "repo": "github.com/gulpjs/replace-homedir"
+      },
+      {
+        "api": 5,
+        "guac": 3.4,
+        "repo": "github.com/gulpjs/semver-greatest-satisfied-range"
+      },
+      {
+        "api": 4.7,
+        "guac": 5.5,
+        "repo": "github.com/import-js/eslint-plugin-import"
+      },
+      {
+        "api": 5.1,
+        "guac": 4,
+        "repo": "github.com/inspect-js/object-inspect"
+      },
+      {
+        "api": 5,
+        "guac": 4.4,
+        "repo": "github.com/isaacs/path-scurry"
+      },
+      {
+        "api": 5.7,
+        "guac": 4.9,
+        "repo": "github.com/jaraco/zipp"
+      },
+      {
+        "api": 5.1,
+        "guac": 4.2,
+        "repo": "github.com/joblib/threadpoolctl"
+      },
+      {
+        "api": 5.5,
+        "guac": 4.8,
+        "repo": "github.com/jsx-eslint/eslint-plugin-react"
+      },
+      {
+        "api": 5.7,
+        "guac": 2.8,
+        "repo": "github.com/jviereck/regjsparser"
+      },
+      {
+        "api": 7.2,
+        "guac": 4.8,
+        "repo": "github.com/microsoft/tsyringe"
+      },
+      {
+        "api": 4.9,
+        "guac": 5.2,
+        "repo": "github.com/mozilla/source-map"
+      },
+      {
+        "api": 4.8,
+        "guac": 5.8,
+        "repo": "github.com/pelletier/go-toml"
+      },
+      {
+        "api": 5.2,
+        "guac": 4.5,
+        "repo": "github.com/pycqa/flake8"
+      },
+      {
+        "api": 5.6,
+        "guac": 4.5,
+        "repo": "github.com/pycqa/mccabe"
+      },
+      {
+        "api": 4.9,
+        "guac": 5.1,
+        "repo": "github.com/pypa/wheel"
+      },
+      {
+        "api": 5.3,
+        "guac": 4.1,
+        "repo": "github.com/pytest-dev/pytest-cov"
+      },
+      {
+        "api": 6.4,
+        "guac": 4.9,
+        "repo": "github.com/pytorch/pytorch"
+      },
+      {
+        "api": 5.2,
+        "guac": 4.5,
+        "repo": "github.com/rich-harris/magic-string"
+      },
+      {
+        "api": 4.4,
+        "guac": 5.4,
+        "repo": "github.com/sindresorhus/type-fest"
+      },
+      {
+        "api": 6.2,
+        "guac": 4.6,
+        "repo": "github.com/sinonjs/fake-timers"
+      },
+      {
+        "api": 5.9,
+        "guac": 4.6,
+        "repo": "github.com/spf13/afero"
+      },
+      {
+        "api": 5.6,
+        "guac": 4.5,
+        "repo": "github.com/spf13/cast"
+      },
+      {
+        "api": 5.2,
+        "guac": 4.7,
+        "repo": "github.com/tsconfig/bases"
+      },
+      {
+        "api": 5.3,
+        "guac": 4.2,
+        "repo": "github.com/webpack/schema-utils"
+      },
+      {
+        "api": 5.2,
+        "guac": 4,
+        "repo": "github.com/yahoo/serialize-javascript"
+      },
+      {
+        "api": 5.1,
+        "guac": 4.8,
+        "repo": "github.com/yaml/pyyaml"
+      },
+      {
+        "api": 5.1,
+        "guac": 4.4,
+        "repo": "github.com/yargs/cliui"
+      },
+      {
+        "api": 5.1,
+        "guac": 4.2,
+        "repo": "github.com/yargs/y18n"
+      },
+      {
+        "api": 5.6,
+        "guac": 4.8,
+        "repo": "github.com/yargs/yargs-parser"
+      }
+    ]
+  },
+  "definitions": {
+    "check_fail_below": 5,
+    "weak_below": 5.0,
+    "well_scored_at_least": 7.0
+  },
+  "q1_checks_api": {
+    "go": [
+      {
+        "check": "CII-Best-Practices",
+        "fail": 53,
+        "fail_rate": 1.0,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Branch-Protection",
+        "fail": 26,
+        "fail_rate": 0.963,
+        "na": 26,
+        "repos": 53,
+        "scored": 27
+      },
+      {
+        "check": "SAST",
+        "fail": 41,
+        "fail_rate": 0.837,
+        "na": 4,
+        "repos": 53,
+        "scored": 49
+      },
+      {
+        "check": "Fuzzing",
+        "fail": 37,
+        "fail_rate": 0.698,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Signed-Releases",
+        "fail": 2,
+        "fail_rate": 0.667,
+        "na": 50,
+        "repos": 53,
+        "scored": 3
+      },
+      {
+        "check": "Maintained",
+        "fail": 35,
+        "fail_rate": 0.66,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Security-Policy",
+        "fail": 35,
+        "fail_rate": 0.66,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Pinned-Dependencies",
+        "fail": 22,
+        "fail_rate": 0.524,
+        "na": 11,
+        "repos": 53,
+        "scored": 42
+      },
+      {
+        "check": "Token-Permissions",
+        "fail": 20,
+        "fail_rate": 0.488,
+        "na": 12,
+        "repos": 53,
+        "scored": 41
+      },
+      {
+        "check": "Code-Review",
+        "fail": 24,
+        "fail_rate": 0.453,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "CI-Tests",
+        "fail": 2,
+        "fail_rate": 0.222,
+        "na": 0,
+        "repos": 53,
+        "scored": 9
+      },
+      {
+        "check": "Vulnerabilities",
+        "fail": 2,
+        "fail_rate": 0.222,
+        "na": 0,
+        "repos": 53,
+        "scored": 9
+      },
+      {
+        "check": "Binary-Artifacts",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Contributors",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 0,
+        "repos": 53,
+        "scored": 9
+      },
+      {
+        "check": "Dangerous-Workflow",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 12,
+        "repos": 53,
+        "scored": 41
+      },
+      {
+        "check": "Dependency-Update-Tool",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 0,
+        "repos": 53,
+        "scored": 9
+      },
+      {
+        "check": "License",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Packaging",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 50,
+        "repos": 53,
+        "scored": 3
+      }
+    ],
+    "npm": [
+      {
+        "check": "Signed-Releases",
+        "fail": 2,
+        "fail_rate": 1.0,
+        "na": 524,
+        "repos": 526,
+        "scored": 2
+      },
+      {
+        "check": "CII-Best-Practices",
+        "fail": 522,
+        "fail_rate": 0.992,
+        "na": 0,
+        "repos": 526,
+        "scored": 526
+      },
+      {
+        "check": "Fuzzing",
+        "fail": 517,
+        "fail_rate": 0.985,
+        "na": 1,
+        "repos": 526,
+        "scored": 525
+      },
+      {
+        "check": "Branch-Protection",
+        "fail": 383,
+        "fail_rate": 0.946,
+        "na": 121,
+        "repos": 526,
+        "scored": 405
+      },
+      {
+        "check": "SAST",
+        "fail": 446,
+        "fail_rate": 0.871,
+        "na": 9,
+        "repos": 526,
+        "scored": 512
+      },
+      {
+        "check": "Code-Review",
+        "fail": 435,
+        "fail_rate": 0.827,
+        "na": 0,
+        "repos": 526,
+        "scored": 526
+      },
+      {
+        "check": "Token-Permissions",
+        "fail": 328,
+        "fail_rate": 0.787,
+        "na": 109,
+        "repos": 526,
+        "scored": 417
+      },
+      {
+        "check": "Maintained",
+        "fail": 409,
+        "fail_rate": 0.778,
+        "na": 0,
+        "repos": 526,
+        "scored": 526
+      },
+      {
+        "check": "Pinned-Dependencies",
+        "fail": 314,
+        "fail_rate": 0.753,
+        "na": 109,
+        "repos": 526,
+        "scored": 417
+      },
+      {
+        "check": "CI-Tests",
+        "fail": 12,
+        "fail_rate": 0.414,
+        "na": 1,
+        "repos": 526,
+        "scored": 29
+      },
+      {
+        "check": "Security-Policy",
+        "fail": 177,
+        "fail_rate": 0.337,
+        "na": 0,
+        "repos": 526,
+        "scored": 526
+      },
+      {
+        "check": "Vulnerabilities",
+        "fail": 8,
+        "fail_rate": 0.216,
+        "na": 0,
+        "repos": 526,
+        "scored": 37
+      },
+      {
+        "check": "Dependency-Update-Tool",
+        "fail": 4,
+        "fail_rate": 0.111,
+        "na": 0,
+        "repos": 526,
+        "scored": 36
+      },
+      {
+        "check": "License",
+        "fail": 6,
+        "fail_rate": 0.011,
+        "na": 0,
+        "repos": 526,
+        "scored": 526
+      },
+      {
+        "check": "Dangerous-Workflow",
+        "fail": 2,
+        "fail_rate": 0.005,
+        "na": 109,
+        "repos": 526,
+        "scored": 417
+      },
+      {
+        "check": "Binary-Artifacts",
+        "fail": 2,
+        "fail_rate": 0.004,
+        "na": 0,
+        "repos": 526,
+        "scored": 526
+      },
+      {
+        "check": "Contributors",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 0,
+        "repos": 526,
+        "scored": 30
+      },
+      {
+        "check": "Packaging",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 488,
+        "repos": 526,
+        "scored": 38
+      }
+    ],
+    "pypi": [
+      {
+        "check": "CII-Best-Practices",
+        "fail": 105,
+        "fail_rate": 0.913,
+        "na": 0,
+        "repos": 115,
+        "scored": 115
+      },
+      {
+        "check": "Branch-Protection",
+        "fail": 62,
+        "fail_rate": 0.849,
+        "na": 41,
+        "repos": 115,
+        "scored": 73
+      },
+      {
+        "check": "SAST",
+        "fail": 79,
+        "fail_rate": 0.725,
+        "na": 2,
+        "repos": 115,
+        "scored": 109
+      },
+      {
+        "check": "Pinned-Dependencies",
+        "fail": 74,
+        "fail_rate": 0.673,
+        "na": 5,
+        "repos": 115,
+        "scored": 110
+      },
+      {
+        "check": "Fuzzing",
+        "fail": 61,
+        "fail_rate": 0.53,
+        "na": 0,
+        "repos": 115,
+        "scored": 115
+      },
+      {
+        "check": "Code-Review",
+        "fail": 56,
+        "fail_rate": 0.487,
+        "na": 0,
+        "repos": 115,
+        "scored": 115
+      },
+      {
+        "check": "Signed-Releases",
+        "fail": 18,
+        "fail_rate": 0.474,
+        "na": 77,
+        "repos": 115,
+        "scored": 38
+      },
+      {
+        "check": "Token-Permissions",
+        "fail": 49,
+        "fail_rate": 0.454,
+        "na": 6,
+        "repos": 115,
+        "scored": 108
+      },
+      {
+        "check": "Security-Policy",
+        "fail": 48,
+        "fail_rate": 0.417,
+        "na": 0,
+        "repos": 115,
+        "scored": 115
+      },
+      {
+        "check": "Maintained",
+        "fail": 29,
+        "fail_rate": 0.252,
+        "na": 0,
+        "repos": 115,
+        "scored": 115
+      },
+      {
+        "check": "Dependency-Update-Tool",
+        "fail": 3,
+        "fail_rate": 0.2,
+        "na": 1,
+        "repos": 115,
+        "scored": 15
+      },
+      {
+        "check": "Vulnerabilities",
+        "fail": 2,
+        "fail_rate": 0.118,
+        "na": 0,
+        "repos": 115,
+        "scored": 17
+      },
+      {
+        "check": "CI-Tests",
+        "fail": 1,
+        "fail_rate": 0.083,
+        "na": 1,
+        "repos": 115,
+        "scored": 12
+      },
+      {
+        "check": "License",
+        "fail": 6,
+        "fail_rate": 0.052,
+        "na": 0,
+        "repos": 115,
+        "scored": 115
+      },
+      {
+        "check": "Binary-Artifacts",
+        "fail": 2,
+        "fail_rate": 0.017,
+        "na": 0,
+        "repos": 115,
+        "scored": 115
+      },
+      {
+        "check": "Contributors",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 0,
+        "repos": 115,
+        "scored": 13
+      },
+      {
+        "check": "Dangerous-Workflow",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 5,
+        "repos": 115,
+        "scored": 109
+      },
+      {
+        "check": "Packaging",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 67,
+        "repos": 115,
+        "scored": 48
+      },
+      {
+        "check": "Webhooks",
+        "fail": 0,
+        "fail_rate": null,
+        "na": 1,
+        "repos": 115,
+        "scored": 0
+      }
+    ]
+  },
+  "q1_checks_guac": {
+    "go": [
+      {
+        "check": "CII-Best-Practices",
+        "fail": 53,
+        "fail_rate": 1.0,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Branch-Protection",
+        "fail": 24,
+        "fail_rate": 0.889,
+        "na": 26,
+        "repos": 53,
+        "scored": 27
+      },
+      {
+        "check": "SAST",
+        "fail": 43,
+        "fail_rate": 0.811,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Fuzzing",
+        "fail": 38,
+        "fail_rate": 0.717,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Maintained",
+        "fail": 36,
+        "fail_rate": 0.679,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Security-Policy",
+        "fail": 36,
+        "fail_rate": 0.679,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Signed-Releases",
+        "fail": 2,
+        "fail_rate": 0.667,
+        "na": 50,
+        "repos": 53,
+        "scored": 3
+      },
+      {
+        "check": "Pinned-Dependencies",
+        "fail": 23,
+        "fail_rate": 0.548,
+        "na": 11,
+        "repos": 53,
+        "scored": 42
+      },
+      {
+        "check": "Token-Permissions",
+        "fail": 20,
+        "fail_rate": 0.488,
+        "na": 12,
+        "repos": 53,
+        "scored": 41
+      },
+      {
+        "check": "Code-Review",
+        "fail": 24,
+        "fail_rate": 0.453,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Binary-Artifacts",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Dangerous-Workflow",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 12,
+        "repos": 53,
+        "scored": 41
+      },
+      {
+        "check": "License",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 0,
+        "repos": 53,
+        "scored": 53
+      },
+      {
+        "check": "Packaging",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 50,
+        "repos": 53,
+        "scored": 3
+      }
+    ],
+    "npm": [
+      {
+        "check": "Signed-Releases",
+        "fail": 3,
+        "fail_rate": 1.0,
+        "na": 614,
+        "repos": 617,
+        "scored": 3
+      },
+      {
+        "check": "CII-Best-Practices",
+        "fail": 614,
+        "fail_rate": 0.995,
+        "na": 0,
+        "repos": 617,
+        "scored": 617
+      },
+      {
+        "check": "Fuzzing",
+        "fail": 608,
+        "fail_rate": 0.985,
+        "na": 0,
+        "repos": 617,
+        "scored": 617
+      },
+      {
+        "check": "Branch-Protection",
+        "fail": 401,
+        "fail_rate": 0.946,
+        "na": 193,
+        "repos": 617,
+        "scored": 424
+      },
+      {
+        "check": "SAST",
+        "fail": 546,
+        "fail_rate": 0.886,
+        "na": 1,
+        "repos": 617,
+        "scored": 616
+      },
+      {
+        "check": "Pinned-Dependencies",
+        "fail": 434,
+        "fail_rate": 0.875,
+        "na": 121,
+        "repos": 617,
+        "scored": 496
+      },
+      {
+        "check": "Code-Review",
+        "fail": 462,
+        "fail_rate": 0.749,
+        "na": 0,
+        "repos": 617,
+        "scored": 617
+      },
+      {
+        "check": "Maintained",
+        "fail": 457,
+        "fail_rate": 0.741,
+        "na": 0,
+        "repos": 617,
+        "scored": 617
+      },
+      {
+        "check": "Token-Permissions",
+        "fail": 353,
+        "fail_rate": 0.712,
+        "na": 121,
+        "repos": 617,
+        "scored": 496
+      },
+      {
+        "check": "Security-Policy",
+        "fail": 199,
+        "fail_rate": 0.323,
+        "na": 0,
+        "repos": 617,
+        "scored": 617
+      },
+      {
+        "check": "License",
+        "fail": 7,
+        "fail_rate": 0.011,
+        "na": 0,
+        "repos": 617,
+        "scored": 617
+      },
+      {
+        "check": "Dangerous-Workflow",
+        "fail": 2,
+        "fail_rate": 0.004,
+        "na": 121,
+        "repos": 617,
+        "scored": 496
+      },
+      {
+        "check": "Binary-Artifacts",
+        "fail": 2,
+        "fail_rate": 0.003,
+        "na": 0,
+        "repos": 617,
+        "scored": 617
+      },
+      {
+        "check": "Packaging",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 591,
+        "repos": 617,
+        "scored": 26
+      }
+    ],
+    "pypi": [
+      {
+        "check": "CII-Best-Practices",
+        "fail": 108,
+        "fail_rate": 0.956,
+        "na": 0,
+        "repos": 113,
+        "scored": 113
+      },
+      {
+        "check": "Branch-Protection",
+        "fail": 57,
+        "fail_rate": 0.877,
+        "na": 48,
+        "repos": 113,
+        "scored": 65
+      },
+      {
+        "check": "SAST",
+        "fail": 88,
+        "fail_rate": 0.779,
+        "na": 0,
+        "repos": 113,
+        "scored": 113
+      },
+      {
+        "check": "Pinned-Dependencies",
+        "fail": 80,
+        "fail_rate": 0.741,
+        "na": 5,
+        "repos": 113,
+        "scored": 108
+      },
+      {
+        "check": "Code-Review",
+        "fail": 64,
+        "fail_rate": 0.577,
+        "na": 2,
+        "repos": 113,
+        "scored": 111
+      },
+      {
+        "check": "Signed-Releases",
+        "fail": 21,
+        "fail_rate": 0.568,
+        "na": 76,
+        "repos": 113,
+        "scored": 37
+      },
+      {
+        "check": "Token-Permissions",
+        "fail": 56,
+        "fail_rate": 0.528,
+        "na": 7,
+        "repos": 113,
+        "scored": 106
+      },
+      {
+        "check": "Fuzzing",
+        "fail": 58,
+        "fail_rate": 0.513,
+        "na": 0,
+        "repos": 113,
+        "scored": 113
+      },
+      {
+        "check": "Security-Policy",
+        "fail": 47,
+        "fail_rate": 0.416,
+        "na": 0,
+        "repos": 113,
+        "scored": 113
+      },
+      {
+        "check": "Maintained",
+        "fail": 38,
+        "fail_rate": 0.336,
+        "na": 0,
+        "repos": 113,
+        "scored": 113
+      },
+      {
+        "check": "License",
+        "fail": 6,
+        "fail_rate": 0.053,
+        "na": 0,
+        "repos": 113,
+        "scored": 113
+      },
+      {
+        "check": "Binary-Artifacts",
+        "fail": 2,
+        "fail_rate": 0.018,
+        "na": 0,
+        "repos": 113,
+        "scored": 113
+      },
+      {
+        "check": "Dangerous-Workflow",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 7,
+        "repos": 113,
+        "scored": 106
+      },
+      {
+        "check": "Packaging",
+        "fail": 0,
+        "fail_rate": 0.0,
+        "na": 69,
+        "repos": 113,
+        "scored": 44
+      }
+    ]
+  },
+  "q2_guac": [
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/typescript@7.0.2",
+      "root_score": 8.2,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 75,
+      "ecosystem": "npm",
+      "root": "pkg:npm/eslint@10.17.0",
+      "root_score": 6.3,
+      "shallowest_weak": 1,
+      "unknown": 34,
+      "vulnerable": 0,
+      "weak": 33,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/react@19.3.1",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 24,
+      "ecosystem": "npm",
+      "root": "pkg:npm/mocha@12.0.3",
+      "root_score": 7.3,
+      "shallowest_weak": 1,
+      "unknown": 3,
+      "vulnerable": 2,
+      "weak": 16,
+      "well_scored": true
+    },
+    {
+      "deps": 1,
+      "ecosystem": "npm",
+      "root": "pkg:npm/@types/node@26.6.12",
+      "root_score": 6.5,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 266,
+      "ecosystem": "npm",
+      "root": "pkg:npm/jest@30.5.2",
+      "root_score": null,
+      "shallowest_weak": 1,
+      "unknown": 72,
+      "vulnerable": 4,
+      "weak": 128,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/prettier@3.10.2",
+      "root_score": 6.7,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 61,
+      "ecosystem": "npm",
+      "root": "pkg:npm/webpack@5.113.0",
+      "root_score": 5.6,
+      "shallowest_weak": 1,
+      "unknown": 9,
+      "vulnerable": 0,
+      "weak": 37,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "npm",
+      "root": "pkg:npm/react-dom@19.3.1",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 38,
+      "ecosystem": "npm",
+      "root": "pkg:npm/@babel/core@8.1.7",
+      "root_score": 7.2,
+      "shallowest_weak": 1,
+      "unknown": 8,
+      "vulnerable": 0,
+      "weak": 12,
+      "well_scored": true
+    },
+    {
+      "deps": 6,
+      "ecosystem": "npm",
+      "root": "pkg:npm/babel-loader@10.1.1",
+      "root_score": 6.4,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 6,
+      "well_scored": false
+    },
+    {
+      "deps": 125,
+      "ecosystem": "npm",
+      "root": "pkg:npm/eslint-plugin-import@2.32.0",
+      "root_score": 5.5,
+      "shallowest_weak": 1,
+      "unknown": 60,
+      "vulnerable": 0,
+      "weak": 57,
+      "well_scored": false
+    },
+    {
+      "deps": 9,
+      "ecosystem": "npm",
+      "root": "pkg:npm/rimraf@6.1.4",
+      "root_score": 4.5,
+      "shallowest_weak": 2,
+      "unknown": 3,
+      "vulnerable": 0,
+      "weak": 3,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/chai@6.3.0",
+      "root_score": 6.9,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 40,
+      "ecosystem": "npm",
+      "root": "pkg:npm/@types/jest@30.0.0",
+      "root_score": 6.5,
+      "shallowest_weak": 2,
+      "unknown": 15,
+      "vulnerable": 0,
+      "weak": 14,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/lodash@4.18.1",
+      "root_score": 7.5,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 110,
+      "ecosystem": "npm",
+      "root": "pkg:npm/@babel/preset-env@8.1.5",
+      "root_score": 7.2,
+      "shallowest_weak": 1,
+      "unknown": 7,
+      "vulnerable": 0,
+      "weak": 20,
+      "well_scored": true
+    },
+    {
+      "deps": 28,
+      "ecosystem": "npm",
+      "root": "pkg:npm/babel-eslint@10.1.0",
+      "root_score": 3.2,
+      "shallowest_weak": 1,
+      "unknown": 5,
+      "vulnerable": 0,
+      "weak": 12,
+      "well_scored": false
+    },
+    {
+      "deps": 49,
+      "ecosystem": "npm",
+      "root": "pkg:npm/babel-core@6.26.3",
+      "root_score": 7.2,
+      "shallowest_weak": 1,
+      "unknown": 8,
+      "vulnerable": 2,
+      "weak": 27,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/husky@9.1.7",
+      "root_score": 4.7,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "npm",
+      "root": "pkg:npm/rollup@4.70.2",
+      "root_score": 5.3,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/chalk@6.0.1",
+      "root_score": 4.6,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 26,
+      "ecosystem": "npm",
+      "root": "pkg:npm/@typescript-eslint/eslint-plugin@8.75.0",
+      "root_score": 6.7,
+      "shallowest_weak": 1,
+      "unknown": 7,
+      "vulnerable": 0,
+      "weak": 6,
+      "well_scored": false
+    },
+    {
+      "deps": 19,
+      "ecosystem": "npm",
+      "root": "pkg:npm/@typescript-eslint/parser@8.75.0",
+      "root_score": 6.7,
+      "shallowest_weak": 2,
+      "unknown": 4,
+      "vulnerable": 0,
+      "weak": 4,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/tslib@2.9.1",
+      "root_score": 6.9,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 16,
+      "ecosystem": "npm",
+      "root": "pkg:npm/ts-node@10.9.2",
+      "root_score": null,
+      "shallowest_weak": 1,
+      "unknown": 4,
+      "vulnerable": 0,
+      "weak": 12,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/eslint-config-prettier@10.2.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 14,
+      "ecosystem": "npm",
+      "root": "pkg:npm/webpack-cli@7.3.3",
+      "root_score": 6.1,
+      "shallowest_weak": 1,
+      "unknown": 2,
+      "vulnerable": 0,
+      "weak": 9,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "npm",
+      "root": "pkg:npm/@types/react@19.3.3",
+      "root_score": 6.5,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 15,
+      "ecosystem": "npm",
+      "root": "pkg:npm/ts-jest@29.4.15",
+      "root_score": 5.2,
+      "shallowest_weak": 1,
+      "unknown": 4,
+      "vulnerable": 0,
+      "weak": 4,
+      "well_scored": false
+    },
+    {
+      "deps": 13,
+      "ecosystem": "npm",
+      "root": "pkg:npm/css-loader@7.1.5",
+      "root_score": 5.8,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 7,
+      "well_scored": false
+    },
+    {
+      "deps": 123,
+      "ecosystem": "npm",
+      "root": "pkg:npm/eslint-plugin-react@7.37.5",
+      "root_score": 4.8,
+      "shallowest_weak": 1,
+      "unknown": 57,
+      "vulnerable": 0,
+      "weak": 57,
+      "well_scored": false
+    },
+    {
+      "deps": 5,
+      "ecosystem": "npm",
+      "root": "pkg:npm/eslint-plugin-prettier@5.5.7",
+      "root_score": 5.1,
+      "shallowest_weak": 1,
+      "unknown": 3,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": false
+    },
+    {
+      "deps": 7,
+      "ecosystem": "npm",
+      "root": "pkg:npm/cross-env@10.1.0",
+      "root_score": 3.8,
+      "shallowest_weak": 1,
+      "unknown": 2,
+      "vulnerable": 0,
+      "weak": 5,
+      "well_scored": false
+    },
+    {
+      "deps": 65,
+      "ecosystem": "npm",
+      "root": "pkg:npm/babel-cli@6.26.0",
+      "root_score": 7.2,
+      "shallowest_weak": 1,
+      "unknown": 10,
+      "vulnerable": 3,
+      "weak": 38,
+      "well_scored": true
+    },
+    {
+      "deps": 25,
+      "ecosystem": "npm",
+      "root": "pkg:npm/axios@1.22.0",
+      "root_score": 7.7,
+      "shallowest_weak": 1,
+      "unknown": 14,
+      "vulnerable": 0,
+      "weak": 8,
+      "well_scored": true
+    },
+    {
+      "deps": 22,
+      "ecosystem": "npm",
+      "root": "pkg:npm/vue@3.5.47",
+      "root_score": 6.3,
+      "shallowest_weak": 2,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 5,
+      "well_scored": false
+    },
+    {
+      "deps": 64,
+      "ecosystem": "npm",
+      "root": "pkg:npm/express@5.3.0",
+      "root_score": 8.5,
+      "shallowest_weak": 1,
+      "unknown": 16,
+      "vulnerable": 0,
+      "weak": 18,
+      "well_scored": true
+    },
+    {
+      "deps": 65,
+      "ecosystem": "npm",
+      "root": "pkg:npm/babel-preset-es2015@6.24.1",
+      "root_score": 7.2,
+      "shallowest_weak": 2,
+      "unknown": 3,
+      "vulnerable": 1,
+      "weak": 21,
+      "well_scored": true
+    },
+    {
+      "deps": 10,
+      "ecosystem": "npm",
+      "root": "pkg:npm/autoprefixer@10.7.1",
+      "root_score": 5.5,
+      "shallowest_weak": 1,
+      "unknown": 2,
+      "vulnerable": 0,
+      "weak": 5,
+      "well_scored": false
+    },
+    {
+      "deps": 196,
+      "ecosystem": "npm",
+      "root": "pkg:npm/webpack-dev-server@6.2.1",
+      "root_score": 5.7,
+      "shallowest_weak": 1,
+      "unknown": 45,
+      "vulnerable": 0,
+      "weak": 71,
+      "well_scored": false
+    },
+    {
+      "deps": 77,
+      "ecosystem": "npm",
+      "root": "pkg:npm/babel-preset-env@1.7.0",
+      "root_score": 2.8,
+      "shallowest_weak": 1,
+      "unknown": 3,
+      "vulnerable": 2,
+      "weak": 24,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/style-loader@4.0.0",
+      "root_score": 5.8,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 41,
+      "ecosystem": "npm",
+      "root": "pkg:npm/tslint@6.1.3",
+      "root_score": 3.2,
+      "shallowest_weak": 1,
+      "unknown": 7,
+      "vulnerable": 1,
+      "weak": 24,
+      "well_scored": false
+    },
+    {
+      "deps": 14,
+      "ecosystem": "npm",
+      "root": "pkg:npm/@babel/cli@8.1.7",
+      "root_score": 7.2,
+      "shallowest_weak": 1,
+      "unknown": 5,
+      "vulnerable": 0,
+      "weak": 4,
+      "well_scored": true
+    },
+    {
+      "deps": 3,
+      "ecosystem": "npm",
+      "root": "pkg:npm/lint-staged@17.7.0",
+      "root_score": null,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 141,
+      "ecosystem": "npm",
+      "root": "pkg:npm/gulp@5.0.1",
+      "root_score": 3.9,
+      "shallowest_weak": 1,
+      "unknown": 24,
+      "vulnerable": 0,
+      "weak": 112,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/sass-loader@17.1.1",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 197,
+      "ecosystem": "npm",
+      "root": "pkg:npm/node-sass@9.0.0",
+      "root_score": 3.2,
+      "shallowest_weak": 1,
+      "unknown": 37,
+      "vulnerable": 6,
+      "weak": 118,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "npm",
+      "root": "pkg:npm/commander@15.1.0",
+      "root_score": 7.5,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/numpy@2.5.5",
+      "root_score": 7.6,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 4,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/requests@2.34.2",
+      "root_score": 8.2,
+      "shallowest_weak": null,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 5,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/pytest@9.2.0",
+      "root_score": 7,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": true
+    },
+    {
+      "deps": 3,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/pandas@3.1.2",
+      "root_score": 7.1,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": true
+    },
+    {
+      "deps": 10,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/matplotlib@3.11.2",
+      "root_score": 9.1,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": true
+    },
+    {
+      "deps": 1,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/scipy@1.18.1",
+      "root_score": 5.7,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 7,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/pytest-cov@7.1.0",
+      "root_score": 4.1,
+      "shallowest_weak": 2,
+      "unknown": 2,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/tqdm@4.70.1",
+      "root_score": 7.1,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/click@8.5.1",
+      "root_score": 7.4,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 4,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/pydantic@2.14.4",
+      "root_score": 6.8,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 6,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/black@26.12.0",
+      "root_score": 7.8,
+      "shallowest_weak": null,
+      "unknown": 3,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 6,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/scikit-learn@1.10.0",
+      "root_score": 9.4,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/pyyaml@6.0.4",
+      "root_score": 4.8,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 3,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/flake8@7.5.0",
+      "root_score": 4.5,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/setuptools@84.2.1",
+      "root_score": 4.4,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/typing-extensions@4.16.0",
+      "root_score": 8.7,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 28,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/torch@2.15.0",
+      "root_score": 4.9,
+      "shallowest_weak": 1,
+      "unknown": 18,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/six@1.17.0",
+      "root_score": 3.7,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 5,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/mypy@2.4.1",
+      "root_score": 6.6,
+      "shallowest_weak": null,
+      "unknown": 3,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/python-dateutil@4.0.0",
+      "root_score": 4.4,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 2,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/beautifulsoup4@4.15.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/coverage@7.18.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 27,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/twine@7.0.0",
+      "root_score": 7.8,
+      "shallowest_weak": 1,
+      "unknown": 5,
+      "vulnerable": 0,
+      "weak": 9,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/urllib3@2.8.0",
+      "root_score": 8.6,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 3,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/rich@15.0.0",
+      "root_score": 6,
+      "shallowest_weak": 2,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 10,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/pre-commit@4.7.0",
+      "root_score": 4.6,
+      "shallowest_weak": 1,
+      "unknown": 5,
+      "vulnerable": 0,
+      "weak": 3,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/isort@9.0.2",
+      "root_score": 4.8,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 9,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/aiohttp@3.14.5",
+      "root_score": 7.3,
+      "shallowest_weak": null,
+      "unknown": 2,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/packaging@26.4",
+      "root_score": 8.8,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 2,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/importlib-metadata@10.2.0",
+      "root_score": 5.6,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 25,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/sphinx-rtd-theme@3.1.0",
+      "root_score": 2.9,
+      "shallowest_weak": 1,
+      "unknown": 4,
+      "vulnerable": 0,
+      "weak": 10,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/pillow@13.0.0",
+      "root_score": 7.6,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/python-dotenv@1.2.4",
+      "root_score": 6.3,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/wheel@0.48.0",
+      "root_score": 5.1,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/lxml@6.2.1",
+      "root_score": 5.6,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/jinja2@3.1.6",
+      "root_score": 5.9,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/psutil@7.2.2",
+      "root_score": 5.3,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 6,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/boto3@1.44.23",
+      "root_score": 7.4,
+      "shallowest_weak": 2,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/certifi@2026.11.20",
+      "root_score": 6.3,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 6,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/httpx@0.29.0",
+      "root_score": 4.9,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": false
+    },
+    {
+      "deps": 12,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/seaborn@0.13.2",
+      "root_score": 6.2,
+      "shallowest_weak": 2,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/pytz@2026.6",
+      "root_score": 5.1,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/opencv-python@5.1.0.95",
+      "root_score": 4.7,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/colorama@0.4.6",
+      "root_score": 4.1,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 2,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/cryptography@51.0.1",
+      "root_score": 8.3,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 12,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/tox@4.68.3",
+      "root_score": 6.3,
+      "shallowest_weak": 1,
+      "unknown": 5,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": false
+    },
+    {
+      "deps": 8,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/pylint@4.2.0",
+      "root_score": 8.1,
+      "shallowest_weak": 1,
+      "unknown": 2,
+      "vulnerable": 0,
+      "weak": 3,
+      "well_scored": true
+    },
+    {
+      "deps": 3,
+      "ecosystem": "pypi",
+      "root": "pkg:pypi/build@1.6.1",
+      "root_score": 6.8,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/golang.org/x/sys@v0.51.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/stretchr/testify@v1.12.1",
+      "root_score": 6.2,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/golang.org/x/crypto@v0.61.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/golang/protobuf@v1.5.4",
+      "root_score": 4.5,
+      "shallowest_weak": null,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/davecgh/go-spew@v1.1.1",
+      "root_score": 2.9,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/golang.org/x/text@v0.45.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/golang.org/x/net@v0.65.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/pkg/errors@v0.9.1",
+      "root_score": 3.3,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/gopkg.in/yaml.v3@v3.0.1",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/gopkg.in/yaml.v2@v2.4.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/google.golang.org/protobuf@v1.36.12",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/google/go-cmp@v0.7.0",
+      "root_score": 7.7,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/pmezard/go-difflib@v1.0.0",
+      "root_score": 2.1,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/sirupsen/logrus@v1.10.2",
+      "root_score": 5.5,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 1,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/fsnotify/fsnotify@v1.10.1",
+      "root_score": 4.4,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 1,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/gogo/protobuf@v1.3.2",
+      "root_score": 3.7,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/spf13/pflag@v1.1.0",
+      "root_score": 6.3,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 5,
+      "ecosystem": "go",
+      "root": "pkg:golang/google.golang.org/grpc@v1.86.0",
+      "root_score": 8.5,
+      "shallowest_weak": 1,
+      "unknown": 3,
+      "vulnerable": 1,
+      "weak": 1,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/golang.org/x/tools@v0.54.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/google/uuid@v1.6.0",
+      "root_score": 6.9,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 2,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/mattn/go-colorable@v0.1.16",
+      "root_score": 3.9,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 1,
+      "weak": 2,
+      "well_scored": false
+    },
+    {
+      "deps": 2,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/spf13/cobra@v1.10.2",
+      "root_score": 6.2,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/mattn/go-isatty@v0.0.24",
+      "root_score": 4.2,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 1,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/golang.org/x/sync@v0.25.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 2,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/json-iterator/go@v1.1.12",
+      "root_score": 3.3,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0",
+      "root_score": 3,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/modern-go/reflect2@v1.0.2",
+      "root_score": 2.5,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 2,
+      "ecosystem": "go",
+      "root": "pkg:golang/google.golang.org/appengine@v1.6.8",
+      "root_score": 7.7,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 1,
+      "weak": 2,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
+      "root_score": 2,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/go.uber.org/atomic@v1.12.0",
+      "root_score": 6.9,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/golang/snappy@v1.0.0",
+      "root_score": 4.6,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 2,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/golang/groupcache@v0.0.0-20241129210726-2c02b8208cf8",
+      "root_score": 3.8,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 1,
+      "well_scored": false
+    },
+    {
+      "deps": 3,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/fatih/color@v1.19.0",
+      "root_score": 5.4,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 1,
+      "weak": 3,
+      "well_scored": false
+    },
+    {
+      "deps": 17,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/prometheus/common@v0.74.0",
+      "root_score": 8.8,
+      "shallowest_weak": 1,
+      "unknown": 5,
+      "vulnerable": 1,
+      "weak": 6,
+      "well_scored": true
+    },
+    {
+      "deps": 2,
+      "ecosystem": "go",
+      "root": "pkg:golang/gopkg.in/check.v1@v1.0.0-20201130134442-10cb98267c6c",
+      "root_score": null,
+      "shallowest_weak": 1,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 2,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/golang.org/x/time@v0.16.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/beorn7/perks@v1.0.1",
+      "root_score": 2.1,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/gorilla/websocket@v1.5.3",
+      "root_score": 3.9,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 12,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/spf13/viper@v1.21.0",
+      "root_score": 4.5,
+      "shallowest_weak": 1,
+      "unknown": 1,
+      "vulnerable": 2,
+      "weak": 7,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/go-logr/logr@v1.4.4",
+      "root_score": 7.7,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
+      "root_score": 7.2,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/golang.org/x/oauth2@v0.38.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "go",
+      "root": "pkg:golang/go.uber.org/zap@v1.28.0",
+      "root_score": 6.6,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 1,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/prometheus/procfs@v0.23.0",
+      "root_score": 7.2,
+      "shallowest_weak": null,
+      "unknown": 1,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": true
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/klauspost/compress@v1.20.5",
+      "root_score": 6.8,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/mitchellh/mapstructure@v1.5.0",
+      "root_score": 3.1,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/gopkg.in/ini.v1@v1.68.0",
+      "root_score": null,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 0,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/spf13/cast@v1.10.0",
+      "root_score": 4.5,
+      "shallowest_weak": null,
+      "unknown": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "well_scored": false
+    },
+    {
+      "deps": 4,
+      "ecosystem": "go",
+      "root": "pkg:golang/github.com/onsi/gomega@v1.45.0",
+      "root_score": 4.3,
+      "shallowest_weak": 1,
+      "unknown": 2,
+      "vulnerable": 1,
+      "weak": 1,
+      "well_scored": false
+    }
+  ],
+  "q3_guac": [
+    {
+      "package": "pkg:npm/picocolors",
+      "reason": "scorecard 3.2",
+      "roots": 13
+    },
+    {
+      "package": "pkg:npm/js-tokens",
+      "reason": "scorecard 2.9",
+      "roots": 12
+    },
+    {
+      "package": "pkg:npm/supports-color",
+      "reason": "scorecard 4.2",
+      "roots": 11
+    },
+    {
+      "package": "pkg:npm/ansi-styles",
+      "reason": "scorecard 4",
+      "roots": 9
+    },
+    {
+      "package": "pkg:npm/chalk",
+      "reason": "scorecard 4.6",
+      "roots": 9
+    },
+    {
+      "package": "pkg:npm/function-bind",
+      "reason": "scorecard 4.5",
+      "roots": 9
+    },
+    {
+      "package": "pkg:npm/hasown",
+      "reason": "scorecard 4",
+      "roots": 9
+    },
+    {
+      "package": "pkg:npm/escape-string-regexp",
+      "reason": "scorecard 3.7",
+      "roots": 8
+    },
+    {
+      "package": "pkg:npm/esutils",
+      "reason": "scorecard 2.3",
+      "roots": 8
+    },
+    {
+      "package": "pkg:npm/jsesc",
+      "reason": "scorecard 2.1",
+      "roots": 8
+    },
+    {
+      "package": "pkg:npm/@jridgewell/resolve-uri",
+      "reason": "scorecard 2.8",
+      "roots": 7
+    },
+    {
+      "package": "pkg:npm/ansi-regex",
+      "reason": "scorecard 3.8",
+      "roots": 7
+    },
+    {
+      "package": "pkg:npm/escalade",
+      "reason": "scorecard 2.9",
+      "roots": 7
+    },
+    {
+      "package": "pkg:npm/graceful-fs",
+      "reason": "scorecard 3.4",
+      "roots": 7
+    },
+    {
+      "package": "pkg:npm/has-flag",
+      "reason": "scorecard 3.6",
+      "roots": 7
+    }
+  ],
+  "roots": 147
+}

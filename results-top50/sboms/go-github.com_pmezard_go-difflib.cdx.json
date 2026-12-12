@@ -1,0 +1,84 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:57aa6628-fa0e-48bc-839d-ee348babe190",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:50:45+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/pmezard/go-difflib@v1.0.0?package-id=2e9153c8c5a4f906",
+   "type": "library",
+   "name": "github.com/pmezard/go-difflib",
+   "version": "v1.0.0",
+   "cpe": "cpe:2.3:a:pmezard:go-difflib:v1.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/pmezard/go-difflib@v1.0.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/pmezard/go-difflib@v1.0.0?package-id=2e9153c8c5a4f906",
+   "type": "library",
+   "name": "github.com/pmezard/go-difflib",
+   "version": "v1.0.0",
+   "cpe": "cpe:2.3:a:pmezard:go-difflib:v1.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/pmezard/go-difflib@v1.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pmezard:go_difflib:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "0c3a9555795b24141afe5f4ad81494f69d65601b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "63005bc8a632afcd1ecc04141c6ccd467fcd5bc75953fe618c0f1c9fa1f999ae"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

@@ -1,0 +1,210 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:0e759f7f-e805-45f4-adc4-f5a2446f4712",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:34:08+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:npm/%40types/node@26.6.12?package-id=e562f830ba2c0894",
+   "type": "library",
+   "name": "@types/node",
+   "version": "26.6.12",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@types\\/node:\\@types\\/node:26.6.12:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40types/node@26.6.12"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:npm/%40types/node@26.6.12?package-id=e562f830ba2c0894",
+   "type": "library",
+   "name": "@types/node",
+   "version": "26.6.12",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@types\\/node:\\@types\\/node:26.6.12:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40types/node@26.6.12",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/gir-root@0.0.0?package-id=2b914b67066182a3",
+   "type": "library",
+   "name": "gir-root",
+   "version": "0.0.0",
+   "cpe": "cpe:2.3:a:gir-root:gir-root:0.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/gir-root@0.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir-root:gir_root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir_root:gir-root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir_root:gir_root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir:gir-root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir:gir_root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/undici-types@8.9.0?package-id=5c64f4560bed7ddd",
+   "type": "library",
+   "name": "undici-types",
+   "version": "8.9.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:undici-types:undici-types:8.9.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/undici-types@8.9.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:undici-types:undici_types:8.9.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:undici_types:undici-types:8.9.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:undici_types:undici_types:8.9.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:undici:undici-types:8.9.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:undici:undici_types:8.9.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "fd71c2238fc07657",
+   "type": "file",
+   "name": "/package-lock.json",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "94bd8d06a123d9b6b6ada74a2e1480ff1a4d9fd2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2e8b5402c32b13491ecb34cf49700e447bd34d043a00ce851970f720fdb3d0c6"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:npm/%40types/node@26.6.12?package-id=e562f830ba2c0894",
+   "dependsOn": [
+    "pkg:npm/undici-types@8.9.0?package-id=5c64f4560bed7ddd"
+   ]
+  },
+  {
+   "ref": "pkg:npm/gir-root@0.0.0?package-id=2b914b67066182a3",
+   "dependsOn": [
+    "pkg:npm/%40types/node@26.6.12?package-id=e562f830ba2c0894"
+   ]
+  }
+ ]
+}

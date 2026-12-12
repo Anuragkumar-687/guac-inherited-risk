@@ -1,0 +1,609 @@
+{
+  "_source": "packages.ecosyste.ms dependent_packages_count, fetched 2026-12-13",
+  "npm": [
+    {
+      "name": "typescript",
+      "dependents": 488056
+    },
+    {
+      "name": "eslint",
+      "dependents": 424118
+    },
+    {
+      "name": "react",
+      "dependents": 275174
+    },
+    {
+      "name": "mocha",
+      "dependents": 261831
+    },
+    {
+      "name": "@types/node",
+      "dependents": 257481
+    },
+    {
+      "name": "jest",
+      "dependents": 241476
+    },
+    {
+      "name": "prettier",
+      "dependents": 231277
+    },
+    {
+      "name": "webpack",
+      "dependents": 216244
+    },
+    {
+      "name": "react-dom",
+      "dependents": 211813
+    },
+    {
+      "name": "@babel/core",
+      "dependents": 197540
+    },
+    {
+      "name": "babel-loader",
+      "dependents": 191645
+    },
+    {
+      "name": "eslint-plugin-import",
+      "dependents": 171438
+    },
+    {
+      "name": "rimraf",
+      "dependents": 168689
+    },
+    {
+      "name": "chai",
+      "dependents": 168401
+    },
+    {
+      "name": "@types/jest",
+      "dependents": 163212
+    },
+    {
+      "name": "lodash",
+      "dependents": 159122
+    },
+    {
+      "name": "@babel/preset-env",
+      "dependents": 158475
+    },
+    {
+      "name": "babel-eslint",
+      "dependents": 151269
+    },
+    {
+      "name": "babel-core",
+      "dependents": 147359
+    },
+    {
+      "name": "husky",
+      "dependents": 134180
+    },
+    {
+      "name": "rollup",
+      "dependents": 130345
+    },
+    {
+      "name": "chalk",
+      "dependents": 130085
+    },
+    {
+      "name": "@typescript-eslint/eslint-plugin",
+      "dependents": 129460
+    },
+    {
+      "name": "@typescript-eslint/parser",
+      "dependents": 128359
+    },
+    {
+      "name": "tslib",
+      "dependents": 122729
+    },
+    {
+      "name": "ts-node",
+      "dependents": 120593
+    },
+    {
+      "name": "eslint-config-prettier",
+      "dependents": 120517
+    },
+    {
+      "name": "webpack-cli",
+      "dependents": 112364
+    },
+    {
+      "name": "@types/react",
+      "dependents": 111414
+    },
+    {
+      "name": "ts-jest",
+      "dependents": 109976
+    },
+    {
+      "name": "css-loader",
+      "dependents": 109076
+    },
+    {
+      "name": "eslint-plugin-react",
+      "dependents": 105111
+    },
+    {
+      "name": "eslint-plugin-prettier",
+      "dependents": 101897
+    },
+    {
+      "name": "cross-env",
+      "dependents": 100802
+    },
+    {
+      "name": "babel-cli",
+      "dependents": 99618
+    },
+    {
+      "name": "axios",
+      "dependents": 97210
+    },
+    {
+      "name": "vue",
+      "dependents": 95178
+    },
+    {
+      "name": "express",
+      "dependents": 93237
+    },
+    {
+      "name": "babel-preset-es2015",
+      "dependents": 92275
+    },
+    {
+      "name": "autoprefixer",
+      "dependents": 90847
+    },
+    {
+      "name": "webpack-dev-server",
+      "dependents": 90823
+    },
+    {
+      "name": "babel-preset-env",
+      "dependents": 88608
+    },
+    {
+      "name": "style-loader",
+      "dependents": 86729
+    },
+    {
+      "name": "tslint",
+      "dependents": 86050
+    },
+    {
+      "name": "@babel/cli",
+      "dependents": 85571
+    },
+    {
+      "name": "lint-staged",
+      "dependents": 84635
+    },
+    {
+      "name": "gulp",
+      "dependents": 81436
+    },
+    {
+      "name": "sass-loader",
+      "dependents": 76602
+    },
+    {
+      "name": "node-sass",
+      "dependents": 76299
+    },
+    {
+      "name": "commander",
+      "dependents": 74942
+    }
+  ],
+  "pypi": [
+    {
+      "name": "numpy",
+      "dependents": 36144
+    },
+    {
+      "name": "requests",
+      "dependents": 32025
+    },
+    {
+      "name": "pytest",
+      "dependents": 25992
+    },
+    {
+      "name": "pandas",
+      "dependents": 24950
+    },
+    {
+      "name": "matplotlib",
+      "dependents": 16574
+    },
+    {
+      "name": "scipy",
+      "dependents": 15254
+    },
+    {
+      "name": "odoo",
+      "dependents": 12476
+    },
+    {
+      "name": "pytest-cov",
+      "dependents": 11611
+    },
+    {
+      "name": "tqdm",
+      "dependents": 11524
+    },
+    {
+      "name": "click",
+      "dependents": 10358
+    },
+    {
+      "name": "pydantic",
+      "dependents": 9821
+    },
+    {
+      "name": "black",
+      "dependents": 9489
+    },
+    {
+      "name": "scikit-learn",
+      "dependents": 8580
+    },
+    {
+      "name": "pyyaml",
+      "dependents": 8566
+    },
+    {
+      "name": "flake8",
+      "dependents": 7994
+    },
+    {
+      "name": "setuptools",
+      "dependents": 7488
+    },
+    {
+      "name": "typing-extensions",
+      "dependents": 7473
+    },
+    {
+      "name": "sphinx",
+      "dependents": 7351
+    },
+    {
+      "name": "torch",
+      "dependents": 6944
+    },
+    {
+      "name": "six",
+      "dependents": 6588
+    },
+    {
+      "name": "mypy",
+      "dependents": 6214
+    },
+    {
+      "name": "python-dateutil",
+      "dependents": 6070
+    },
+    {
+      "name": "beautifulsoup4",
+      "dependents": 5924
+    },
+    {
+      "name": "coverage",
+      "dependents": 5864
+    },
+    {
+      "name": "twine",
+      "dependents": 5766
+    },
+    {
+      "name": "urllib3",
+      "dependents": 5751
+    },
+    {
+      "name": "rich",
+      "dependents": 5592
+    },
+    {
+      "name": "pre-commit",
+      "dependents": 5454
+    },
+    {
+      "name": "isort",
+      "dependents": 5425
+    },
+    {
+      "name": "aiohttp",
+      "dependents": 5267
+    },
+    {
+      "name": "packaging",
+      "dependents": 4628
+    },
+    {
+      "name": "importlib-metadata",
+      "dependents": 4617
+    },
+    {
+      "name": "sphinx-rtd-theme",
+      "dependents": 4584
+    },
+    {
+      "name": "pillow",
+      "dependents": 4378
+    },
+    {
+      "name": "python-dotenv",
+      "dependents": 4340
+    },
+    {
+      "name": "wheel",
+      "dependents": 4197
+    },
+    {
+      "name": "lxml",
+      "dependents": 4127
+    },
+    {
+      "name": "jinja2",
+      "dependents": 4068
+    },
+    {
+      "name": "psutil",
+      "dependents": 3966
+    },
+    {
+      "name": "boto3",
+      "dependents": 3938
+    },
+    {
+      "name": "certifi",
+      "dependents": 3902
+    },
+    {
+      "name": "httpx",
+      "dependents": 3898
+    },
+    {
+      "name": "seaborn",
+      "dependents": 3699
+    },
+    {
+      "name": "pytz",
+      "dependents": 3678
+    },
+    {
+      "name": "opencv-python",
+      "dependents": 3545
+    },
+    {
+      "name": "colorama",
+      "dependents": 3458
+    },
+    {
+      "name": "cryptography",
+      "dependents": 3396
+    },
+    {
+      "name": "tox",
+      "dependents": 3369
+    },
+    {
+      "name": "pylint",
+      "dependents": 3360
+    },
+    {
+      "name": "build",
+      "dependents": 3201
+    }
+  ],
+  "go": [
+    {
+      "name": "golang.org/x/sys",
+      "dependents": 179073
+    },
+    {
+      "name": "github.com/stretchr/testify",
+      "dependents": 146490
+    },
+    {
+      "name": "golang.org/x/crypto",
+      "dependents": 125672
+    },
+    {
+      "name": "github.com/golang/protobuf",
+      "dependents": 123672
+    },
+    {
+      "name": "github.com/davecgh/go-spew",
+      "dependents": 118813
+    },
+    {
+      "name": "golang.org/x/text",
+      "dependents": 113820
+    },
+    {
+      "name": "golang.org/x/net",
+      "dependents": 112044
+    },
+    {
+      "name": "github.com/pkg/errors",
+      "dependents": 98949
+    },
+    {
+      "name": "gopkg.in/yaml.v3",
+      "dependents": 91103
+    },
+    {
+      "name": "gopkg.in/yaml.v2",
+      "dependents": 89653
+    },
+    {
+      "name": "google.golang.org/protobuf",
+      "dependents": 86079
+    },
+    {
+      "name": "github.com/google/go-cmp",
+      "dependents": 71578
+    },
+    {
+      "name": "github.com/pmezard/go-difflib",
+      "dependents": 69104
+    },
+    {
+      "name": "github.com/sirupsen/logrus",
+      "dependents": 62999
+    },
+    {
+      "name": "github.com/fsnotify/fsnotify",
+      "dependents": 60404
+    },
+    {
+      "name": "github.com/gogo/protobuf",
+      "dependents": 59168
+    },
+    {
+      "name": "github.com/spf13/pflag",
+      "dependents": 57644
+    },
+    {
+      "name": "google.golang.org/grpc",
+      "dependents": 56663
+    },
+    {
+      "name": "golang.org/x/tools",
+      "dependents": 55832
+    },
+    {
+      "name": "github.com/google/uuid",
+      "dependents": 55031
+    },
+    {
+      "name": "github.com/mattn/go-colorable",
+      "dependents": 50869
+    },
+    {
+      "name": "github.com/spf13/cobra",
+      "dependents": 50282
+    },
+    {
+      "name": "github.com/mattn/go-isatty",
+      "dependents": 49465
+    },
+    {
+      "name": "golang.org/x/sync",
+      "dependents": 48746
+    },
+    {
+      "name": "github.com/json-iterator/go",
+      "dependents": 48676
+    },
+    {
+      "name": "github.com/cespare/xxhash/v2",
+      "dependents": 47719
+    },
+    {
+      "name": "google.golang.org/genproto",
+      "dependents": 47144
+    },
+    {
+      "name": "github.com/modern-go/reflect2",
+      "dependents": 46474
+    },
+    {
+      "name": "google.golang.org/appengine",
+      "dependents": 44102
+    },
+    {
+      "name": "github.com/modern-go/concurrent",
+      "dependents": 43683
+    },
+    {
+      "name": "go.uber.org/atomic",
+      "dependents": 43007
+    },
+    {
+      "name": "github.com/golang/snappy",
+      "dependents": 41684
+    },
+    {
+      "name": "github.com/golang/groupcache",
+      "dependents": 41252
+    },
+    {
+      "name": "github.com/fatih/color",
+      "dependents": 39081
+    },
+    {
+      "name": "github.com/prometheus/common",
+      "dependents": 38694
+    },
+    {
+      "name": "gopkg.in/check.v1",
+      "dependents": 38591
+    },
+    {
+      "name": "golang.org/x/time",
+      "dependents": 38441
+    },
+    {
+      "name": "github.com/beorn7/perks",
+      "dependents": 37625
+    },
+    {
+      "name": "github.com/gorilla/websocket",
+      "dependents": 37531
+    },
+    {
+      "name": "github.com/spf13/viper",
+      "dependents": 37067
+    },
+    {
+      "name": "github.com/go-logr/logr",
+      "dependents": 36835
+    },
+    {
+      "name": "github.com/prometheus/client_golang",
+      "dependents": 36473
+    },
+    {
+      "name": "golang.org/x/oauth2",
+      "dependents": 36322
+    },
+    {
+      "name": "go.uber.org/zap",
+      "dependents": 35840
+    },
+    {
+      "name": "github.com/prometheus/procfs",
+      "dependents": 34604
+    },
+    {
+      "name": "github.com/klauspost/compress",
+      "dependents": 34277
+    },
+    {
+      "name": "github.com/mitchellh/mapstructure",
+      "dependents": 32864
+    },
+    {
+      "name": "gopkg.in/ini.v1",
+      "dependents": 32703
+    },
+    {
+      "name": "github.com/spf13/cast",
+      "dependents": 31940
+    },
+    {
+      "name": "github.com/onsi/gomega",
+      "dependents": 31033
+    }
+  ]
+}

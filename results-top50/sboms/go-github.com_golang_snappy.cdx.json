@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:f8b95fde-5791-46d3-8229-ce5ace8b2942",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:52:11+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/golang/snappy@v1.0.0?package-id=2961dc0093d40cf8",
+   "type": "library",
+   "name": "github.com/golang/snappy",
+   "version": "v1.0.0",
+   "cpe": "cpe:2.3:a:golang:snappy:v1.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/golang/snappy@v1.0.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/golang/snappy@v1.0.0?package-id=2961dc0093d40cf8",
+   "type": "library",
+   "name": "github.com/golang/snappy",
+   "version": "v1.0.0",
+   "cpe": "cpe:2.3:a:golang:snappy:v1.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/golang/snappy@v1.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:Oy607GVXHs7RtbggtPBnr2RmDArIsAefDwvrdWvRhGs="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "70f5f0cf804e290fd586c76981ccdc7b4f3a5d81"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "787cfe1e91cc405d4e1e6f0d3bdfe23e5cb10c7c2ad26dd2e7e85314356f3007"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

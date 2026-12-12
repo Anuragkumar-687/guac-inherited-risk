@@ -1,0 +1,125 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:0bc5e553-829e-4561-b7fe-919a6fc0cdea",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:51:27+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/mattn/go-isatty@v0.0.24?package-id=993ea55f7ccdb0d0",
+   "type": "library",
+   "name": "github.com/mattn/go-isatty",
+   "version": "v0.0.24",
+   "cpe": "cpe:2.3:a:mattn:go-isatty:v0.0.24:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/mattn/go-isatty@v0.0.24"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/mattn/go-isatty@v0.0.24?package-id=993ea55f7ccdb0d0",
+   "type": "library",
+   "name": "github.com/mattn/go-isatty",
+   "version": "v0.0.24",
+   "cpe": "cpe:2.3:a:mattn:go-isatty:v0.0.24:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/mattn/go-isatty@v0.0.24",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:mattn:go_isatty:v0.0.24:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:tGZZoVgT/KiqK1c8ocVLeDS8BSWMRd47J3Lbz7vsReI="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/sys@v0.28.0?package-id=1cdc35b9bd5885b8",
+   "type": "library",
+   "name": "golang.org/x/sys",
+   "version": "v0.28.0",
+   "cpe": "cpe:2.3:a:golang:x\\/sys:v0.28.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/sys@v0.28.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:Fksou7UEQUWlKvIdsqzJmUmCX3cZuD2+P3XyyzwMhlA="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "0f34de104a25b8c7f315d15519af1e1ccc35d787"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2d25f13285ca95c35554059e3e3972123be2c8e57d34dc209219dfd7e5cd3f47"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/mattn/go-isatty@v0.0.24?package-id=993ea55f7ccdb0d0",
+   "dependsOn": [
+    "pkg:golang/golang.org/x/sys@v0.28.0?package-id=1cdc35b9bd5885b8"
+   ]
+  }
+ ]
+}

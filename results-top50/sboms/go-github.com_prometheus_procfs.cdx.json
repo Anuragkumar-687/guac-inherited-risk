@@ -1,0 +1,121 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:9a46ec78-ae0b-4b7d-91fb-43d3569fb38b",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:53:19+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/prometheus/procfs@v0.23.0?package-id=b120909de27b6712",
+   "type": "library",
+   "name": "github.com/prometheus/procfs",
+   "version": "v0.23.0",
+   "cpe": "cpe:2.3:a:prometheus:procfs:v0.23.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/prometheus/procfs@v0.23.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/prometheus/procfs@v0.23.0?package-id=b120909de27b6712",
+   "type": "library",
+   "name": "github.com/prometheus/procfs",
+   "version": "v0.23.0",
+   "cpe": "cpe:2.3:a:prometheus:procfs:v0.23.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/prometheus/procfs@v0.23.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:ad+S6FTkzwaMgacKLM5h6bNKExS+DMH0YiUwXItH/o4="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/sys@v0.49.0?package-id=aec8e4adcf0dcac2",
+   "type": "library",
+   "name": "golang.org/x/sys",
+   "version": "v0.49.0",
+   "cpe": "cpe:2.3:a:golang:x\\/sys:v0.49.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/sys@v0.49.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:XbzkgYJHdqh/8m2Uu0W/dQv8nktxx4BFHp1M0gROTXA="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "88c06cb7adc4a6e121f89c3f1fb09e802528059e"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ae3bf8273ea3a48ba1b9396eaf1fc86d4bfc0be0cbdcaf0b105d8ae4c2584ee8"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/prometheus/procfs@v0.23.0?package-id=b120909de27b6712",
+   "dependsOn": [
+    "pkg:golang/golang.org/x/sys@v0.49.0?package-id=aec8e4adcf0dcac2"
+   ]
+  }
+ ]
+}

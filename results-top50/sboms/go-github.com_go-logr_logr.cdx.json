@@ -1,0 +1,88 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:e3136978-5dc3-4ae0-95e9-30d2ec5bf3db",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:53:03+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/go-logr/logr@v1.4.4?package-id=5d64ad5913a6841c",
+   "type": "library",
+   "name": "github.com/go-logr/logr",
+   "version": "v1.4.4",
+   "cpe": "cpe:2.3:a:go-logr:logr:v1.4.4:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/go-logr/logr@v1.4.4"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/go-logr/logr@v1.4.4?package-id=5d64ad5913a6841c",
+   "type": "library",
+   "name": "github.com/go-logr/logr",
+   "version": "v1.4.4",
+   "cpe": "cpe:2.3:a:go-logr:logr:v1.4.4:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/go-logr/logr@v1.4.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:go_logr:logr:v1.4.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:go:logr:v1.4.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:tG4xh9yMsRCAiodLVTxyrkzSZ9+o0L1Kg/+cPVcbP/8="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "90ae76423ae29f8e7118b1d2df6767ee1437c963"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "6658cd727a51db71b8a2ccb6a8891e96fe57a3737044e79bc4014daa64ddb1d1"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

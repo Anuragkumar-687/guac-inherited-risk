@@ -1,0 +1,190 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:984f80b2-9724-4575-b3d2-a8ce58a44285",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:35:22+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:npm/%40types/react@19.3.3?package-id=25f5c2a17256872d",
+   "type": "library",
+   "name": "@types/react",
+   "version": "19.3.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@types\\/react:\\@types\\/react:19.3.3:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40types/react@19.3.3"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:npm/%40types/react@19.3.3?package-id=25f5c2a17256872d",
+   "type": "library",
+   "name": "@types/react",
+   "version": "19.3.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:\\@types\\/react:\\@types\\/react:19.3.3:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/%40types/react@19.3.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/csstype@3.2.4?package-id=149ecaae82858b83",
+   "type": "library",
+   "name": "csstype",
+   "version": "3.2.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "cpe": "cpe:2.3:a:csstype:csstype:3.2.4:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/csstype@3.2.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:npm/gir-root@0.0.0?package-id=13802bc75ae3dae8",
+   "type": "library",
+   "name": "gir-root",
+   "version": "0.0.0",
+   "cpe": "cpe:2.3:a:gir-root:gir-root:0.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:npm/gir-root@0.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "javascript-lock-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "javascript"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "npm"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "javascript-npm-package-lock-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir-root:gir_root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir_root:gir-root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir_root:gir_root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir:gir-root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:gir:gir_root:0.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/package-lock.json"
+    }
+   ]
+  },
+  {
+   "bom-ref": "fd71c2238fc07657",
+   "type": "file",
+   "name": "/package-lock.json",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "46ebb685fdaf848529e9664e8dd29ba2483333d4"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ac1eb24960c46e6262f0c5acc533fbb89dfe24a42d479ec313cfad6301367797"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:npm/%40types/react@19.3.3?package-id=25f5c2a17256872d",
+   "dependsOn": [
+    "pkg:npm/csstype@3.2.4?package-id=149ecaae82858b83"
+   ]
+  },
+  {
+   "ref": "pkg:npm/gir-root@0.0.0?package-id=13802bc75ae3dae8",
+   "dependsOn": [
+    "pkg:npm/%40types/react@19.3.3?package-id=25f5c2a17256872d"
+   ]
+  }
+ ]
+}

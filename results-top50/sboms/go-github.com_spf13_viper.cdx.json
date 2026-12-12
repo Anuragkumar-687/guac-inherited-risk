@@ -1,0 +1,544 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:91e8a686-cacf-4e77-ac39-08c2551c84b9",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:53:00+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/spf13/viper@v1.21.0?package-id=53bb8bba12e970aa",
+   "type": "library",
+   "name": "github.com/spf13/viper",
+   "version": "v1.21.0",
+   "cpe": "cpe:2.3:a:spf13:viper:v1.21.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/viper@v1.21.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/fsnotify/fsnotify@v1.9.0?package-id=7784241df9ad0fe0",
+   "type": "library",
+   "name": "github.com/fsnotify/fsnotify",
+   "version": "v1.9.0",
+   "cpe": "cpe:2.3:a:fsnotify:fsnotify:v1.9.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/fsnotify/fsnotify@v1.9.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:2Ml+OJNzbYCTzsxtv8vKSFD9PbJjmhYF14k/jKC7S9k="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/go-viper/mapstructure/v2@v2.4.0?package-id=977d3bcea91ec168",
+   "type": "library",
+   "name": "github.com/go-viper/mapstructure/v2",
+   "version": "v2.4.0",
+   "cpe": "cpe:2.3:a:go-viper:mapstructure\\/v2:v2.4.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/go-viper/mapstructure/v2@v2.4.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:go_viper:mapstructure\\/v2:v2.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:go:mapstructure\\/v2:v2.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:EBsztssimR/CONLSZZ04E8qAkxNYq4Qp9LvH92wZUgs="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/pelletier/go-toml/v2@v2.2.4?package-id=ad4844bf218a8b7d",
+   "type": "library",
+   "name": "github.com/pelletier/go-toml/v2",
+   "version": "v2.2.4",
+   "cpe": "cpe:2.3:a:pelletier:go-toml\\/v2:v2.2.4:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/pelletier/go-toml/v2@v2.2.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pelletier:go_toml\\/v2:v2.2.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:mye9XuhQ6gvn5h28+VilKrrPoQVanw5PMw/TB0t5Ec4="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/sagikazarmark/locafero@v0.11.0?package-id=ddd1e2da24a21af5",
+   "type": "library",
+   "name": "github.com/sagikazarmark/locafero",
+   "version": "v0.11.0",
+   "cpe": "cpe:2.3:a:sagikazarmark:locafero:v0.11.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/sagikazarmark/locafero@v0.11.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:1iurJgmM9G3PA/I+wWYIOw/5SyBtxapeHDcg+AAIFXc="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/sourcegraph/conc@v0.3.1-0.20240121214520-5f936abd7ae8?package-id=cfbd747de78458fc",
+   "type": "library",
+   "name": "github.com/sourcegraph/conc",
+   "version": "v0.3.1-0.20240121214520-5f936abd7ae8",
+   "cpe": "cpe:2.3:a:sourcegraph:conc:v0.3.1-0.20240121214520-5f936abd7ae8:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/sourcegraph/conc@v0.3.1-0.20240121214520-5f936abd7ae8",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:+jumHNA0Wrelhe64i8F6HNlS8pkoyMv5sreGx2Ry5Rw="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/spf13/afero@v1.15.0?package-id=577ab40ea4ceaedf",
+   "type": "library",
+   "name": "github.com/spf13/afero",
+   "version": "v1.15.0",
+   "cpe": "cpe:2.3:a:spf13:afero:v1.15.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/afero@v1.15.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/spf13/cast@v1.10.0?package-id=b759ce340b0f2e0e",
+   "type": "library",
+   "name": "github.com/spf13/cast",
+   "version": "v1.10.0",
+   "cpe": "cpe:2.3:a:spf13:cast:v1.10.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/cast@v1.10.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:h2x0u2shc1QuLHfxi+cTJvs30+ZAHOGRic8uyGTDWxY="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/spf13/pflag@v1.0.10?package-id=ec9ed93888749dc0",
+   "type": "library",
+   "name": "github.com/spf13/pflag",
+   "version": "v1.0.10",
+   "cpe": "cpe:2.3:a:spf13:pflag:v1.0.10:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/pflag@v1.0.10",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:4EBh2KAYBwaONj6b2Ye1GiHfwjqyROoF4RwYO+vPwFk="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/spf13/viper@v1.21.0?package-id=53bb8bba12e970aa",
+   "type": "library",
+   "name": "github.com/spf13/viper",
+   "version": "v1.21.0",
+   "cpe": "cpe:2.3:a:spf13:viper:v1.21.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/viper@v1.21.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/subosito/gotenv@v1.6.0?package-id=2db166198c302bc1",
+   "type": "library",
+   "name": "github.com/subosito/gotenv",
+   "version": "v1.6.0",
+   "cpe": "cpe:2.3:a:subosito:gotenv:v1.6.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/subosito/gotenv@v1.6.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:9NlTDc1FTs4qu0DDq7AEtTPNw6SVm7uBMsUCUjABIf8="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/go.yaml.in/yaml/v3@v3.0.4?package-id=ec78f89cba1c3744",
+   "type": "library",
+   "name": "go.yaml.in/yaml/v3",
+   "version": "v3.0.4",
+   "cpe": "cpe:2.3:a:yaml:v3:v3.0.4:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/go.yaml.in/yaml/v3@v3.0.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:tfq32ie2Jv2UxXFdLJdh3jXuOzWiL1fo0bu/FbuKpbc="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/sys@v0.29.0?package-id=f5ded7a0f3b7e471",
+   "type": "library",
+   "name": "golang.org/x/sys",
+   "version": "v0.29.0",
+   "cpe": "cpe:2.3:a:golang:x\\/sys:v0.29.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/sys@v0.29.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:TPYlXGxvx1MGTn2GiZDhnjPA9wZzZeGKHHmKhHYvgaU="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/text@v0.28.0?package-id=650295683fd4009a",
+   "type": "library",
+   "name": "golang.org/x/text",
+   "version": "v0.28.0",
+   "cpe": "cpe:2.3:a:golang:text:v0.28.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/text@v0.28.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:rhazDwis8INMIwQ4tpjLDzUhx6RlXqZNPEM0huQojng="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3ee8c49f42865570cdbcdc436785ab0caac768b9"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "1243db25ac5bbf5da47c5c3cb34e59f141777ccf71bdefefbec2526b1670a7aa"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/spf13/viper@v1.21.0?package-id=53bb8bba12e970aa",
+   "dependsOn": [
+    "pkg:golang/github.com/fsnotify/fsnotify@v1.9.0?package-id=7784241df9ad0fe0",
+    "pkg:golang/github.com/go-viper/mapstructure/v2@v2.4.0?package-id=977d3bcea91ec168",
+    "pkg:golang/github.com/pelletier/go-toml/v2@v2.2.4?package-id=ad4844bf218a8b7d",
+    "pkg:golang/github.com/sagikazarmark/locafero@v0.11.0?package-id=ddd1e2da24a21af5",
+    "pkg:golang/github.com/sourcegraph/conc@v0.3.1-0.20240121214520-5f936abd7ae8?package-id=cfbd747de78458fc",
+    "pkg:golang/github.com/spf13/afero@v1.15.0?package-id=577ab40ea4ceaedf",
+    "pkg:golang/github.com/spf13/cast@v1.10.0?package-id=b759ce340b0f2e0e",
+    "pkg:golang/github.com/spf13/pflag@v1.0.10?package-id=ec9ed93888749dc0",
+    "pkg:golang/github.com/subosito/gotenv@v1.6.0?package-id=2db166198c302bc1",
+    "pkg:golang/go.yaml.in/yaml/v3@v3.0.4?package-id=ec78f89cba1c3744",
+    "pkg:golang/golang.org/x/sys@v0.29.0?package-id=f5ded7a0f3b7e471",
+    "pkg:golang/golang.org/x/text@v0.28.0?package-id=650295683fd4009a"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/fsnotify/fsnotify@v1.9.0?package-id=7784241df9ad0fe0",
+   "dependsOn": [
+    "pkg:golang/golang.org/x/sys@v0.29.0?package-id=f5ded7a0f3b7e471"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/sagikazarmark/locafero@v0.11.0?package-id=ddd1e2da24a21af5",
+   "dependsOn": [
+    "pkg:golang/github.com/sourcegraph/conc@v0.3.1-0.20240121214520-5f936abd7ae8?package-id=cfbd747de78458fc",
+    "pkg:golang/github.com/spf13/afero@v1.15.0?package-id=577ab40ea4ceaedf",
+    "pkg:golang/golang.org/x/text@v0.28.0?package-id=650295683fd4009a"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/spf13/afero@v1.15.0?package-id=577ab40ea4ceaedf",
+   "dependsOn": [
+    "pkg:golang/golang.org/x/text@v0.28.0?package-id=650295683fd4009a"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/subosito/gotenv@v1.6.0?package-id=2db166198c302bc1",
+   "dependsOn": [
+    "pkg:golang/golang.org/x/text@v0.28.0?package-id=650295683fd4009a"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:abb36276-677b-4f87-86f3-0c6dc6b58ef9",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:51:24+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/spf13/cobra@v1.10.2?package-id=aaf4307e8bf5eb4c",
+   "type": "library",
+   "name": "github.com/spf13/cobra",
+   "version": "v1.10.2",
+   "cpe": "cpe:2.3:a:spf13:cobra:v1.10.2:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/cobra@v1.10.2"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/inconshreveable/mousetrap@v1.1.0?package-id=f6300927a9f6b106",
+   "type": "library",
+   "name": "github.com/inconshreveable/mousetrap",
+   "version": "v1.1.0",
+   "cpe": "cpe:2.3:a:inconshreveable:mousetrap:v1.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/inconshreveable/mousetrap@v1.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:wN+x4NVGpMsO7ErUn/mUI3vEoE6Jt13X2s0bqwp9tc8="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/spf13/cobra@v1.10.2?package-id=aaf4307e8bf5eb4c",
+   "type": "library",
+   "name": "github.com/spf13/cobra",
+   "version": "v1.10.2",
+   "cpe": "cpe:2.3:a:spf13:cobra:v1.10.2:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/cobra@v1.10.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:DMTTonx5m65Ic0GOoRY2c16WCbHxOOw6xxezuLaBpcU="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/spf13/pflag@v1.0.9?package-id=e5467bd9f58d3619",
+   "type": "library",
+   "name": "github.com/spf13/pflag",
+   "version": "v1.0.9",
+   "cpe": "cpe:2.3:a:spf13:pflag:v1.0.9:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/pflag@v1.0.9",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:9exaQaMOCwffKiiiYk6/BndUBv+iRViNW+4lEMi0PvY="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "199842111e3989c74e0f1e93d68de45c580ad832"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "7c5ca92bcf1669cc486d61d110b0fb1340dedee74c36b9cc4a040600db054270"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/spf13/cobra@v1.10.2?package-id=aaf4307e8bf5eb4c",
+   "dependsOn": [
+    "pkg:golang/github.com/inconshreveable/mousetrap@v1.1.0?package-id=f6300927a9f6b106",
+    "pkg:golang/github.com/spf13/pflag@v1.0.9?package-id=e5467bd9f58d3619"
+   ]
+  }
+ ]
+}

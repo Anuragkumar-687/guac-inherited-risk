@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:a0037e86-fc55-4a93-ad56-7e052387b8c4",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:50:39+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/google.golang.org/protobuf@v1.36.12?package-id=0055873c0ce1a39b",
+   "type": "library",
+   "name": "google.golang.org/protobuf",
+   "version": "v1.36.12",
+   "cpe": "cpe:2.3:a:google:protobuf:v1.36.12:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/google.golang.org/protobuf@v1.36.12"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/google.golang.org/protobuf@v1.36.12?package-id=0055873c0ce1a39b",
+   "type": "library",
+   "name": "google.golang.org/protobuf",
+   "version": "v1.36.12",
+   "cpe": "cpe:2.3:a:google:protobuf:v1.36.12:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/google.golang.org/protobuf@v1.36.12",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "e2651986a2e6c5e715842c84452acaf95e835866"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "cc3f7afe07e30a8138afbb82e34710db23d33cbcbcae3bbfc218d09205a7a34c"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

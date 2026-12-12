@@ -1,0 +1,84 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:83e725f0-50a5-48e4-bacc-2ad2b63a0bba",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:50:20+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/davecgh/go-spew@v1.1.1?package-id=4fff1eaa0bc0be66",
+   "type": "library",
+   "name": "github.com/davecgh/go-spew",
+   "version": "v1.1.1",
+   "cpe": "cpe:2.3:a:davecgh:go-spew:v1.1.1:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/davecgh/go-spew@v1.1.1"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/davecgh/go-spew@v1.1.1?package-id=4fff1eaa0bc0be66",
+   "type": "library",
+   "name": "github.com/davecgh/go-spew",
+   "version": "v1.1.1",
+   "cpe": "cpe:2.3:a:davecgh:go-spew:v1.1.1:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/davecgh/go-spew@v1.1.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:davecgh:go_spew:v1.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "ad20b97538199037a0b52cba284d61c4c65a5339"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "52bd83566f4981fe104584cd4bb126173e01c91caae079149440f1994610c02a"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}

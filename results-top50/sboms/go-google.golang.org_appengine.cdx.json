@@ -1,0 +1,168 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:ce707c2b-ee84-474a-ab18-c55c479663bc",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:52:02+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/google.golang.org/appengine@v1.6.8?package-id=e5b0a437bde6432f",
+   "type": "library",
+   "name": "google.golang.org/appengine",
+   "version": "v1.6.8",
+   "cpe": "cpe:2.3:a:google:appengine:v1.6.8:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/google.golang.org/appengine@v1.6.8"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/golang/protobuf@v1.5.2?package-id=314ae88a062d609e",
+   "type": "library",
+   "name": "github.com/golang/protobuf",
+   "version": "v1.5.2",
+   "cpe": "cpe:2.3:a:golang:protobuf:v1.5.2:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/golang/protobuf@v1.5.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:ROPKBNFfQgOUMifHyP+KYbvpjbdoFNs+aK7DXlji0Tw="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/google.golang.org/appengine@v1.6.8?package-id=e5b0a437bde6432f",
+   "type": "library",
+   "name": "google.golang.org/appengine",
+   "version": "v1.6.8",
+   "cpe": "cpe:2.3:a:google:appengine:v1.6.8:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/google.golang.org/appengine@v1.6.8",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:IhEN5q69dyKagZPYMSdIjS2HqprW324FRQZJcGqPAsM="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/google.golang.org/protobuf@v1.26.0?package-id=ba03ee8ca2af374b",
+   "type": "library",
+   "name": "google.golang.org/protobuf",
+   "version": "v1.26.0",
+   "cpe": "cpe:2.3:a:google:protobuf:v1.26.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/google.golang.org/protobuf@v1.26.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:bxAC2xTBsZGibn2RTntX0oH50xLsqy1OxA9tTL3p/lk="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "cb5f9a37caf4245e890f64381a0135d9ac402066"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "319c83871f33de37a5aa67e2bfde6937609ab1aefa658b6317b51d481bdf2c48"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/google.golang.org/appengine@v1.6.8?package-id=e5b0a437bde6432f",
+   "dependsOn": [
+    "pkg:golang/github.com/golang/protobuf@v1.5.2?package-id=314ae88a062d609e",
+    "pkg:golang/google.golang.org/protobuf@v1.26.0?package-id=ba03ee8ca2af374b"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/golang/protobuf@v1.5.2?package-id=314ae88a062d609e",
+   "dependsOn": [
+    "pkg:golang/google.golang.org/protobuf@v1.26.0?package-id=ba03ee8ca2af374b"
+   ]
+  },
+  {
+   "ref": "pkg:golang/google.golang.org/protobuf@v1.26.0?package-id=ba03ee8ca2af374b",
+   "dependsOn": [
+    "pkg:golang/github.com/golang/protobuf@v1.5.2?package-id=314ae88a062d609e"
+   ]
+  }
+ ]
+}

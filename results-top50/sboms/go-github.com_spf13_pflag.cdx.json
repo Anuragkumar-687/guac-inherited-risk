@@ -1,0 +1,80 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:2a38581b-18f8-47fd-8b29-9d14ce13a4c0",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:50:59+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/spf13/pflag@v1.1.0?package-id=b4d3402f18bd5987",
+   "type": "library",
+   "name": "github.com/spf13/pflag",
+   "version": "v1.1.0",
+   "cpe": "cpe:2.3:a:spf13:pflag:v1.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/pflag@v1.1.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/spf13/pflag@v1.1.0?package-id=b4d3402f18bd5987",
+   "type": "library",
+   "name": "github.com/spf13/pflag",
+   "version": "v1.1.0",
+   "cpe": "cpe:2.3:a:spf13:pflag:v1.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/spf13/pflag@v1.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:6W6MbVUrnMb8PEhjkqwsVLY7ryuzRfFHF4mQd7L94ag="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "3454e62e3772f83e9ff35dddec9020e09319512d"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b7e1bf7e27b4b4282768917cc95468cf61c6d15a0258e09ec4b0a873d8b875dd"
+    }
+   ]
+  }
+ ],
+ "dependencies": []
+}
