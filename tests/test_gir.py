@@ -41,6 +41,19 @@ class GoEdgesTest(unittest.TestCase):
         self.assertEqual(out["dependencies"], [{"ref": cobra["bom-ref"], "dependsOn": [pflag["bom-ref"]]}])
 
 
+class GoPackageTest(unittest.TestCase):
+    def test_prefers_module_root(self):
+        self.assertEqual(sbom.pick_go_package(["github.com/a/b", "github.com/a/b/x"], "github.com/a/b"), "github.com/a/b")
+
+    def test_skips_internal_and_commands(self):
+        pkgs = ["golang.org/x/sys/internal/unsafeheader", "golang.org/x/sys/cmd/tool/sub",
+                "golang.org/x/sys/unix", "golang.org/x/sys/cpu"]
+        self.assertEqual(sbom.pick_go_package(pkgs, "golang.org/x/sys"), "golang.org/x/sys/cpu")
+
+    def test_nothing_usable(self):
+        self.assertIsNone(sbom.pick_go_package(["example.com/m/internal/x"], "example.com/m"))
+
+
 class TreeTest(unittest.TestCase):
     def test_depth_is_shortest_path_and_scoped_to_origin(self):
         edges = [

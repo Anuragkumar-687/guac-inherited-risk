@@ -51,10 +51,26 @@ def prepare_pypi(ws: Path, name: str, version: str) -> None:
     run(["uv", "lock", "--quiet"], ws)
 
 
-def prepare_go(ws: Path, name: str, version: str, import_path: str) -> None:
+def pick_go_package(packages: list[str], module: str) -> str | None:
+    """Choose a package to import from a module: the module root if it is one,
+    otherwise the shortest non-internal, non-command, non-example package."""
+    if module in packages:
+        return module
+    skip = ("/internal", "/cmd/", "/example", "/test", "/vendor/")
+    usable = [p for p in packages if not any(s in p[len(module):] + "/" for s in skip)]
+    return min(usable, key=lambda p: (p.count("/"), p)) if usable else None
+
+
+def prepare_go(ws: Path, name: str, version: str, import_path: str | None) -> None:
     run(["go", "mod", "init", "example.com/gir-root"], ws)
-    (ws / "main.go").write_text(f'package main\n\nimport _ "{import_path}"\n\nfunc main() {{}}\n')
     run(["go", "get", f"{name}@{version}"], ws)
+    if import_path is None:
+        # Library packages only; `main` packages cannot be imported.
+        listed = run(["go", "list", "-e", "-f", '{{if ne .Name "main"}}{{.ImportPath}}{{end}}', f"{name}/..."], ws)
+        import_path = pick_go_package([p for p in listed.split() if p], name)
+        if import_path is None:
+            raise ValueError(f"no importable package in {name}")
+    (ws / "main.go").write_text(f'package main\n\nimport _ "{import_path}"\n\nfunc main() {{}}\n')
     run(["go", "mod", "tidy"], ws)
 
 
@@ -151,7 +167,7 @@ def build(ecosystem: str, root: dict, workdir: Path) -> dict:
     elif ecosystem == "pypi":
         prepare_pypi(ws, name, version)
     elif ecosystem == "go":
-        prepare_go(ws, name, version, root.get("import", name))
+        prepare_go(ws, name, version, root.get("import"))
     else:
         raise ValueError(f"unknown ecosystem {ecosystem}")
 

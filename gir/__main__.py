@@ -1,28 +1,37 @@
 """guac-inherited-risk: Syft SBOMs -> GUAC (deps.dev + OSV enrichment) -> the three study questions.
 
-    python -m gir sbom      resolve roots.json and write anchored SBOMs to results/sboms/
-    python -m gir guac      run GUAC, ingest the SBOMs, export results/snapshot.json
-    python -m gir direct    query Scorecard API and OSV directly -> results/direct.json
-    python -m gir analyze   results/analysis.json and results/report.md
-    python -m gir all       all of the above
+    python -m gir top N     write roots-topN.json: the N most depended-on packages per ecosystem
+    python -m gir sbom      resolve the roots and write anchored SBOMs to <results>/sboms/
+    python -m gir guac      run GUAC, ingest the SBOMs, export <results>/snapshot.json
+    python -m gir direct    query Scorecard API and OSV directly -> <results>/direct.json
+    python -m gir analyze   <results>/analysis.json and <results>/report.md
+    python -m gir all       sbom, guac, direct, analyze
+
+Options: --roots FILE (default roots.json), --results DIR (default results).
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import subprocess
 import sys
 import tempfile
 import urllib.request
+from datetime import date
 from pathlib import Path
 
 from . import analyze, direct, guac, report, sbom
 
 HERE = Path(__file__).resolve().parent.parent
-RESULTS = HERE / "results"
-SBOMS = RESULTS / "sboms"
 WORK = HERE / ".work"
+ROOTS = HERE / "roots.json"
+RESULTS = HERE / "results"
+
+# ecosyste.ms asks automated clients for a descriptive User-Agent
+USER_AGENT = "guac-inherited-risk/0.1 (research script)"
+REGISTRIES = {"npm": "npmjs.org", "pypi": "pypi.org", "go": "proxy.golang.org"}
 
 
 def load(name: str):
@@ -33,12 +42,17 @@ def save(name: str, data) -> None:
     (RESULTS / name).write_text(json.dumps(data, indent=2, sort_keys=True) + "\n")
 
 
+def http_json(url: str):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.load(resp)
+
+
 def latest(eco: str, name: str) -> str:
     if eco == "npm":
         return subprocess.run(["npm", "view", name, "version"], capture_output=True, text=True, check=True).stdout.strip()
     if eco == "pypi":
-        with urllib.request.urlopen(f"https://pypi.org/pypi/{name}/json", timeout=60) as resp:
-            return json.load(resp)["info"]["version"]
+        return http_json(f"https://pypi.org/pypi/{name}/json")["info"]["version"]
     if eco == "go":
         out = subprocess.run(["go", "list", "-m", "-json", f"{name}@latest"], capture_output=True, text=True, check=True,
                              cwd=tempfile.gettempdir(), env={**os.environ, "GOWORK": "off", "GOFLAGS": "-mod=mod"})
@@ -46,22 +60,43 @@ def latest(eco: str, name: str) -> str:
     raise ValueError(eco)
 
 
+def step_top(n: int) -> None:
+    """Most depended-on packages per ecosystem, ranked by ecosyste.ms dependent_packages_count."""
+    spec: dict = {"_source": f"packages.ecosyste.ms dependent_packages_count, fetched {date.today()}"}
+    for eco, registry in REGISTRIES.items():
+        rows = http_json(f"https://packages.ecosyste.ms/api/v1/registries/{registry}/packages"
+                         f"?sort=dependent_packages_count&order=desc&per_page={n}")
+        spec[eco] = [{"name": r["name"], "dependents": r["dependent_packages_count"]} for r in rows]
+    out = HERE / f"roots-top{n}.json"
+    out.write_text(json.dumps(spec, indent=2) + "\n")
+    print(f"wrote {out}")
+
+
 def step_sbom() -> None:
-    SBOMS.mkdir(parents=True, exist_ok=True)
-    spec = json.loads((HERE / "roots.json").read_text())
-    resolved = []
+    sboms = RESULTS / "sboms"
+    sboms.mkdir(parents=True, exist_ok=True)
+    spec = json.loads(ROOTS.read_text())
+    resolved, skipped = [], []
     for eco, roots in spec.items():
+        if eco.startswith("_"):
+            continue
         for root in roots:
             root = dict(root)
-            if root.get("version", "latest") == "latest":
-                root["version"] = latest(eco, root["name"])
             fname = f"{eco}-{root['name'].replace('/', '_').replace('@', '')}.cdx.json"
             try:
-                bom = sbom.build(eco, root, WORK)
-            except (subprocess.CalledProcessError, ValueError) as err:
-                print(f"skip {eco} {root['name']}: {err} {getattr(err, 'stderr', '')[:300]}", file=sys.stderr)
+                if (sboms / fname).exists():  # resume: keep SBOMs from an earlier, interrupted run
+                    bom = json.loads((sboms / fname).read_text())
+                    root["version"] = bom["metadata"]["component"]["version"]
+                else:
+                    if root.get("version", "latest") == "latest":
+                        root["version"] = latest(eco, root["name"])
+                    bom = sbom.build(eco, root, WORK)
+            except (subprocess.CalledProcessError, ValueError, KeyError, OSError) as err:
+                reason = (getattr(err, "stderr", "") or str(err)).strip().splitlines()
+                skipped.append({"ecosystem": eco, "name": root["name"], "reason": reason[-1][:200] if reason else ""})
+                print(f"skip  {eco:5} {root['name']}: {skipped[-1]['reason']}", file=sys.stderr)
                 continue
-            (SBOMS / fname).write_text(json.dumps(bom, indent=1) + "\n")
+            (sboms / fname).write_text(json.dumps(bom, indent=1) + "\n")
             resolved.append({
                 "ecosystem": eco,
                 "name": root["name"],
@@ -73,11 +108,12 @@ def step_sbom() -> None:
             })
             print(f"{eco:5} {root['name']}@{root['version']}: {resolved[-1]['components']} components")
     save("roots.lock.json", resolved)
+    save("skipped.json", skipped)
 
 
 def step_guac() -> None:
     with guac.server(log=WORK / "guacgql.log") as client:
-        # run from results/ so GUAC records origins as file:///sboms/<file>
+        # run from the results dir so GUAC records origins as file:///sboms/<file>
         cwd = Path.cwd()
         os.chdir(RESULTS)
         try:
@@ -108,12 +144,22 @@ STEPS = {"sbom": step_sbom, "guac": step_guac, "direct": step_direct, "analyze":
 
 
 def main(argv: list[str]) -> None:
-    if not argv or argv[0] not in [*STEPS, "all"]:
-        print(__doc__)
-        sys.exit(2)
+    global ROOTS, RESULTS
+    parser = argparse.ArgumentParser(prog="python -m gir", description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("step", choices=[*STEPS, "all", "top"])
+    parser.add_argument("n", nargs="?", type=int, default=50, help="packages per ecosystem for `top`")
+    parser.add_argument("--roots", type=Path, default=ROOTS)
+    parser.add_argument("--results", type=Path, default=RESULTS)
+    args = parser.parse_args(argv)
+
+    ROOTS, RESULTS = args.roots.resolve(), args.results.resolve()
     WORK.mkdir(exist_ok=True)
+    if args.step == "top":
+        step_top(args.n)
+        return
     RESULTS.mkdir(exist_ok=True)
-    for name in STEPS if argv[0] == "all" else [argv[0]]:
+    for name in STEPS if args.step == "all" else [args.step]:
         STEPS[name]()
 
 
