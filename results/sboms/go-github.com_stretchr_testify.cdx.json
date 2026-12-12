@@ -1,0 +1,121 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:21b73487-da62-47e6-9a69-7a325f998017",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:00:27+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/stretchr/testify@v1.12.1?package-id=d64a25dace8d069c",
+   "type": "library",
+   "name": "github.com/stretchr/testify",
+   "version": "v1.12.1",
+   "cpe": "cpe:2.3:a:stretchr:testify:v1.12.1:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/stretchr/testify@v1.12.1"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/stretchr/testify@v1.12.1?package-id=d64a25dace8d069c",
+   "type": "library",
+   "name": "github.com/stretchr/testify",
+   "version": "v1.12.1",
+   "cpe": "cpe:2.3:a:stretchr:testify:v1.12.1:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/stretchr/testify@v1.12.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/go.yaml.in/yaml/v3@v3.0.5?package-id=4fc93c87aeebc64b",
+   "type": "library",
+   "name": "go.yaml.in/yaml/v3",
+   "version": "v3.0.5",
+   "cpe": "cpe:2.3:a:yaml:v3:v3.0.5:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/go.yaml.in/yaml/v3@v3.0.5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "b3a4e5461aaec4400ca5ff7d189a4c2fb2fa3607"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "d33d1dd2fa70727e3bd973e424c1c2addce8268fcd412f35c9d17d83af6ed17d"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/stretchr/testify@v1.12.1?package-id=d64a25dace8d069c",
+   "dependsOn": [
+    "pkg:golang/go.yaml.in/yaml/v3@v3.0.5?package-id=4fc93c87aeebc64b"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:49829eed-3bf8-41bd-b8f2-b01b0769f1be",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:00:23+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/sirupsen/logrus@v1.10.2?package-id=a50d10c5a936e134",
+   "type": "library",
+   "name": "github.com/sirupsen/logrus",
+   "version": "v1.10.2",
+   "cpe": "cpe:2.3:a:turbopuffer:logrus:v1.10.2:*:*:*:*:go:*:*",
+   "purl": "pkg:golang/github.com/sirupsen/logrus@v1.10.2"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/sirupsen/logrus@v1.10.2?package-id=a50d10c5a936e134",
+   "type": "library",
+   "name": "github.com/sirupsen/logrus",
+   "version": "v1.10.2",
+   "cpe": "cpe:2.3:a:turbopuffer:logrus:v1.10.2:*:*:*:*:go:*:*",
+   "purl": "pkg:golang/github.com/sirupsen/logrus@v1.10.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:G2SED73/qrAu6YwbdxOD6peLkCBI3z7L+ykJFTXJBBo="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/sys@v0.13.0?package-id=bd0d8ae6bed0a050",
+   "type": "library",
+   "name": "golang.org/x/sys",
+   "version": "v0.13.0",
+   "cpe": "cpe:2.3:a:golang:x\\/sys:v0.13.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/sys@v0.13.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:Af8nKPmuFypiUBjVoU9V20FiaFXOcuZI21p0ycVYYGE="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "b5241777db338d5085170a5fb1b9c482d11917c4"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "afa1a44993df38043eeeb0dee1840c31c27fe980a5d95134473f1eaf3b227979"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/sirupsen/logrus@v1.10.2?package-id=a50d10c5a936e134",
+   "dependsOn": [
+    "pkg:golang/golang.org/x/sys@v0.13.0?package-id=bd0d8ae6bed0a050"
+   ]
+  }
+ ]
+}

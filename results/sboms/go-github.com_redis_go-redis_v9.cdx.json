@@ -1,0 +1,194 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:fb193758-4fd8-4c66-9dc8-c006b60c0c52",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:00:43+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/redis/go-redis/v9@v9.24.1?package-id=1fd56421ba6ac916",
+   "type": "library",
+   "name": "github.com/redis/go-redis/v9",
+   "version": "v9.24.1",
+   "cpe": "cpe:2.3:a:redis:go-redis\\/v9:v9.24.1:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/redis/go-redis/v9@v9.24.1"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0?package-id=44163de5007e6449",
+   "type": "library",
+   "name": "github.com/cespare/xxhash/v2",
+   "version": "v2.3.0",
+   "cpe": "cpe:2.3:a:cespare:xxhash\\/v2:v2.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/redis/go-redis/v9@v9.24.1?package-id=1fd56421ba6ac916",
+   "type": "library",
+   "name": "github.com/redis/go-redis/v9",
+   "version": "v9.24.1",
+   "cpe": "cpe:2.3:a:redis:go-redis\\/v9:v9.24.1:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/redis/go-redis/v9@v9.24.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:redis:go_redis\\/v9:v9.24.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:WZ9a1QO2mkLFLYyQ1IPFvS4xBuCuZy9eXtIxppdj/Z0="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/go.uber.org/atomic@v1.12.0?package-id=f73e83b438801ee2",
+   "type": "library",
+   "name": "go.uber.org/atomic",
+   "version": "v1.12.0",
+   "purl": "pkg:golang/go.uber.org/atomic@v1.12.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:BvcXdFKuviU4fTL/f+SxdQ5qJX/Jix8pAkgdUcb3XOE="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/sys@v0.50.0?package-id=e593022f3db69b96",
+   "type": "library",
+   "name": "golang.org/x/sys",
+   "version": "v0.50.0",
+   "cpe": "cpe:2.3:a:golang:x\\/sys:v0.50.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/sys@v0.50.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "c692d472a8e36fce9450afba0776143130d638e4"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "11b0f23ff6b4f7903dea4b407750fcaf77ef5474d14b2cd26736ce50d4c3dc43"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/redis/go-redis/v9@v9.24.1?package-id=1fd56421ba6ac916",
+   "dependsOn": [
+    "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0?package-id=44163de5007e6449",
+    "pkg:golang/go.uber.org/atomic@v1.12.0?package-id=f73e83b438801ee2",
+    "pkg:golang/golang.org/x/sys@v0.50.0?package-id=e593022f3db69b96"
+   ]
+  }
+ ]
+}

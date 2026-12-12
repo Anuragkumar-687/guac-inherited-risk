@@ -1,0 +1,399 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:588966dc-851a-4397-aa22-884fcbff659a",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T00:00:10+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:golang/github.com/prometheus/client_golang@v1.25.0?package-id=e3ad4df7975d3d99",
+   "type": "library",
+   "name": "github.com/prometheus/client_golang",
+   "version": "v1.25.0",
+   "cpe": "cpe:2.3:a:prometheus:client-golang:v1.25.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/prometheus/client_golang@v1.25.0"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:golang/github.com/beorn7/perks@v1.0.1?package-id=4b7f4d17e7911c1a",
+   "type": "library",
+   "name": "github.com/beorn7/perks",
+   "version": "v1.0.1",
+   "cpe": "cpe:2.3:a:beorn7:perks:v1.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/beorn7/perks@v1.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0?package-id=44163de5007e6449",
+   "type": "library",
+   "name": "github.com/cespare/xxhash/v2",
+   "version": "v2.3.0",
+   "cpe": "cpe:2.3:a:cespare:xxhash\\/v2:v2.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822?package-id=2d33de0c2e03c980",
+   "type": "library",
+   "name": "github.com/munnerz/goautoneg",
+   "version": "v0.0.0-20191010083416-a7dc8b61c822",
+   "cpe": "cpe:2.3:a:munnerz:goautoneg:v0.0.0-20191010083416-a7dc8b61c822:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:C3w9PqII01/Oq1c1nUAm88MOHcQC9l5mIlSMApZMrHA="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/prometheus/client_golang@v1.25.0?package-id=e3ad4df7975d3d99",
+   "type": "library",
+   "name": "github.com/prometheus/client_golang",
+   "version": "v1.25.0",
+   "cpe": "cpe:2.3:a:prometheus:client-golang:v1.25.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:prometheus:client_golang:v1.25.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:cDtW1TcFsMi1RJc8khwCKB4VhzwV04aKqbYtNOXuiK0="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/prometheus/client_model@v0.6.3?package-id=238472447a143bfc",
+   "type": "library",
+   "name": "github.com/prometheus/client_model",
+   "version": "v0.6.3",
+   "cpe": "cpe:2.3:a:prometheus:client-model:v0.6.3:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/prometheus/client_model@v0.6.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:prometheus:client_model:v0.6.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:O0jaTVAYNxTHYInEPFJt5I3+sN8zqBtVMPTB1qyxiEo="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/prometheus/common@v0.72.0?package-id=6f75201561e23a4e",
+   "type": "library",
+   "name": "github.com/prometheus/common",
+   "version": "v0.72.0",
+   "cpe": "cpe:2.3:a:prometheus:common:v0.72.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/prometheus/common@v0.72.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:tAYsE+sPJxIncDAobm4H5aQjmox9ZxEIIqPbiffa8G4="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/prometheus/procfs@v0.22.0?package-id=94f5059695d27172",
+   "type": "library",
+   "name": "github.com/prometheus/procfs",
+   "version": "v0.22.0",
+   "cpe": "cpe:2.3:a:prometheus:procfs:v0.22.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/github.com/prometheus/procfs@v0.22.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:6q9+/JL9IKAPbCmBrv9n5O5Ty3NKnciV5X7YGw0oics="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/golang.org/x/sys@v0.48.0?package-id=22bf94b873e909e4",
+   "type": "library",
+   "name": "golang.org/x/sys",
+   "version": "v0.48.0",
+   "cpe": "cpe:2.3:a:golang:x\\/sys:v0.48.0:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/golang.org/x/sys@v0.48.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:bbX/i/6MgT9BVLM9RT1thmxL04yeTAhbEz4SyadbXoo="
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/google.golang.org/protobuf@v1.36.12?package-id=0055873c0ce1a39b",
+   "type": "library",
+   "name": "google.golang.org/protobuf",
+   "version": "v1.36.12",
+   "cpe": "cpe:2.3:a:google:protobuf:v1.36.12:*:*:*:*:*:*:*",
+   "purl": "pkg:golang/google.golang.org/protobuf@v1.36.12",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "go-module-file-cataloger"
+    },
+    {
+     "name": "syft:package:language",
+     "value": "go"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "go-module"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "go-module-entry"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/go.mod"
+    },
+    {
+     "name": "syft:metadata:h1Digest",
+     "value": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc="
+    }
+   ]
+  },
+  {
+   "bom-ref": "3fc5a8d3d86e9790",
+   "type": "file",
+   "name": "/go.mod",
+   "hashes": [
+    {
+     "alg": "SHA-1",
+     "content": "73513f1d68326cccbbf91865d4d8975ff5386df9"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "8a505642a9e72d5a96d6a13ae18a163a5d4dfc30b9b8af83af78e2fea71a8706"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:golang/github.com/prometheus/client_golang@v1.25.0?package-id=e3ad4df7975d3d99",
+   "dependsOn": [
+    "pkg:golang/github.com/beorn7/perks@v1.0.1?package-id=4b7f4d17e7911c1a",
+    "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0?package-id=44163de5007e6449",
+    "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822?package-id=2d33de0c2e03c980",
+    "pkg:golang/github.com/prometheus/client_model@v0.6.3?package-id=238472447a143bfc",
+    "pkg:golang/github.com/prometheus/common@v0.72.0?package-id=6f75201561e23a4e",
+    "pkg:golang/github.com/prometheus/procfs@v0.22.0?package-id=94f5059695d27172",
+    "pkg:golang/golang.org/x/sys@v0.48.0?package-id=22bf94b873e909e4",
+    "pkg:golang/google.golang.org/protobuf@v1.36.12?package-id=0055873c0ce1a39b"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/prometheus/client_model@v0.6.3?package-id=238472447a143bfc",
+   "dependsOn": [
+    "pkg:golang/google.golang.org/protobuf@v1.36.12?package-id=0055873c0ce1a39b"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/prometheus/common@v0.72.0?package-id=6f75201561e23a4e",
+   "dependsOn": [
+    "pkg:golang/github.com/beorn7/perks@v1.0.1?package-id=4b7f4d17e7911c1a",
+    "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0?package-id=44163de5007e6449",
+    "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822?package-id=2d33de0c2e03c980",
+    "pkg:golang/github.com/prometheus/client_golang@v1.25.0?package-id=e3ad4df7975d3d99",
+    "pkg:golang/github.com/prometheus/client_model@v0.6.3?package-id=238472447a143bfc",
+    "pkg:golang/github.com/prometheus/procfs@v0.22.0?package-id=94f5059695d27172",
+    "pkg:golang/golang.org/x/sys@v0.48.0?package-id=22bf94b873e909e4",
+    "pkg:golang/google.golang.org/protobuf@v1.36.12?package-id=0055873c0ce1a39b"
+   ]
+  },
+  {
+   "ref": "pkg:golang/github.com/prometheus/procfs@v0.22.0?package-id=94f5059695d27172",
+   "dependsOn": [
+    "pkg:golang/golang.org/x/sys@v0.48.0?package-id=22bf94b873e909e4"
+   ]
+  }
+ ]
+}
