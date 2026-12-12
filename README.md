@@ -9,6 +9,9 @@ It also answers a methodology question: **does going through GUAC change the ans
 compared with calling the Scorecard API and OSV directly, as most quick pilots do?
 
 Results for 24 roots (8 npm, 8 PyPI, 8 Go) are in [`results/report.md`](results/report.md).
+A larger run over the 50 most depended-on packages per ecosystem (ranked by
+[ecosyste.ms](https://packages.ecosyste.ms) dependents; 147 of 150 resolved) is in
+[`results-top50/report.md`](results-top50/report.md).
 
 ## Pipeline
 
@@ -32,6 +35,8 @@ brew install syft
 go install github.com/guacsec/guac/cmd/guacone@v1.1.0
 go install github.com/guacsec/guac/cmd/guacgql@v1.1.0
 python3 -m gir all          # or: sbom | guac | direct | analyze
+python3 -m gir top 50       # roots-top50.json from ecosyste.ms
+python3 -m gir all --roots roots-top50.json --results results-top50
 python3 -m unittest discover -s tests -t .
 ```
 
@@ -70,6 +75,21 @@ Setup pitfalls worth knowing:
   you care about. Re-anchor `metadata.component` on the root package.
 - GUAC logs deps.dev version-lookup failures only at debug level; at info level you see an
   unrelated `failed to add counter ... not found` message instead.
+
+## At 147 roots
+
+The same effects hold on the larger sample (1,473 package versions, 968 repos):
+
+- GUAC's Scorecards: median age 111 days vs 13 for the API; 45 repos cross the < 5
+  threshold and 27 of 147 roots change their question 2 classification.
+- 138 package versions have no source link in GUAC v1.1.0. With guacsec/guac#3363 and
+  #3364 applied, 32 remain, and GUAC ingests 963 Scorecards instead of 858.
+- Shared weak points show up in npm: `picocolors` (Scorecard 3.2) is in 13 of 50 root
+  trees, `js-tokens` (2.9) in 12, `supports-color` (4.2) in 11.
+- Alias double counting is small here (60 IDs, 59 advisories); the 24-root figure was
+  driven by `golang.org/x` modules.
+- Ranking by dependents favours npm build tooling (typescript, eslint, babel), and only
+  17 of the 49 Go roots have any module dependencies.
 
 ## Limitations
 
