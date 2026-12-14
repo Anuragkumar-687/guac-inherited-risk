@@ -1,6 +1,8 @@
 import unittest
 
-from gir import analyze, guac, sbom
+from datetime import date
+
+from gir import analyze, direct, guac, sbom
 
 
 def comp(purl, ref=None):
@@ -100,3 +102,40 @@ class PurlTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ScorecardCasingTest(unittest.TestCase):
+    API = direct.SCORECARD_API
+
+    def fetch(self, responses):
+        class Fake:
+            def get(_, url):
+                return responses.get(url)
+        return Fake()
+
+    def card(self, score, day):
+        return {"score": score, "date": day + "T00:00:00Z", "checks": []}
+
+    def test_404_is_retried_with_githubs_spelling(self):
+        fetch = self.fetch({self.API + "github.com/PyCQA/pyflakes": self.card(4.2, "2026-11-30")})
+        cards, respelled = direct.scorecards(["github.com/pycqa/pyflakes"], fetch,
+                                             lookup=lambda r: "github.com/PyCQA/pyflakes", today=date(2026, 12, 14))
+        self.assertEqual(cards["github.com/pycqa/pyflakes"]["score"], 4.2)
+        self.assertEqual(respelled, {"github.com/pycqa/pyflakes": "github.com/PyCQA/pyflakes"})
+
+    def test_years_old_lowercase_result_is_replaced(self):
+        fetch = self.fetch({self.API + "github.com/pycqa/isort": self.card(4.5, "2022-08-15"),
+                            self.API + "github.com/PyCQA/isort": self.card(5.8, "2026-11-30")})
+        cards, _ = direct.scorecards(["github.com/pycqa/isort"], fetch,
+                                     lookup=lambda r: "github.com/PyCQA/isort", today=date(2026, 12, 14))
+        self.assertEqual(cards["github.com/pycqa/isort"], {"score": 5.8, "date": "2026-11-30", "checks": {}})
+
+    def test_recent_result_needs_no_lookup(self):
+        fetch = self.fetch({self.API + "github.com/vercel/ms": self.card(5.0, "2026-12-01")})
+
+        def lookup(repo):
+            raise AssertionError("looked up " + repo)
+
+        cards, respelled = direct.scorecards(["github.com/vercel/ms"], fetch, lookup=lookup, today=date(2026, 12, 14))
+        self.assertEqual(cards["github.com/vercel/ms"]["score"], 5.0)
+        self.assertEqual(respelled, {})
