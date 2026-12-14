@@ -45,12 +45,12 @@ are committed, so `python3 -m gir analyze` reproduces the report offline.
 
 ## What going through GUAC changes
 
-From the 2026-12-13 run (details in the report):
+From the 2026-12-13 run, with Scorecard API lookups redone on 2026-12-14 (details in the report):
 
 1. **GUAC's Scorecards are about 3.5 months old.** GUAC takes Scorecards from deps.dev,
-   and deps.dev still serves results dated 2026-08-24 (median age 111 days, against 13
+   and deps.dev still serves results dated 2026-08-24 (median age 112 days, against 14
    for the Scorecard API). 16 repositories cross the weak threshold depending on the
-   source, and 6 of 24 roots change their well-scored status or whether they have a
+   source, and 5 of 24 roots change their well-scored status or whether they have a
    weak dependency (question 2). Any pipeline that reads
    Scorecards from deps.dev, with or without GUAC, inherits this.
 2. **Source links with `git://`, `http://` or `git@host:path` URLs are dropped.**
@@ -74,14 +74,19 @@ Setup pitfalls worth knowing:
 - Scanning a workspace makes the directory the SBOM's root, with no edge to the package
   you care about. Re-anchor `metadata.component` on the root package.
 - GUAC logs deps.dev version-lookup failures only at debug level; at info level you see an
-  unrelated `failed to add counter ... not found` message instead.
+  unrelated `failed to add counter ... not found` message instead (guacsec/guac#3365).
+- GUAC stores repository names in lowercase, but the Scorecard API is case-sensitive
+  (ossf/wg-bear#101). `pycqa/isort` returns a 2022-08-15 result and `peculiarventures/x509`
+  returns 404, while `PyCQA/isort` and `PeculiarVentures/x509` return current ones. The
+  direct step retries with GitHub's own spelling when a lookup 404s or is more than a year
+  old (set `GITHUB_TOKEN` for the GitHub API).
 
 ## At 147 roots
 
 The same effects hold on the larger sample (1,473 package versions, 968 repos):
 
-- GUAC's Scorecards: median age 111 days vs 13 for the API; 45 repos cross the < 5
-  threshold and 27 of 147 roots change their question 2 classification.
+- GUAC's Scorecards: median age 112 days vs 14 for the API; 47 repos cross the < 5
+  threshold and 25 of 147 roots change their question 2 classification.
 - 138 package versions have no source link in GUAC v1.1.0. With guacsec/guac#3363 and
   #3364 applied, 32 remain, and GUAC ingests 963 Scorecards instead of 858.
 - Shared weak points show up in npm: `picocolors` (Scorecard 3.2) is in 13 of 50 root
@@ -90,6 +95,15 @@ The same effects hold on the larger sample (1,473 package versions, 968 repos):
   driven by `golang.org/x` modules.
 - Ranking by dependents favours npm build tooling (typescript, eslint, babel), and only
   17 of the 49 Go roots have any module dependencies.
+
+## Corrections
+
+- 2026-12-14: the first version of these results queried the Scorecard API with GUAC's
+  lowercase repo names, so 36 repos in the 147-root run (15 in the 24-root run) got no API
+  result or one from 2022. With the names fixed, 47 repos cross the weak threshold
+  (was 45) and 25 of 147 roots change their question 2 answer (was 27; `typescript` and
+  `flake8` drop out). In the 24-root run, 5 roots change (was 6; `jsonwebtoken` drops out).
+  The GUAC-side results (questions 1–3) are unchanged, and so are the conclusions.
 
 ## Limitations
 

@@ -91,10 +91,10 @@ Definitions: weak = aggregate Scorecard < 5.0 or >= 1 OSV advisory (aliases merg
 
 Same graph, two sources of enrichment: GUAC's built-in deps.dev and OSV enrichment versus calling the Scorecard API and OSV directly.
 
-- **Scorecard freshness.** GUAC's Scorecards (from deps.dev) have a median age of 111.0 days, against 13.0 days for the Scorecard API. For 726 of 746 repos the API result is more than 30 days newer.
-- **Scores move.** The median absolute difference is 0.1, but 93 repos differ by a point or more and 45 cross the weak threshold.
-- **Question 2 changes.** 27 of 147 roots change either their well-scored status or whether they have a weak dependency: typescript@7.0.2, mocha@12.0.3, webpack@5.113.0, @babel/core@8.1.7, chai@6.3.0, lodash@4.18.1, @babel/preset-env@8.1.5, babel-core@6.26.3, rollup@4.70.2, @typescript-eslint/eslint-plugin@8.75.0, @typescript-eslint/parser@8.75.0, babel-cli@6.26.0, babel-preset-es2015@6.24.1, @babel/cli@8.1.7, pandas@3.1.2, scipy@1.18.1, tqdm@4.70.1, pydantic@2.14.4, flake8@7.5.0, aiohttp@3.14.5, importlib-metadata@10.2.0, pillow@13.0.0, tox@4.68.3, build@1.6.1, go.uber.org/atomic@v1.12.0, go.uber.org/zap@v1.28.0, github.com/klauspost/compress@v1.20.5.
-- **Coverage.** Of 968 mapped repos: 746 have a Scorecard in both, 101 only through deps.dev, 12 only in the API, 109 in neither.
+- **Scorecard freshness.** GUAC's Scorecards (from deps.dev) have a median age of 112.0 days, against 14.0 days for the Scorecard API. For 761 of 776 repos the API result is more than 30 days newer.
+- **Scores move.** The median absolute difference is 0.1, but 94 repos differ by a point or more and 47 cross the weak threshold.
+- **Question 2 changes.** 25 of 147 roots change either their well-scored status or whether they have a weak dependency: mocha@12.0.3, webpack@5.113.0, @babel/core@8.1.7, chai@6.3.0, lodash@4.18.1, @babel/preset-env@8.1.5, babel-core@6.26.3, rollup@4.70.2, @typescript-eslint/eslint-plugin@8.75.0, @typescript-eslint/parser@8.75.0, babel-cli@6.26.0, babel-preset-es2015@6.24.1, @babel/cli@8.1.7, pandas@3.1.2, scipy@1.18.1, tqdm@4.70.1, pydantic@2.14.4, aiohttp@3.14.5, importlib-metadata@10.2.0, pillow@13.0.0, tox@4.68.3, build@1.6.1, go.uber.org/atomic@v1.12.0, go.uber.org/zap@v1.28.0, github.com/klauspost/compress@v1.20.5.
+- **Coverage.** Of 968 mapped repos: 776 have a Scorecard in both, 71 only through deps.dev, 12 only in the API, 109 in neither.
 - **Lost source links.** 138 package versions have no source repository in GUAC (4 go, 111 npm, 23 pypi), so they show up as unknown.
 - **Alias double counting.** GUAC stores 60 vulnerability IDs that collapse to 59 distinct advisories once OSV aliases are merged.
 - **OSV agreement.** 0 packages disagree between GUAC's OSV enrichment and a direct OSV query.

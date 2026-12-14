@@ -1,13 +1,13 @@
 {
   "crosscheck": {
     "api_newer_by_days": {
-      "max": 110,
+      "max": 112,
       "median": 98.0,
-      "over_30": 726
+      "over_30": 761
     },
-    "api_scorecard_age_days_median": 13.0,
+    "api_scorecard_age_days_median": 14.0,
     "edge_gaps": {},
-    "guac_scorecard_age_days_median": 111.0,
+    "guac_scorecard_age_days_median": 112.0,
     "osv": {
       "guac_raw_ids_vs_distinct": [
         60,
@@ -25,13 +25,6 @@
     },
     "q2_changes": [
       {
-        "direct_weak": 0,
-        "direct_well": false,
-        "guac_weak": 0,
-        "guac_well": true,
-        "root": "pkg:npm/typescript@7.0.2"
-      },
-      {
         "direct_weak": 14,
         "direct_well": false,
         "guac_weak": 16,
@@ -39,7 +32,7 @@
         "root": "pkg:npm/mocha@12.0.3"
       },
       {
-        "direct_weak": 36,
+        "direct_weak": 37,
         "direct_well": true,
         "guac_weak": 37,
         "guac_well": false,
@@ -153,13 +146,6 @@
       {
         "direct_weak": 0,
         "direct_well": false,
-        "guac_weak": 2,
-        "guac_well": false,
-        "root": "pkg:pypi/flake8@7.5.0"
-      },
-      {
-        "direct_weak": 0,
-        "direct_well": false,
         "guac_weak": 0,
         "guac_well": true,
         "root": "pkg:pypi/aiohttp@3.14.5"
@@ -216,13 +202,13 @@
     ],
     "repos_mapped": 968,
     "score_abs_delta": {
-      "at_least_1": 93,
+      "at_least_1": 94,
       "median": 0.1
     },
     "scorecard_coverage": {
       "api_only": 12,
-      "both": 746,
-      "guac_only": 101,
+      "both": 776,
+      "guac_only": 71,
       "neither": 109
     },
     "weak_flips": [
@@ -362,19 +348,29 @@
         "repo": "github.com/mozilla/source-map"
       },
       {
+        "api": 5.1,
+        "guac": 3.9,
+        "repo": "github.com/peculiarventures/pvtsutils"
+      },
+      {
+        "api": 5.2,
+        "guac": 4.7,
+        "repo": "github.com/peculiarventures/x509"
+      },
+      {
         "api": 4.8,
         "guac": 5.8,
         "repo": "github.com/pelletier/go-toml"
       },
       {
-        "api": 5.2,
+        "api": 5,
         "guac": 4.5,
         "repo": "github.com/pycqa/flake8"
       },
       {
-        "api": 5.6,
-        "guac": 4.5,
-        "repo": "github.com/pycqa/mccabe"
+        "api": 5.8,
+        "guac": 4.8,
+        "repo": "github.com/pycqa/isort"
       },
       {
         "api": 4.9,
@@ -392,7 +388,7 @@
         "repo": "github.com/pytorch/pytorch"
       },
       {
-        "api": 5.2,
+        "api": 5.6,
         "guac": 4.5,
         "repo": "github.com/rich-harris/magic-string"
       },
@@ -608,300 +604,300 @@
     "npm": [
       {
         "check": "Signed-Releases",
-        "fail": 2,
+        "fail": 3,
         "fail_rate": 1.0,
-        "na": 524,
-        "repos": 526,
-        "scored": 2
+        "na": 548,
+        "repos": 551,
+        "scored": 3
       },
       {
         "check": "CII-Best-Practices",
-        "fail": 522,
-        "fail_rate": 0.992,
+        "fail": 547,
+        "fail_rate": 0.993,
         "na": 0,
-        "repos": 526,
-        "scored": 526
+        "repos": 551,
+        "scored": 551
       },
       {
         "check": "Fuzzing",
-        "fail": 517,
-        "fail_rate": 0.985,
+        "fail": 541,
+        "fail_rate": 0.984,
         "na": 1,
-        "repos": 526,
-        "scored": 525
+        "repos": 551,
+        "scored": 550
       },
       {
         "check": "Branch-Protection",
-        "fail": 383,
+        "fail": 401,
         "fail_rate": 0.946,
-        "na": 121,
-        "repos": 526,
-        "scored": 405
+        "na": 127,
+        "repos": 551,
+        "scored": 424
       },
       {
         "check": "SAST",
-        "fail": 446,
-        "fail_rate": 0.871,
-        "na": 9,
-        "repos": 526,
-        "scored": 512
+        "fail": 466,
+        "fail_rate": 0.873,
+        "na": 14,
+        "repos": 551,
+        "scored": 534
       },
       {
         "check": "Code-Review",
-        "fail": 435,
-        "fail_rate": 0.827,
+        "fail": 457,
+        "fail_rate": 0.829,
         "na": 0,
-        "repos": 526,
-        "scored": 526
+        "repos": 551,
+        "scored": 551
       },
       {
         "check": "Token-Permissions",
-        "fail": 328,
-        "fail_rate": 0.787,
-        "na": 109,
-        "repos": 526,
-        "scored": 417
+        "fail": 345,
+        "fail_rate": 0.793,
+        "na": 116,
+        "repos": 551,
+        "scored": 435
       },
       {
         "check": "Maintained",
-        "fail": 409,
-        "fail_rate": 0.778,
+        "fail": 424,
+        "fail_rate": 0.77,
         "na": 0,
-        "repos": 526,
-        "scored": 526
+        "repos": 551,
+        "scored": 551
       },
       {
         "check": "Pinned-Dependencies",
-        "fail": 314,
-        "fail_rate": 0.753,
-        "na": 109,
-        "repos": 526,
-        "scored": 417
+        "fail": 327,
+        "fail_rate": 0.752,
+        "na": 116,
+        "repos": 551,
+        "scored": 435
       },
       {
         "check": "CI-Tests",
         "fail": 12,
-        "fail_rate": 0.414,
+        "fail_rate": 0.4,
         "na": 1,
-        "repos": 526,
-        "scored": 29
+        "repos": 551,
+        "scored": 30
       },
       {
         "check": "Security-Policy",
-        "fail": 177,
-        "fail_rate": 0.337,
+        "fail": 194,
+        "fail_rate": 0.352,
         "na": 0,
-        "repos": 526,
-        "scored": 526
+        "repos": 551,
+        "scored": 551
       },
       {
         "check": "Vulnerabilities",
-        "fail": 8,
-        "fail_rate": 0.216,
+        "fail": 9,
+        "fail_rate": 0.25,
         "na": 0,
-        "repos": 526,
-        "scored": 37
-      },
-      {
-        "check": "Dependency-Update-Tool",
-        "fail": 4,
-        "fail_rate": 0.111,
-        "na": 0,
-        "repos": 526,
+        "repos": 551,
         "scored": 36
       },
       {
-        "check": "License",
-        "fail": 6,
-        "fail_rate": 0.011,
+        "check": "Dependency-Update-Tool",
+        "fail": 3,
+        "fail_rate": 0.086,
         "na": 0,
-        "repos": 526,
-        "scored": 526
+        "repos": 551,
+        "scored": 35
+      },
+      {
+        "check": "License",
+        "fail": 7,
+        "fail_rate": 0.013,
+        "na": 0,
+        "repos": 551,
+        "scored": 551
       },
       {
         "check": "Dangerous-Workflow",
         "fail": 2,
         "fail_rate": 0.005,
-        "na": 109,
-        "repos": 526,
-        "scored": 417
+        "na": 116,
+        "repos": 551,
+        "scored": 435
       },
       {
         "check": "Binary-Artifacts",
         "fail": 2,
         "fail_rate": 0.004,
         "na": 0,
-        "repos": 526,
-        "scored": 526
+        "repos": 551,
+        "scored": 551
       },
       {
         "check": "Contributors",
         "fail": 0,
         "fail_rate": 0.0,
         "na": 0,
-        "repos": 526,
-        "scored": 30
+        "repos": 551,
+        "scored": 31
       },
       {
         "check": "Packaging",
         "fail": 0,
         "fail_rate": 0.0,
-        "na": 488,
-        "repos": 526,
-        "scored": 38
+        "na": 508,
+        "repos": 551,
+        "scored": 43
       }
     ],
     "pypi": [
       {
         "check": "CII-Best-Practices",
-        "fail": 105,
-        "fail_rate": 0.913,
+        "fail": 108,
+        "fail_rate": 0.908,
         "na": 0,
-        "repos": 115,
-        "scored": 115
+        "repos": 119,
+        "scored": 119
       },
       {
         "check": "Branch-Protection",
-        "fail": 62,
-        "fail_rate": 0.849,
-        "na": 41,
-        "repos": 115,
-        "scored": 73
+        "fail": 63,
+        "fail_rate": 0.851,
+        "na": 44,
+        "repos": 119,
+        "scored": 74
       },
       {
         "check": "SAST",
-        "fail": 79,
-        "fail_rate": 0.725,
-        "na": 2,
-        "repos": 115,
-        "scored": 109
+        "fail": 84,
+        "fail_rate": 0.73,
+        "na": 3,
+        "repos": 119,
+        "scored": 115
       },
       {
         "check": "Pinned-Dependencies",
-        "fail": 74,
-        "fail_rate": 0.673,
-        "na": 5,
-        "repos": 115,
-        "scored": 110
+        "fail": 80,
+        "fail_rate": 0.708,
+        "na": 6,
+        "repos": 119,
+        "scored": 113
       },
       {
         "check": "Fuzzing",
-        "fail": 61,
-        "fail_rate": 0.53,
+        "fail": 62,
+        "fail_rate": 0.521,
         "na": 0,
-        "repos": 115,
-        "scored": 115
+        "repos": 119,
+        "scored": 119
       },
       {
         "check": "Code-Review",
-        "fail": 56,
-        "fail_rate": 0.487,
+        "fail": 59,
+        "fail_rate": 0.496,
         "na": 0,
-        "repos": 115,
-        "scored": 115
+        "repos": 119,
+        "scored": 119
       },
       {
         "check": "Signed-Releases",
-        "fail": 18,
-        "fail_rate": 0.474,
-        "na": 77,
-        "repos": 115,
-        "scored": 38
+        "fail": 20,
+        "fail_rate": 0.488,
+        "na": 78,
+        "repos": 119,
+        "scored": 41
       },
       {
         "check": "Token-Permissions",
-        "fail": 49,
-        "fail_rate": 0.454,
-        "na": 6,
-        "repos": 115,
-        "scored": 108
+        "fail": 52,
+        "fail_rate": 0.468,
+        "na": 7,
+        "repos": 119,
+        "scored": 111
       },
       {
         "check": "Security-Policy",
         "fail": 48,
-        "fail_rate": 0.417,
+        "fail_rate": 0.403,
         "na": 0,
-        "repos": 115,
-        "scored": 115
+        "repos": 119,
+        "scored": 119
       },
       {
         "check": "Maintained",
-        "fail": 29,
-        "fail_rate": 0.252,
+        "fail": 28,
+        "fail_rate": 0.235,
         "na": 0,
-        "repos": 115,
-        "scored": 115
-      },
-      {
-        "check": "Dependency-Update-Tool",
-        "fail": 3,
-        "fail_rate": 0.2,
-        "na": 1,
-        "repos": 115,
-        "scored": 15
+        "repos": 119,
+        "scored": 119
       },
       {
         "check": "Vulnerabilities",
         "fail": 2,
-        "fail_rate": 0.118,
+        "fail_rate": 0.143,
         "na": 0,
-        "repos": 115,
-        "scored": 17
+        "repos": 119,
+        "scored": 14
       },
       {
         "check": "CI-Tests",
         "fail": 1,
         "fail_rate": 0.083,
         "na": 1,
-        "repos": 115,
+        "repos": 119,
         "scored": 12
+      },
+      {
+        "check": "Dependency-Update-Tool",
+        "fail": 1,
+        "fail_rate": 0.077,
+        "na": 0,
+        "repos": 119,
+        "scored": 13
       },
       {
         "check": "License",
         "fail": 6,
-        "fail_rate": 0.052,
+        "fail_rate": 0.05,
         "na": 0,
-        "repos": 115,
-        "scored": 115
+        "repos": 119,
+        "scored": 119
       },
       {
         "check": "Binary-Artifacts",
         "fail": 2,
         "fail_rate": 0.017,
         "na": 0,
-        "repos": 115,
-        "scored": 115
+        "repos": 119,
+        "scored": 119
       },
       {
         "check": "Contributors",
         "fail": 0,
         "fail_rate": 0.0,
         "na": 0,
-        "repos": 115,
+        "repos": 119,
         "scored": 13
       },
       {
         "check": "Dangerous-Workflow",
         "fail": 0,
         "fail_rate": 0.0,
-        "na": 5,
-        "repos": 115,
-        "scored": 109
+        "na": 6,
+        "repos": 119,
+        "scored": 112
       },
       {
         "check": "Packaging",
         "fail": 0,
         "fail_rate": 0.0,
-        "na": 67,
-        "repos": 115,
-        "scored": 48
+        "na": 68,
+        "repos": 119,
+        "scored": 51
       },
       {
         "check": "Webhooks",
         "fail": 0,
         "fail_rate": null,
         "na": 1,
-        "repos": 115,
+        "repos": 119,
         "scored": 0
       }
     ]
