@@ -87,6 +87,9 @@ def step_sbom() -> None:
                 if (sboms / fname).exists():  # resume: keep SBOMs from an earlier, interrupted run
                     bom = json.loads((sboms / fname).read_text())
                     root["version"] = bom["metadata"]["component"]["version"]
+                    lock = WORK / f"{eco}-{root['name'].replace('/', '_')}" / "package-lock.json"
+                    if eco == "npm" and lock.exists():
+                        bom = sbom.add_npm_edges(bom, json.loads(lock.read_text()))
                 else:
                     if root.get("version", "latest") == "latest":
                         root["version"] = latest(eco, root["name"])

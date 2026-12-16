@@ -165,3 +165,32 @@ class DesignQuestionTest(unittest.TestCase):
         gaps = analyze.sbom_gaps(self.roots, {"file:///sboms/root.json": bom}, self.trees, self.view)
         self.assertEqual(gaps["roots"], [{"root": "pkg:npm/root@1.0.0", "unlinked": 1, "unlinked_weak": 1}])
         self.assertEqual(gaps["by_ecosystem"]["npm"]["components"], 2)
+
+
+class NpmEdgesTest(unittest.TestCase):
+    def test_optional_and_peer_dependencies_are_linked(self):
+        root, estree, fsevents, eslint = (comp("pkg:npm/rollup@4.70.2"), comp("pkg:npm/%40types/estree@1.0.8"),
+                                          comp("pkg:npm/fsevents@2.3.3"), comp("pkg:npm/eslint@9.0.0"))
+        bom = {"metadata": {"component": root}, "components": [estree, fsevents, eslint],
+               "dependencies": [{"ref": root["bom-ref"], "dependsOn": [estree["bom-ref"]]}]}
+        lock = {"packages": {
+            "": {"dependencies": {"rollup": "4.70.2"}},
+            "node_modules/rollup": {"version": "4.70.2", "dependencies": {"@types/estree": "1.0.8"},
+                                    "optionalDependencies": {"fsevents": "~2.3.2", "@rollup/rollup-win32-x64-msvc": "4.70.2"},
+                                    "peerDependencies": {"eslint": "*"}},
+            "node_modules/@types/estree": {"version": "1.0.8"},
+            "node_modules/fsevents": {"version": "2.3.3", "optional": True},
+            "node_modules/eslint": {"version": "9.0.0", "peer": True},
+        }}
+        out = sbom.add_npm_edges(bom, lock)
+        deps = {d["ref"]: d["dependsOn"] for d in out["dependencies"]}
+        self.assertEqual(sorted(deps[root["bom-ref"]]), sorted([estree["bom-ref"], fsevents["bom-ref"], eslint["bom-ref"]]))
+
+    def test_nested_copy_wins_over_hoisted_one(self):
+        a, b1, b2 = comp("pkg:npm/a@1.0.0"), comp("pkg:npm/b@1.0.0"), comp("pkg:npm/b@2.0.0")
+        bom = {"metadata": {"component": a}, "components": [b1, b2], "dependencies": []}
+        lock = {"packages": {"node_modules/a": {"version": "1.0.0", "dependencies": {"b": "^1"}},
+                             "node_modules/a/node_modules/b": {"version": "1.0.0"},
+                             "node_modules/b": {"version": "2.0.0"}}}
+        deps = {d["ref"]: d["dependsOn"] for d in sbom.add_npm_edges(bom, lock)["dependencies"]}
+        self.assertEqual(deps[a["bom-ref"]], [b1["bom-ref"]])

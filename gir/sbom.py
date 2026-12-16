@@ -20,6 +20,7 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
+from urllib.parse import unquote
 
 # GUAC v1.1.0 does not recognise CycloneDX 1.7 (Syft 1.57's default);
 # support landed later in guacsec/guac#3120.
@@ -119,6 +120,57 @@ def add_go_edges(bom: dict, graph: str, selected: dict[str, str]) -> dict:
     return bom
 
 
+NPM_EDGE_FIELDS = ("dependencies", "optionalDependencies", "peerDependencies")
+
+
+def _npm_resolve(lock: dict, from_path: str, dep: str) -> str | None:
+    """Where npm puts `dep` for the package at `from_path`: the nearest node_modules going up."""
+    base = from_path
+    while True:
+        candidate = f"{base}/node_modules/{dep}" if base else f"node_modules/{dep}"
+        if candidate in lock:
+            return candidate
+        if not base:
+            return None
+        cut = base.rfind("/node_modules/")
+        base = base[:cut] if cut > 0 else ""
+
+
+def add_npm_edges(bom: dict, lock: dict) -> dict:
+    """Add the edges Syft leaves out of npm SBOMs, using package-lock.json (v2/v3).
+
+    Syft links a package only through `dependencies`, so optional dependencies (fsevents,
+    platform binaries) and peer dependencies that npm installs are listed without an edge.
+    Every installed dependency, optional or peer, is linked here; existing edges are kept.
+    """
+    packages = lock.get("packages") or {}
+    ref = {}
+    for comp in [bom.get("metadata", {}).get("component") or {}, *bom.get("components", [])]:
+        purl = strip_qualifiers(comp.get("purl") or "")
+        if purl.startswith("pkg:npm/") and "@" in purl[len("pkg:npm/"):] and comp.get("bom-ref"):
+            name, version = unquote(purl[len("pkg:npm/"):]).rsplit("@", 1)
+            ref[(name, version)] = comp["bom-ref"]
+
+    edges = {d["ref"]: set(d.get("dependsOn", [])) for d in bom.get("dependencies", [])}
+    for path, entry in packages.items():
+        if not path:
+            continue
+        src = ref.get((entry.get("name") or path.rsplit("node_modules/", 1)[-1], entry.get("version")))
+        if src is None:
+            continue
+        for field in NPM_EDGE_FIELDS:
+            for dep in entry.get(field) or {}:
+                target = _npm_resolve(packages, path, dep)
+                if target is None:
+                    continue  # optional dependency for another platform, or peer not installed
+                t = packages[target]
+                dst = ref.get((t.get("name") or dep, t.get("version")))
+                if dst and dst != src:
+                    edges.setdefault(src, set()).add(dst)
+    bom["dependencies"] = [{"ref": r, "dependsOn": sorted(d)} for r, d in sorted(edges.items())]
+    return bom
+
+
 def anchor(bom: dict, root_purl: str) -> dict:
     """Make the root package the SBOM's metadata.component and list its entry first.
 
@@ -174,4 +226,6 @@ def build(ecosystem: str, root: dict, workdir: Path) -> dict:
     bom = syft_scan(ws)
     if ecosystem == "go":
         bom = add_go_edges(bom, run(["go", "mod", "graph"], ws), go_selected_versions(ws))
+    if ecosystem == "npm":
+        bom = add_npm_edges(bom, json.loads((ws / "package-lock.json").read_text()))
     return anchor(bom, root_purl(ecosystem, name, version))
