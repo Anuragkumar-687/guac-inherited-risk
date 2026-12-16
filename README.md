@@ -30,6 +30,7 @@ Upstream work that came out of this pilot:
 - guacsec/guac#3364: normalize `http://` and scp-style source URLs from deps.dev (builds on #3363)
 - guacsec/guac#3365: deps.dev lookup errors were hidden behind a missing metrics counter
 - google/deps.dev#432: deps.dev Scorecard data has not been refreshed since 2026-08-24
+- anchore/syft#5746: npm `package-lock.json` optional and peer dependencies get no relationships
 - ossf/wg-bear#94: write-up and open questions for the BEAR project
 
 Results for 24 roots (8 npm, 8 PyPI, 8 Go) are in [`results/report.md`](results/report.md).
@@ -150,7 +151,7 @@ matched by name. PyPI and Go SBOMs had none. `rollup` is the example raised on o
 `fsevents` (3.1) is installed but was not linked.
 
 The pipeline now adds the missing edges from `package-lock.json` (`sbom.add_npm_edges`), the same way it
-uses `go mod graph` for Go, and every unlinked component is now in a tree. GUAC keeps all the added
+uses `go mod graph` for Go, and every unlinked component is now in a tree. The Syft side is anchore/syft#5746. GUAC keeps all the added
 edges. The trees grow from 1,473 to 1,687 package versions. Which well-scored roots have a weak
 dependency does not change with GUAC's Scorecards (20 of 37), but with the Scorecard API it goes from
 16 to 17 (rollup), and the shared weak points get sharper: `picocolors` goes from 13 to 18 npm trees.
