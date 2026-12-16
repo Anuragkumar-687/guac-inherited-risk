@@ -764,6 +764,18 @@
  ],
  "dependencies": [
   {
+   "ref": "pkg:npm/ecdsa-sig-formatter@1.0.11?package-id=4ed0ded14e893339",
+   "dependsOn": [
+    "pkg:npm/safe-buffer@5.2.1?package-id=28135efb01cb74b9"
+   ]
+  },
+  {
+   "ref": "pkg:npm/gir-root@0.0.0?package-id=2f19913ce2e7c839",
+   "dependsOn": [
+    "pkg:npm/jsonwebtoken@9.0.3?package-id=2ebcc52db7d200cb"
+   ]
+  },
+  {
    "ref": "pkg:npm/jsonwebtoken@9.0.3?package-id=2ebcc52db7d200cb",
    "dependsOn": [
     "pkg:npm/jws@4.0.1?package-id=7fed8e7a1bc916bb",
@@ -776,18 +788,6 @@
     "pkg:npm/lodash.once@4.1.1?package-id=f5ead8ead936acd7",
     "pkg:npm/ms@2.1.3?package-id=bb1077662b3cb7e0",
     "pkg:npm/semver@7.8.6?package-id=0be4804fb6e23f3b"
-   ]
-  },
-  {
-   "ref": "pkg:npm/ecdsa-sig-formatter@1.0.11?package-id=4ed0ded14e893339",
-   "dependsOn": [
-    "pkg:npm/safe-buffer@5.2.1?package-id=28135efb01cb74b9"
-   ]
-  },
-  {
-   "ref": "pkg:npm/gir-root@0.0.0?package-id=2f19913ce2e7c839",
-   "dependsOn": [
-    "pkg:npm/jsonwebtoken@9.0.3?package-id=2ebcc52db7d200cb"
    ]
   },
   {

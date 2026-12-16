@@ -232,15 +232,16 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/react-dom@19.3.1?package-id=968b9255993be456",
-   "dependsOn": [
-    "pkg:npm/scheduler@0.28.0?package-id=411f54da9a899817"
-   ]
-  },
-  {
    "ref": "pkg:npm/gir-root@0.0.0?package-id=6dddff5e2efd4e29",
    "dependsOn": [
     "pkg:npm/react-dom@19.3.1?package-id=968b9255993be456"
+   ]
+  },
+  {
+   "ref": "pkg:npm/react-dom@19.3.1?package-id=968b9255993be456",
+   "dependsOn": [
+    "pkg:npm/react@19.3.1?package-id=97b15e6332b2fe2a",
+    "pkg:npm/scheduler@0.28.0?package-id=411f54da9a899817"
    ]
   }
  ]

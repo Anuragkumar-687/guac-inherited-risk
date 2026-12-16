@@ -23,7 +23,7 @@
     "name": "eslint",
     "origin": "file:///sboms/npm-eslint.cdx.json",
     "purl": "pkg:npm/eslint@10.17.0",
-    "sbom_edges": 108,
+    "sbom_edges": 111,
     "version": "10.17.0"
   },
   {
@@ -32,7 +32,7 @@
     "name": "webpack",
     "origin": "file:///sboms/npm-webpack.cdx.json",
     "purl": "pkg:npm/webpack@5.113.0",
-    "sbom_edges": 93,
+    "sbom_edges": 97,
     "version": "5.113.0"
   },
   {

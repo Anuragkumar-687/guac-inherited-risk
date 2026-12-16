@@ -4133,18 +4133,6 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/webpack-cli@7.3.3?package-id=2b37e44666e479ad",
-   "dependsOn": [
-    "pkg:npm/%40discoveryjs/json-ext@1.1.0?package-id=8c63cbc6760bfd38",
-    "pkg:npm/commander@14.0.3?package-id=43ddc3ab10c3fa57",
-    "pkg:npm/commander@2.20.3?package-id=9ea2edd8d5790fd2",
-    "pkg:npm/envinfo@7.21.0?package-id=576af0d56078e9ce",
-    "pkg:npm/interpret@3.1.1?package-id=0fa34a525173ae02",
-    "pkg:npm/rechoir@1.0.0?package-id=e33e2dc78615244e",
-    "pkg:npm/webpack-merge@6.0.1?package-id=0cdc205dc6aff004"
-   ]
-  },
-  {
    "ref": "pkg:npm/%40jridgewell/gen-mapping@0.3.13?package-id=93582717df76767f",
    "dependsOn": [
     "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0?package-id=fd6fb9f185eaf277",
@@ -4266,6 +4254,7 @@
   {
    "ref": "pkg:npm/ajv-keywords@5.1.0?package-id=5704df197aec2ed8",
    "dependsOn": [
+    "pkg:npm/ajv@8.20.0?package-id=a971cf5778a412fd",
     "pkg:npm/fast-deep-equal@3.1.3?package-id=5dcd27213b9411fd"
    ]
   },
@@ -4328,7 +4317,8 @@
    "dependsOn": [
     "pkg:npm/jest-worker@27.5.1?package-id=3b0dc98bf353f3ee",
     "pkg:npm/schema-utils@4.8.7?package-id=249866deb82a0b8a",
-    "pkg:npm/terser@5.51.4?package-id=4ff2d2083e07a46a"
+    "pkg:npm/terser@5.51.4?package-id=4ff2d2083e07a46a",
+    "pkg:npm/webpack@5.113.0?package-id=adf3c5983f1c6b40"
    ]
   },
   {
@@ -4337,7 +4327,8 @@
     "pkg:npm/%40types/json-schema@7.0.15?package-id=226022ad3e774ebd",
     "pkg:npm/ajv-formats@3.0.1?package-id=1e715b9e27868930",
     "pkg:npm/ajv-keywords@5.1.0?package-id=5704df197aec2ed8",
-    "pkg:npm/ajv@8.20.0?package-id=a971cf5778a412fd"
+    "pkg:npm/ajv@8.20.0?package-id=a971cf5778a412fd",
+    "pkg:npm/webpack@5.113.0?package-id=adf3c5983f1c6b40"
    ]
   },
   {
@@ -4372,6 +4363,7 @@
   {
    "ref": "pkg:npm/update-browserslist-db@1.4.0?package-id=dbf6eb760b8e1019",
    "dependsOn": [
+    "pkg:npm/browserslist@4.29.6?package-id=fcbd6b528a0e576e",
     "pkg:npm/escalade@3.2.0?package-id=2a58ccd5fc44a7b2",
     "pkg:npm/picocolors@1.1.1?package-id=9b208867cdc8b323"
    ]
@@ -4380,6 +4372,19 @@
    "ref": "pkg:npm/watchpack@2.6.4?package-id=e388f84841515749",
    "dependsOn": [
     "pkg:npm/graceful-fs@4.2.12?package-id=5088f9ed4785edcc"
+   ]
+  },
+  {
+   "ref": "pkg:npm/webpack-cli@7.3.3?package-id=2b37e44666e479ad",
+   "dependsOn": [
+    "pkg:npm/%40discoveryjs/json-ext@1.1.0?package-id=8c63cbc6760bfd38",
+    "pkg:npm/commander@14.0.3?package-id=43ddc3ab10c3fa57",
+    "pkg:npm/commander@2.20.3?package-id=9ea2edd8d5790fd2",
+    "pkg:npm/envinfo@7.21.0?package-id=576af0d56078e9ce",
+    "pkg:npm/interpret@3.1.1?package-id=0fa34a525173ae02",
+    "pkg:npm/rechoir@1.0.0?package-id=e33e2dc78615244e",
+    "pkg:npm/webpack-merge@6.0.1?package-id=0cdc205dc6aff004",
+    "pkg:npm/webpack@5.113.0?package-id=adf3c5983f1c6b40"
    ]
   },
   {

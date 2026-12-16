@@ -2703,6 +2703,14 @@
  ],
  "dependencies": [
   {
+   "ref": "pkg:npm/babel-code-frame@6.26.0?package-id=c0661e90567798b4",
+   "dependsOn": [
+    "pkg:npm/chalk@1.1.3?package-id=e3fb3b6c4e49aefd",
+    "pkg:npm/esutils@2.0.3?package-id=846774107b5a29fd",
+    "pkg:npm/js-tokens@3.0.2?package-id=ed747c94f5143641"
+   ]
+  },
+  {
    "ref": "pkg:npm/babel-core@6.26.3?package-id=0e22dd4d062b22ad",
    "dependsOn": [
     "pkg:npm/babel-code-frame@6.26.0?package-id=c0661e90567798b4",
@@ -2724,14 +2732,6 @@
     "pkg:npm/private@0.1.8?package-id=07956e67fe25accb",
     "pkg:npm/slash@1.0.0?package-id=428e5192d44f1409",
     "pkg:npm/source-map@0.5.7?package-id=90564c80a7368a9d"
-   ]
-  },
-  {
-   "ref": "pkg:npm/babel-code-frame@6.26.0?package-id=c0661e90567798b4",
-   "dependsOn": [
-    "pkg:npm/chalk@1.1.3?package-id=e3fb3b6c4e49aefd",
-    "pkg:npm/esutils@2.0.3?package-id=846774107b5a29fd",
-    "pkg:npm/js-tokens@3.0.2?package-id=ed747c94f5143641"
    ]
   },
   {

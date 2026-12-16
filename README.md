@@ -12,18 +12,18 @@ compared with calling the Scorecard API and OSV directly, as most quick pilots d
 
 ## At a glance
 
-On the 50 most depended-on packages per ecosystem (147 roots, 1,473 package versions, 968 repos):
+On the 50 most depended-on packages per ecosystem (147 roots, 1,687 package versions, 967 repos):
 
 - **Hidden dependency risk.** 20 of the 37 well-scored roots (Scorecard >= 7) depend on at least one
   weak package, and 7 on a package with a known OSV advisory. Depending on the thresholds, that is
   anywhere from 14 to 22 of 37 ([table](#thresholds)).
 - **The data source matters.** Through GUAC, Scorecards come from deps.dev and are dated 2026-08-24.
   Against the Scorecard API, 47 repos cross the "< 5" line and 25 of 147 roots change their answer.
-- **Missing data has causes.** 138 package versions lose their source link in GUAC because of URL forms
-  it rejects. In npm, 1,283 components that npm installs (peer and optional dependencies) are not linked
-  to the root at all in Syft's SBOMs ([details](#incomplete-sboms)).
-- **Shared weak points.** `picocolors` (Scorecard 3.2) is in 13 of the 50 npm trees, `js-tokens` (2.9) in
-  12, `supports-color` (4.2) in 11.
+- **Missing data has causes.** 151 package versions lose their source link in GUAC because of URL forms
+  it rejects. Syft's npm SBOMs left 1,283 installed peer and optional dependencies unlinked from the
+  root; the pipeline now adds those edges from `package-lock.json` ([details](#incomplete-sboms)).
+- **Shared weak points.** `picocolors` (Scorecard 3.2) is in 18 of the 50 npm trees,
+  `escape-string-regexp` (3.7) and `supports-color` (4.2) in 16, `js-tokens` (2.9) in 15.
 
 Upstream work that came out of this pilot:
 
@@ -43,6 +43,7 @@ A larger run over the 50 most depended-on packages per ecosystem (ranked by
 roots.json ──► sbom   one throwaway workspace per root (npm lock / uv lock / go mod tidy)
                       Syft → CycloneDX 1.6, re-anchored on the real root package
                       Go: edges added from `go mod graph` (Syft emits none for Go)
+                      npm: optional and peer edges added from package-lock.json
           ──► guac    in-memory guacgql, `guacone collect files`
                       with --add-depsdev-on-ingest (sources + Scorecards) and
                       --add-vuln-on-ingest (OSV); export via GraphQL
@@ -108,15 +109,15 @@ Setup pitfalls worth knowing:
 
 ## At 147 roots
 
-The same effects hold on the larger sample (1,473 package versions, 968 repos):
+The same effects hold on the larger sample (1,687 package versions, 967 repos):
 
 - GUAC's Scorecards: median age 112 days vs 14 for the API; 47 repos cross the < 5
   threshold and 25 of 147 roots change their question 2 classification.
-- 138 package versions have no source link in GUAC v1.1.0. With guacsec/guac#3363 and
-  #3364 applied, 32 remain, and GUAC ingests 963 Scorecards instead of 858.
-- Shared weak points show up in npm: `picocolors` (Scorecard 3.2) is in 13 of 50 root
-  trees, `js-tokens` (2.9) in 12, `supports-color` (4.2) in 11.
-- Alias double counting is small here (60 IDs, 59 advisories); the 24-root figure was
+- 151 package versions have no source link in GUAC v1.1.0 (124 npm, 23 PyPI, 4 Go). With
+  guacsec/guac#3363 and #3364 applied, 32 remain, and GUAC ingests 963 Scorecards instead of 858.
+- Shared weak points show up in npm: `picocolors` (Scorecard 3.2) is in 18 of 50 root
+  trees, `escape-string-regexp` (3.7) and `supports-color` (4.2) in 16, `js-tokens` (2.9) in 15.
+- Alias double counting is small here (66 IDs, 65 advisories); the 24-root figure was
   driven by `golang.org/x` modules.
 - Ranking by dependents favours npm build tooling (typescript, eslint, babel), and only
   17 of the 49 Go roots have any module dependencies.
@@ -130,8 +131,8 @@ The definitions used everywhere else are the middle cell.
 
 | Well-scored at | weak < 4 | weak < 5 | weak < 6 |
 |---|---:|---:|---:|
-| >= 6 | 25/64 · 21/59 | 34/64 · 27/59 | 37/64 · 29/59 |
-| >= 7 | 14/37 · 11/37 | **20/37** · 16/37 | 22/37 · 17/37 |
+| >= 6 | 25/64 · 22/59 | 34/64 · 28/59 | 37/64 · 30/59 |
+| >= 7 | 14/37 · 12/37 | **20/37** · 17/37 | 22/37 · 18/37 |
 | >= 8 | 3/12 · 4/15 | 6/12 · 7/15 | 7/12 · 8/15 |
 
 The answer to question 2 moves more with the weak cut-off than with the data source, so the study
@@ -141,17 +142,18 @@ should publish it as a range, not a single number.
 
 A component can be in an SBOM without any path to the root. Syft links npm packages through
 `dependencies` only, so peer and optional dependencies that npm installs are listed without an edge
-and fall outside the root's tree. In the 147-root run this affects 25 of 50 npm roots: 1,283 of 3,276
-listed components are unlinked. Checked against each root's `package-lock.json`, 958 of them are peer
+and fall outside the root's tree. In the first 147-root run this affected 25 of 50 npm roots: 1,283 of
+3,276 listed components were unlinked. Checked against each root's `package-lock.json`, 958 were peer
 dependencies (eslint and its plugins pulled in by eslint plugins, `@babel/core` by babel tools) and 284
-are optional (`fsevents`, platform binaries such as `@rollup/rollup-darwin-arm64`); 41 could not be matched. PyPI and Go SBOMs
-have no unlinked components.
+optional (`fsevents`, platform binaries such as `@rollup/rollup-darwin-arm64`); 41 could not be
+matched by name. PyPI and Go SBOMs had none. `rollup` is the example raised on ossf/wg-bear#94:
+`fsevents` (3.1) is installed but was not linked.
 
-It does not change which well-scored roots have a weak dependency in GUAC's data, but it does hide
-weak packages: 19 npm roots have weak packages among their unlinked components. `rollup` is an
-example (pointed out on ossf/wg-bear#94): `fsevents` (3.1) is installed but unlinked, and with the
-Scorecard API's 7.1 for rollup it would count as a well-scored root with a weak dependency. Adding
-edges from the lockfile, as the pipeline already does for Go with `go mod graph`, is the fix.
+The pipeline now adds the missing edges from `package-lock.json` (`sbom.add_npm_edges`), the same way it
+uses `go mod graph` for Go, and every unlinked component is now in a tree. GUAC keeps all the added
+edges. The trees grow from 1,473 to 1,687 package versions. Which well-scored roots have a weak
+dependency does not change with GUAC's Scorecards (20 of 37), but with the Scorecard API it goes from
+16 to 17 (rollup), and the shared weak points get sharper: `picocolors` goes from 13 to 18 npm trees.
 
 ## Corrections
 

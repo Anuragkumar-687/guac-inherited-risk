@@ -2398,15 +2398,42 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/rollup@4.70.2?package-id=d3b38dff7a3554b8",
-   "dependsOn": [
-    "pkg:npm/%40types/estree@1.0.11?package-id=c39659d24e07a1e9"
-   ]
-  },
-  {
    "ref": "pkg:npm/gir-root@0.0.0?package-id=c294b8891a3c6680",
    "dependsOn": [
     "pkg:npm/rollup@4.70.2?package-id=d3b38dff7a3554b8"
+   ]
+  },
+  {
+   "ref": "pkg:npm/rollup@4.70.2?package-id=d3b38dff7a3554b8",
+   "dependsOn": [
+    "pkg:npm/%40rollup/rollup-android-arm-eabi@4.70.2?package-id=349e3604417cea24",
+    "pkg:npm/%40rollup/rollup-android-arm64@4.70.2?package-id=5b2306895cf5e850",
+    "pkg:npm/%40rollup/rollup-android-x64@4.70.2?package-id=223d5a7f974b796a",
+    "pkg:npm/%40rollup/rollup-darwin-arm64@4.70.2?package-id=003960a0b888f7fb",
+    "pkg:npm/%40rollup/rollup-darwin-x64@4.70.2?package-id=27a9d15066553c5c",
+    "pkg:npm/%40rollup/rollup-freebsd-arm64@4.70.2?package-id=8e7fd2b188976282",
+    "pkg:npm/%40rollup/rollup-freebsd-x64@4.70.2?package-id=8993d14526a753f7",
+    "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.70.2?package-id=de7c33140814bbb8",
+    "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.70.2?package-id=452531c2080407b4",
+    "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.70.2?package-id=95d88b1dc72de89c",
+    "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.70.2?package-id=7f23112a73cc51ab",
+    "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.70.2?package-id=27a70bfbcaf1ef3d",
+    "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.70.2?package-id=6b27be992b08893e",
+    "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.70.2?package-id=ddb1f66a491a15a7",
+    "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.70.2?package-id=e477aa8278a0ae75",
+    "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.70.2?package-id=4837762754f24cb7",
+    "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.70.2?package-id=414e38f82be7fb23",
+    "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.70.2?package-id=63f3cfa7bff57929",
+    "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.70.2?package-id=f8b5f888eab8f252",
+    "pkg:npm/%40rollup/rollup-linux-x64-musl@4.70.2?package-id=fc472dd74dee8115",
+    "pkg:npm/%40rollup/rollup-openbsd-x64@4.70.2?package-id=f75ffc93758fcd1b",
+    "pkg:npm/%40rollup/rollup-openharmony-arm64@4.70.2?package-id=64c09632548aaa16",
+    "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.70.2?package-id=f3c1217ff008a14c",
+    "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.70.2?package-id=dd5995be33595613",
+    "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.70.2?package-id=e42315189890320e",
+    "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.70.2?package-id=020bdf36f5fac32a",
+    "pkg:npm/%40types/estree@1.0.11?package-id=c39659d24e07a1e9",
+    "pkg:npm/fsevents@2.3.3?package-id=585a401b2834ec08"
    ]
   }
  ]

@@ -10036,25 +10036,6 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/babel-cli@6.26.0?package-id=940d268cc53738a5",
-   "dependsOn": [
-    "pkg:npm/babel-core@6.26.3?package-id=0e22dd4d062b22ad",
-    "pkg:npm/babel-polyfill@6.26.0?package-id=3bcafaab43ab3f54",
-    "pkg:npm/babel-register@6.26.0?package-id=13a9aaca68e4f676",
-    "pkg:npm/babel-runtime@6.26.0?package-id=7e1a29f015a3aae8",
-    "pkg:npm/commander@2.20.3?package-id=9ea2edd8d5790fd2",
-    "pkg:npm/convert-source-map@1.9.0?package-id=f9af227f1cfbdd85",
-    "pkg:npm/fs-readdir-recursive@1.1.0?package-id=24d74507e321f09d",
-    "pkg:npm/glob@7.2.3?package-id=ff0fe4c6f443f1f8",
-    "pkg:npm/lodash@4.18.1?package-id=ac9c211256bf6980",
-    "pkg:npm/output-file-sync@1.1.2?package-id=73922c2c09df6648",
-    "pkg:npm/path-is-absolute@1.0.1?package-id=016a1e945af1cfae",
-    "pkg:npm/slash@1.0.0?package-id=428e5192d44f1409",
-    "pkg:npm/source-map@0.5.7?package-id=90564c80a7368a9d",
-    "pkg:npm/v8flags@2.1.1?package-id=3a4a0ac05c568b16"
-   ]
-  },
-  {
    "ref": "pkg:npm/anymatch@1.3.2?package-id=7572ba42a7a1d9fb",
    "dependsOn": [
     "pkg:npm/micromatch@2.3.11?package-id=e49a7e19a49a170c",
@@ -10066,6 +10047,26 @@
    "ref": "pkg:npm/arr-diff@2.0.0?package-id=591a14206f9e508b",
    "dependsOn": [
     "pkg:npm/arr-flatten@1.1.0?package-id=6722619247b08ddf"
+   ]
+  },
+  {
+   "ref": "pkg:npm/babel-cli@6.26.0?package-id=940d268cc53738a5",
+   "dependsOn": [
+    "pkg:npm/babel-core@6.26.3?package-id=0e22dd4d062b22ad",
+    "pkg:npm/babel-polyfill@6.26.0?package-id=3bcafaab43ab3f54",
+    "pkg:npm/babel-register@6.26.0?package-id=13a9aaca68e4f676",
+    "pkg:npm/babel-runtime@6.26.0?package-id=7e1a29f015a3aae8",
+    "pkg:npm/chokidar@1.7.0?package-id=1e069752958753a0",
+    "pkg:npm/commander@2.20.3?package-id=9ea2edd8d5790fd2",
+    "pkg:npm/convert-source-map@1.9.0?package-id=f9af227f1cfbdd85",
+    "pkg:npm/fs-readdir-recursive@1.1.0?package-id=24d74507e321f09d",
+    "pkg:npm/glob@7.2.3?package-id=ff0fe4c6f443f1f8",
+    "pkg:npm/lodash@4.18.1?package-id=ac9c211256bf6980",
+    "pkg:npm/output-file-sync@1.1.2?package-id=73922c2c09df6648",
+    "pkg:npm/path-is-absolute@1.0.1?package-id=016a1e945af1cfae",
+    "pkg:npm/slash@1.0.0?package-id=428e5192d44f1409",
+    "pkg:npm/source-map@0.5.7?package-id=90564c80a7368a9d",
+    "pkg:npm/v8flags@2.1.1?package-id=3a4a0ac05c568b16"
    ]
   },
   {
@@ -10274,6 +10275,7 @@
    "dependsOn": [
     "pkg:npm/anymatch@1.3.2?package-id=7572ba42a7a1d9fb",
     "pkg:npm/async-each@1.0.6?package-id=81ad19a9f7eaa4e8",
+    "pkg:npm/fsevents@1.2.13?package-id=6e41bd0cc4062607",
     "pkg:npm/glob-parent@2.0.0?package-id=9b4b5f8944cad061",
     "pkg:npm/inherits@2.0.4?package-id=911374ff7f37ba7f",
     "pkg:npm/is-binary-path@1.0.1?package-id=7f2d3c791f1bf0d6",

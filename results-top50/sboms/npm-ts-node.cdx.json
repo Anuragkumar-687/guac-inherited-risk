@@ -2549,24 +2549,6 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/ts-node@10.9.2?package-id=1dcfe4fcae395525",
-   "dependsOn": [
-    "pkg:npm/%40cspotcode/source-map-support@0.8.1?package-id=3da0cc4342cc93a5",
-    "pkg:npm/%40tsconfig/node10@1.0.14?package-id=4e29da950c608a12",
-    "pkg:npm/%40tsconfig/node12@1.0.11?package-id=62f3916043c3ba31",
-    "pkg:npm/%40tsconfig/node14@1.0.3?package-id=d6ce6c478d57254e",
-    "pkg:npm/%40tsconfig/node16@1.0.4?package-id=008b3d6e28e939a0",
-    "pkg:npm/acorn-walk@8.3.5?package-id=cfa7155de6ae0d8f",
-    "pkg:npm/acorn@8.19.2?package-id=9a8c2089c072244b",
-    "pkg:npm/arg@4.1.3?package-id=5375daaa21904382",
-    "pkg:npm/create-require@1.1.1?package-id=c6b7ecee16374112",
-    "pkg:npm/diff@4.0.4?package-id=3294e8712c19afaa",
-    "pkg:npm/make-error@1.3.6?package-id=26f78267cd8970cd",
-    "pkg:npm/v8-compile-cache-lib@3.0.1?package-id=5bf5b8fd9ffd31b8",
-    "pkg:npm/yn@3.1.1?package-id=54384c1ec8e784d2"
-   ]
-  },
-  {
    "ref": "pkg:npm/%40cspotcode/source-map-support@0.8.1?package-id=3da0cc4342cc93a5",
    "dependsOn": [
     "pkg:npm/%40jridgewell/trace-mapping@0.3.9?package-id=3d5507d01b107d4e"
@@ -2595,6 +2577,51 @@
    "ref": "pkg:npm/gir-root@0.0.0?package-id=0d778c0d973865fb",
    "dependsOn": [
     "pkg:npm/ts-node@10.9.2?package-id=1dcfe4fcae395525"
+   ]
+  },
+  {
+   "ref": "pkg:npm/ts-node@10.9.2?package-id=1dcfe4fcae395525",
+   "dependsOn": [
+    "pkg:npm/%40cspotcode/source-map-support@0.8.1?package-id=3da0cc4342cc93a5",
+    "pkg:npm/%40tsconfig/node10@1.0.14?package-id=4e29da950c608a12",
+    "pkg:npm/%40tsconfig/node12@1.0.11?package-id=62f3916043c3ba31",
+    "pkg:npm/%40tsconfig/node14@1.0.3?package-id=d6ce6c478d57254e",
+    "pkg:npm/%40tsconfig/node16@1.0.4?package-id=008b3d6e28e939a0",
+    "pkg:npm/%40types/node@26.6.12?package-id=e562f830ba2c0894",
+    "pkg:npm/acorn-walk@8.3.5?package-id=cfa7155de6ae0d8f",
+    "pkg:npm/acorn@8.19.2?package-id=9a8c2089c072244b",
+    "pkg:npm/arg@4.1.3?package-id=5375daaa21904382",
+    "pkg:npm/create-require@1.1.1?package-id=c6b7ecee16374112",
+    "pkg:npm/diff@4.0.4?package-id=3294e8712c19afaa",
+    "pkg:npm/make-error@1.3.6?package-id=26f78267cd8970cd",
+    "pkg:npm/typescript@7.0.2?package-id=4697688f218324cb",
+    "pkg:npm/v8-compile-cache-lib@3.0.1?package-id=5bf5b8fd9ffd31b8",
+    "pkg:npm/yn@3.1.1?package-id=54384c1ec8e784d2"
+   ]
+  },
+  {
+   "ref": "pkg:npm/typescript@7.0.2?package-id=4697688f218324cb",
+   "dependsOn": [
+    "pkg:npm/%40typescript/typescript-aix-ppc64@7.0.2?package-id=d35da5f3dcae48f8",
+    "pkg:npm/%40typescript/typescript-darwin-arm64@7.0.2?package-id=ce9c334502143b5a",
+    "pkg:npm/%40typescript/typescript-darwin-x64@7.0.2?package-id=aef764930d99933e",
+    "pkg:npm/%40typescript/typescript-freebsd-arm64@7.0.2?package-id=909bb096e129891a",
+    "pkg:npm/%40typescript/typescript-freebsd-x64@7.0.2?package-id=0a9ca02975ea1d13",
+    "pkg:npm/%40typescript/typescript-linux-arm64@7.0.2?package-id=5aceec8dd0f59e62",
+    "pkg:npm/%40typescript/typescript-linux-arm@7.0.2?package-id=7b4c31a5479c3f7d",
+    "pkg:npm/%40typescript/typescript-linux-loong64@7.0.2?package-id=e79b06f71aabe86c",
+    "pkg:npm/%40typescript/typescript-linux-mips64el@7.0.2?package-id=aa508bb491df0338",
+    "pkg:npm/%40typescript/typescript-linux-ppc64@7.0.2?package-id=c6ed1ada82ed4b0d",
+    "pkg:npm/%40typescript/typescript-linux-riscv64@7.0.2?package-id=062ba5eb60f4478b",
+    "pkg:npm/%40typescript/typescript-linux-s390x@7.0.2?package-id=eba41d0d1bd64b65",
+    "pkg:npm/%40typescript/typescript-linux-x64@7.0.2?package-id=cfae6ad1f798e726",
+    "pkg:npm/%40typescript/typescript-netbsd-arm64@7.0.2?package-id=5adf5c7f14a38e61",
+    "pkg:npm/%40typescript/typescript-netbsd-x64@7.0.2?package-id=87a69120abada588",
+    "pkg:npm/%40typescript/typescript-openbsd-arm64@7.0.2?package-id=706254255cc6b5b1",
+    "pkg:npm/%40typescript/typescript-openbsd-x64@7.0.2?package-id=02ddfc88681f0797",
+    "pkg:npm/%40typescript/typescript-sunos-x64@7.0.2?package-id=d25385bc1b755b5d",
+    "pkg:npm/%40typescript/typescript-win32-arm64@7.0.2?package-id=f3df19a32d9fb19c",
+    "pkg:npm/%40typescript/typescript-win32-x64@7.0.2?package-id=f107d5cad1788072"
    ]
   }
  ]

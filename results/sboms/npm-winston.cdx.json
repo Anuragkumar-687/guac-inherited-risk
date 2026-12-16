@@ -1490,23 +1490,6 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/winston@3.19.0?package-id=38ff5eff9aa212a2",
-   "dependsOn": [
-    "pkg:npm/%40colors/colors@1.6.0?package-id=78a10b3eed6b5f9e",
-    "pkg:npm/%40colors/colors@1.6.1?package-id=8b2d46debe39f48f",
-    "pkg:npm/%40dabh/diagnostics@2.0.9?package-id=06059f836a5c1f88",
-    "pkg:npm/async@3.2.6?package-id=b99b8418a00b855e",
-    "pkg:npm/is-stream@2.0.1?package-id=0d47a7f43264d12f",
-    "pkg:npm/logform@2.7.0?package-id=f0fe1a1633d211e4",
-    "pkg:npm/one-time@1.0.0?package-id=e64b6c7ef9d40dc2",
-    "pkg:npm/readable-stream@3.6.2?package-id=066e44c97461677f",
-    "pkg:npm/safe-stable-stringify@2.5.0?package-id=f65ef5851e9cfc0a",
-    "pkg:npm/stack-trace@0.0.10?package-id=304b22784fa48b90",
-    "pkg:npm/triple-beam@1.4.1?package-id=be6c384b8b8da901",
-    "pkg:npm/winston-transport@4.9.0?package-id=3bf17cecf7d01330"
-   ]
-  },
-  {
    "ref": "pkg:npm/%40dabh/diagnostics@2.0.9?package-id=06059f836a5c1f88",
    "dependsOn": [
     "pkg:npm/%40so-ric/colorspace@1.1.6?package-id=8fe67d324f0a6fc5",
@@ -1584,6 +1567,23 @@
     "pkg:npm/logform@2.7.0?package-id=f0fe1a1633d211e4",
     "pkg:npm/readable-stream@3.6.2?package-id=066e44c97461677f",
     "pkg:npm/triple-beam@1.4.1?package-id=be6c384b8b8da901"
+   ]
+  },
+  {
+   "ref": "pkg:npm/winston@3.19.0?package-id=38ff5eff9aa212a2",
+   "dependsOn": [
+    "pkg:npm/%40colors/colors@1.6.0?package-id=78a10b3eed6b5f9e",
+    "pkg:npm/%40colors/colors@1.6.1?package-id=8b2d46debe39f48f",
+    "pkg:npm/%40dabh/diagnostics@2.0.9?package-id=06059f836a5c1f88",
+    "pkg:npm/async@3.2.6?package-id=b99b8418a00b855e",
+    "pkg:npm/is-stream@2.0.1?package-id=0d47a7f43264d12f",
+    "pkg:npm/logform@2.7.0?package-id=f0fe1a1633d211e4",
+    "pkg:npm/one-time@1.0.0?package-id=e64b6c7ef9d40dc2",
+    "pkg:npm/readable-stream@3.6.2?package-id=066e44c97461677f",
+    "pkg:npm/safe-stable-stringify@2.5.0?package-id=f65ef5851e9cfc0a",
+    "pkg:npm/stack-trace@0.0.10?package-id=304b22784fa48b90",
+    "pkg:npm/triple-beam@1.4.1?package-id=be6c384b8b8da901",
+    "pkg:npm/winston-transport@4.9.0?package-id=3bf17cecf7d01330"
    ]
   }
  ]

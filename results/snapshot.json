@@ -124,13 +124,13 @@
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/gabriel-vasile/mimetype@v1.4.12",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/gabriel-vasile/mimetype@v1.4.12",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
@@ -190,18 +190,12 @@
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/klauspost/cpuid/v2@v2.3.0",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/klauspost/cpuid/v2@v2.3.0",
-      "type": "DIRECT"
-    },
-    {
-      "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
-      "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
-      "to": "pkg:golang/github.com/leodido/go-urn@v1.4.0",
       "type": "INDIRECT"
     },
     {
@@ -209,6 +203,12 @@
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/leodido/go-urn@v1.4.0",
       "type": "DIRECT"
+    },
+    {
+      "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
+      "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
+      "to": "pkg:golang/github.com/leodido/go-urn@v1.4.0",
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
@@ -220,25 +220,25 @@
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
-      "type": "DIRECT"
-    },
-    {
-      "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
-      "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
-      "to": "pkg:golang/github.com/modern-go/reflect2@v1.0.2",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/modern-go/reflect2@v1.0.2",
       "type": "INDIRECT"
+    },
+    {
+      "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
+      "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
+      "to": "pkg:golang/github.com/modern-go/reflect2@v1.0.2",
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
@@ -250,13 +250,13 @@
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/quic-go/qpack@v0.6.0",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/quic-go/qpack@v0.6.0",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
@@ -268,13 +268,13 @@
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/twitchyliquid64/golang-asm@v0.15.1",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/github.com/twitchyliquid64/golang-asm@v0.15.1",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
@@ -292,18 +292,12 @@
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/golang.org/x/arch@v0.22.0",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/golang.org/x/arch@v0.22.0",
-      "type": "DIRECT"
-    },
-    {
-      "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
-      "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
-      "to": "pkg:golang/golang.org/x/crypto@v0.48.0",
       "type": "INDIRECT"
     },
     {
@@ -315,13 +309,25 @@
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
+      "to": "pkg:golang/golang.org/x/crypto@v0.48.0",
+      "type": "INDIRECT"
+    },
+    {
+      "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
+      "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
+      "to": "pkg:golang/golang.org/x/net@v0.51.0",
+      "type": "INDIRECT"
+    },
+    {
+      "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
+      "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/golang.org/x/net@v0.51.0",
       "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
-      "to": "pkg:golang/golang.org/x/net@v0.51.0",
+      "to": "pkg:golang/golang.org/x/sys@v0.41.0",
       "type": "INDIRECT"
     },
     {
@@ -333,7 +339,7 @@
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
-      "to": "pkg:golang/golang.org/x/sys@v0.41.0",
+      "to": "pkg:golang/golang.org/x/text@v0.34.0",
       "type": "INDIRECT"
     },
     {
@@ -341,12 +347,6 @@
       "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
       "to": "pkg:golang/golang.org/x/text@v0.34.0",
       "type": "DIRECT"
-    },
-    {
-      "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
-      "origin": "file:///sboms/go-github.com_gin-gonic_gin.cdx.json",
-      "to": "pkg:golang/golang.org/x/text@v0.34.0",
-      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/github.com/gin-gonic/gin@v1.12.0",
@@ -526,19 +526,13 @@
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
       "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
       "to": "pkg:golang/github.com/beorn7/perks@v1.0.1",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
       "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
       "to": "pkg:golang/github.com/beorn7/perks@v1.0.1",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
-      "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
-      "to": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
@@ -549,14 +543,20 @@
     {
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
       "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
-      "to": "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
-      "type": "DIRECT"
+      "to": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0",
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
       "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
       "to": "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
       "type": "INDIRECT"
+    },
+    {
+      "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
+      "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
+      "to": "pkg:golang/github.com/munnerz/goautoneg@v0.0.0-20191010083416-a7dc8b61c822",
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
@@ -586,19 +586,13 @@
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
       "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
       "to": "pkg:golang/github.com/prometheus/procfs@v0.22.0",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
       "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
       "to": "pkg:golang/github.com/prometheus/procfs@v0.22.0",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
-      "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
-      "to": "pkg:golang/golang.org/x/sys@v0.48.0",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
@@ -609,14 +603,20 @@
     {
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
       "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
-      "to": "pkg:golang/google.golang.org/protobuf@v1.36.12",
-      "type": "DIRECT"
+      "to": "pkg:golang/golang.org/x/sys@v0.48.0",
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
       "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
       "to": "pkg:golang/google.golang.org/protobuf@v1.36.12",
       "type": "INDIRECT"
+    },
+    {
+      "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
+      "origin": "file:///sboms/go-github.com_prometheus_client_golang.cdx.json",
+      "to": "pkg:golang/google.golang.org/protobuf@v1.36.12",
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/github.com/prometheus/client_golang@v1.25.0",
@@ -820,13 +820,13 @@
       "from": "pkg:golang/google.golang.org/grpc@v1.86.0",
       "origin": "file:///sboms/go-google.golang.org_grpc.cdx.json",
       "to": "pkg:golang/google.golang.org/protobuf@v1.36.12",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:golang/google.golang.org/grpc@v1.86.0",
       "origin": "file:///sboms/go-google.golang.org_grpc.cdx.json",
       "to": "pkg:golang/google.golang.org/protobuf@v1.36.12",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:golang/google.golang.org/grpc@v1.86.0",
@@ -958,13 +958,13 @@
       "from": "pkg:npm/axios@1.22.0",
       "origin": "file:///sboms/npm-axios.cdx.json",
       "to": "pkg:npm/function-bind@1.1.2",
-      "type": "UNKNOWN"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/axios@1.22.0",
       "origin": "file:///sboms/npm-axios.cdx.json",
       "to": "pkg:npm/function-bind@1.1.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/axios@1.22.0",
@@ -1006,13 +1006,13 @@
       "from": "pkg:npm/axios@1.22.0",
       "origin": "file:///sboms/npm-axios.cdx.json",
       "to": "pkg:npm/hasown@2.0.4",
-      "type": "UNKNOWN"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/axios@1.22.0",
       "origin": "file:///sboms/npm-axios.cdx.json",
       "to": "pkg:npm/hasown@2.0.4",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/axios@1.22.0",
@@ -1309,6 +1309,12 @@
       "type": "DIRECT"
     },
     {
+      "from": "pkg:npm/@eslint-community/eslint-utils@4.10.1",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/eslint@10.17.0",
+      "type": "DIRECT"
+    },
+    {
       "from": "pkg:npm/@eslint/config-array@0.23.7",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@eslint/object-schema@3.0.5",
@@ -1390,6 +1396,18 @@
       "from": "pkg:npm/@keyv/bigmap@1.3.1",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/hookified@2.2.0",
+      "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/@keyv/bigmap@1.3.1",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/keyv@5.6.0",
+      "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/acorn-jsx@5.3.2",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/acorn@8.19.2",
       "type": "DIRECT"
     },
     {
@@ -1516,6 +1534,12 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@eslint-community/eslint-utils@4.10.1",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/@eslint-community/eslint-utils@4.10.1",
       "type": "DIRECT"
     },
     {
@@ -1533,6 +1557,18 @@
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/@eslint/config-array@0.23.7",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/@eslint/config-helpers@0.7.0",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@eslint/config-helpers@0.7.0",
       "type": "DIRECT"
     },
@@ -1546,25 +1582,25 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@eslint/core@1.2.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@eslint/object-schema@3.0.5",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/@eslint/plugin-kit@0.7.3",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@eslint/plugin-kit@0.7.3",
       "type": "DIRECT"
-    },
-    {
-      "from": "pkg:npm/eslint@10.17.0",
-      "origin": "file:///sboms/npm-eslint.cdx.json",
-      "to": "pkg:npm/@humanfs/core@0.19.2",
-      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1581,8 +1617,8 @@
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
-      "to": "pkg:npm/@humanfs/types@0.15.0",
-      "type": "INDIRECT"
+      "to": "pkg:npm/@humanfs/node@0.16.8",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1600,13 +1636,13 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@humanwhocodes/retry@0.4.3",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@humanwhocodes/retry@0.4.3",
-      "type": "DIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1630,19 +1666,25 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@types/estree@1.0.11",
-      "type": "DIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@types/estree@1.0.11",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/@types/json-schema@7.0.15",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/acorn-jsx@5.3.2",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1655,6 +1697,18 @@
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/acorn@8.19.2",
       "type": "INDIRECT"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/acorn@8.19.2",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/ajv@6.15.0",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1672,13 +1726,13 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/brace-expansion@5.1.4",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/brace-expansion@5.1.4",
-      "type": "UNKNOWN"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1701,6 +1755,12 @@
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/cross-spawn@7.1.2",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/debug@4.4.3",
       "type": "DIRECT"
     },
@@ -1708,7 +1768,7 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/debug@4.4.3",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1726,7 +1786,19 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/eslint-scope@9.1.3",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/eslint-scope@9.1.3",
       "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/eslint-visitor-keys@3.4.3",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1744,13 +1816,19 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/eslint-visitor-keys@5.0.1",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/eslint-visitor-keys@5.0.1",
-      "type": "DIRECT"
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/eslint-visitor-keys@5.0.1",
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1779,6 +1857,12 @@
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/estraverse@5.3.0",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/esutils@2.0.3",
       "type": "DIRECT"
     },
@@ -1786,19 +1870,19 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/fast-deep-equal@3.1.3",
-      "type": "DIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/fast-deep-equal@3.1.3",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/fast-json-stable-stringify@2.1.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1906,13 +1990,13 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/isexe@2.0.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/json-schema-traverse@0.4.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1924,6 +2008,12 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/keyv@5.6.0",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/levn@0.4.1",
       "type": "UNKNOWN"
     },
     {
@@ -1942,7 +2032,7 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/minimatch@11.0.12",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1954,7 +2044,7 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/ms@2.1.3",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1972,13 +2062,13 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/p-limit@3.1.0",
-      "type": "UNKNOWN"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/p-limit@3.1.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -1996,7 +2086,7 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/path-key@3.1.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -2007,8 +2097,14 @@
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/prelude-ls@1.2.1",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/punycode@2.3.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -2020,13 +2116,19 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/shebang-command@2.0.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/shebang-regex@3.0.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/eslint@10.17.0",
+      "origin": "file:///sboms/npm-eslint.cdx.json",
+      "to": "pkg:npm/type-check@0.4.0",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -2038,13 +2140,13 @@
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/uri-js@4.4.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
       "origin": "file:///sboms/npm-eslint.cdx.json",
       "to": "pkg:npm/which@2.0.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/eslint@10.17.0",
@@ -2415,6 +2517,18 @@
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/accepts@2.0.0",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/body-parser@2.4.0",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/body-parser@2.4.0",
       "type": "DIRECT"
     },
@@ -2422,7 +2536,7 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/bytes@3.1.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2441,6 +2555,12 @@
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/content-disposition@2.0.1",
       "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/content-type@2.1.0",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2476,6 +2596,18 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/debug@4.4.3",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/debug@4.4.3",
+      "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/depd@2.0.0",
       "type": "DIRECT"
     },
     {
@@ -2483,12 +2615,6 @@
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/depd@2.0.0",
       "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/express@5.3.0",
-      "origin": "file:///sboms/npm-express.cdx.json",
-      "to": "pkg:npm/depd@2.0.0",
-      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2518,25 +2644,25 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/es-define-property@1.0.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/es-define-property@1.0.1",
-      "type": "UNKNOWN"
-    },
-    {
-      "from": "pkg:npm/express@5.3.0",
-      "origin": "file:///sboms/npm-express.cdx.json",
-      "to": "pkg:npm/es-errors@1.3.0",
-      "type": "UNKNOWN"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/es-errors@1.3.0",
       "type": "INDIRECT"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/es-errors@1.3.0",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2548,13 +2674,13 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/escape-html@1.0.3",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/escape-html@1.0.3",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2590,13 +2716,13 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/fresh@2.0.0",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/fresh@2.0.0",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2650,13 +2776,19 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/http-errors@2.0.1",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/http-errors@2.0.1",
       "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/iconv-lite@0.7.3",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2704,6 +2836,12 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/mime-types@3.0.2",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/mime-types@3.0.2",
       "type": "DIRECT"
     },
     {
@@ -2716,13 +2854,19 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/ms@2.1.3",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/ms@2.1.3",
       "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/negotiator@1.1.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2751,6 +2895,12 @@
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/on-finished@2.4.2",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/once@1.4.0",
       "type": "DIRECT"
     },
@@ -2758,13 +2908,13 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/parseurl@1.3.3",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/parseurl@1.3.3",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2788,6 +2938,12 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/qs@6.17.2",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/express@5.3.0",
+      "origin": "file:///sboms/npm-express.cdx.json",
+      "to": "pkg:npm/range-parser@1.3.0",
       "type": "INDIRECT"
     },
     {
@@ -2799,14 +2955,8 @@
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
-      "to": "pkg:npm/range-parser@1.3.0",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/express@5.3.0",
-      "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/raw-body@3.0.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2818,7 +2968,7 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/safer-buffer@2.1.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2848,13 +2998,13 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/side-channel-list@1.0.1",
-      "type": "UNKNOWN"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/side-channel-list@1.0.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2872,13 +3022,13 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/side-channel-weakmap@1.0.2",
-      "type": "UNKNOWN"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/side-channel-weakmap@1.0.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2890,13 +3040,13 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/statuses@2.0.2",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/statuses@2.0.2",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -2914,13 +3064,13 @@
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/type-is@2.1.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
       "origin": "file:///sboms/npm-express.cdx.json",
       "to": "pkg:npm/unpipe@1.0.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/express@5.3.0",
@@ -3508,13 +3658,13 @@
       "from": "pkg:npm/jsonwebtoken@9.0.3",
       "origin": "file:///sboms/npm-jsonwebtoken.cdx.json",
       "to": "pkg:npm/safe-buffer@5.2.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/jsonwebtoken@9.0.3",
       "origin": "file:///sboms/npm-jsonwebtoken.cdx.json",
       "to": "pkg:npm/safe-buffer@5.2.1",
-      "type": "UNKNOWN"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/jsonwebtoken@9.0.3",
@@ -3616,7 +3766,7 @@
       "from": "pkg:npm/mocha@12.0.3",
       "origin": "file:///sboms/npm-mocha.cdx.json",
       "to": "pkg:npm/argparse@3.0.4",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/mocha@12.0.3",
@@ -3633,14 +3783,14 @@
     {
       "from": "pkg:npm/mocha@12.0.3",
       "origin": "file:///sboms/npm-mocha.cdx.json",
-      "to": "pkg:npm/brace-expansion@5.1.4",
-      "type": "INDIRECT"
+      "to": "pkg:npm/browser-stdout@1.3.1",
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/mocha@12.0.3",
       "origin": "file:///sboms/npm-mocha.cdx.json",
-      "to": "pkg:npm/browser-stdout@1.3.1",
-      "type": "DIRECT"
+      "to": "pkg:npm/chokidar@5.0.0",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/mocha@12.0.3",
@@ -3653,6 +3803,12 @@
       "origin": "file:///sboms/npm-mocha.cdx.json",
       "to": "pkg:npm/debug@4.4.3",
       "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/mocha@12.0.3",
+      "origin": "file:///sboms/npm-mocha.cdx.json",
+      "to": "pkg:npm/debug@4.4.3",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/mocha@12.0.3",
@@ -3670,6 +3826,12 @@
       "from": "pkg:npm/mocha@12.0.3",
       "origin": "file:///sboms/npm-mocha.cdx.json",
       "to": "pkg:npm/gir-root@0.0.0",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/mocha@12.0.3",
+      "origin": "file:///sboms/npm-mocha.cdx.json",
+      "to": "pkg:npm/glob@13.0.7",
       "type": "UNKNOWN"
     },
     {
@@ -3700,19 +3862,19 @@
       "from": "pkg:npm/mocha@12.0.3",
       "origin": "file:///sboms/npm-mocha.cdx.json",
       "to": "pkg:npm/js-yaml@5.6.0",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/mocha@12.0.3",
+      "origin": "file:///sboms/npm-mocha.cdx.json",
+      "to": "pkg:npm/js-yaml@5.6.0",
       "type": "DIRECT"
     },
     {
       "from": "pkg:npm/mocha@12.0.3",
       "origin": "file:///sboms/npm-mocha.cdx.json",
       "to": "pkg:npm/lru-cache@11.6.0",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/mocha@12.0.3",
-      "origin": "file:///sboms/npm-mocha.cdx.json",
-      "to": "pkg:npm/minimatch@10.2.6",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/mocha@12.0.3",
@@ -3723,8 +3885,14 @@
     {
       "from": "pkg:npm/mocha@12.0.3",
       "origin": "file:///sboms/npm-mocha.cdx.json",
+      "to": "pkg:npm/minimatch@10.2.6",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/mocha@12.0.3",
+      "origin": "file:///sboms/npm-mocha.cdx.json",
       "to": "pkg:npm/minipass@7.1.3",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/mocha@12.0.3",
@@ -3736,19 +3904,19 @@
       "from": "pkg:npm/mocha@12.0.3",
       "origin": "file:///sboms/npm-mocha.cdx.json",
       "to": "pkg:npm/ms@2.1.3",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/mocha@12.0.3",
-      "origin": "file:///sboms/npm-mocha.cdx.json",
-      "to": "pkg:npm/ms@2.1.3",
       "type": "DIRECT"
     },
     {
       "from": "pkg:npm/mocha@12.0.3",
       "origin": "file:///sboms/npm-mocha.cdx.json",
+      "to": "pkg:npm/ms@2.1.3",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/mocha@12.0.3",
+      "origin": "file:///sboms/npm-mocha.cdx.json",
       "to": "pkg:npm/path-scurry@2.0.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/mocha@12.0.3",
@@ -3760,7 +3928,7 @@
       "from": "pkg:npm/mocha@12.0.3",
       "origin": "file:///sboms/npm-mocha.cdx.json",
       "to": "pkg:npm/readdirp@5.1.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/mocha@12.0.3",
@@ -3952,13 +4120,7 @@
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/@socket.io/component-emitter@3.1.2",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/socket.io@4.8.4",
-      "origin": "file:///sboms/npm-socket.io.cdx.json",
-      "to": "pkg:npm/@types/cors@2.8.19",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
@@ -3975,44 +4137,26 @@
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
-      "to": "pkg:npm/@types/node@26.6.12",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/socket.io@4.8.4",
-      "origin": "file:///sboms/npm-socket.io.cdx.json",
-      "to": "pkg:npm/@types/ws@8.18.2",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/socket.io@4.8.4",
-      "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/@types/ws@8.18.2",
       "type": "UNKNOWN"
-    },
-    {
-      "from": "pkg:npm/socket.io@4.8.4",
-      "origin": "file:///sboms/npm-socket.io.cdx.json",
-      "to": "pkg:npm/accepts@1.3.9",
-      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/accepts@1.3.9",
       "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/socket.io@4.8.4",
+      "origin": "file:///sboms/npm-socket.io.cdx.json",
+      "to": "pkg:npm/accepts@1.3.9",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/cookie@0.7.2",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/socket.io@4.8.4",
-      "origin": "file:///sboms/npm-socket.io.cdx.json",
-      "to": "pkg:npm/cors@2.8.6",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
@@ -4023,20 +4167,32 @@
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
-      "to": "pkg:npm/debug@4.4.3",
-      "type": "INDIRECT"
+      "to": "pkg:npm/cors@2.8.6",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/debug@4.4.3",
       "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/socket.io@4.8.4",
+      "origin": "file:///sboms/npm-socket.io.cdx.json",
+      "to": "pkg:npm/debug@4.4.3",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/engine.io-parser@5.2.3",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/socket.io@4.8.4",
+      "origin": "file:///sboms/npm-socket.io.cdx.json",
+      "to": "pkg:npm/engine.io@6.6.13",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
@@ -4054,31 +4210,37 @@
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/mime-db@1.52.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/mime-types@2.1.35",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/ms@2.1.3",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/negotiator@0.6.5",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/object-assign@4.1.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/socket.io@4.8.4",
+      "origin": "file:///sboms/npm-socket.io.cdx.json",
+      "to": "pkg:npm/socket.io-adapter@2.5.9",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
@@ -4091,6 +4253,12 @@
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/socket.io-parser@4.2.7",
       "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/socket.io@4.8.4",
+      "origin": "file:///sboms/npm-socket.io.cdx.json",
+      "to": "pkg:npm/socket.io-parser@4.2.7",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
@@ -4108,13 +4276,13 @@
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/vary@1.1.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/socket.io@4.8.4",
       "origin": "file:///sboms/npm-socket.io.cdx.json",
       "to": "pkg:npm/ws@8.23.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/@jridgewell/gen-mapping@0.3.13",
@@ -4383,6 +4551,12 @@
     {
       "from": "pkg:npm/ajv-keywords@5.1.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
+      "to": "pkg:npm/ajv@8.20.0",
+      "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/ajv-keywords@5.1.0",
+      "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/fast-deep-equal@3.1.3",
       "type": "DIRECT"
     },
@@ -4495,6 +4669,12 @@
       "type": "DIRECT"
     },
     {
+      "from": "pkg:npm/minimizer-webpack-plugin@5.16.1",
+      "origin": "file:///sboms/npm-webpack.cdx.json",
+      "to": "pkg:npm/webpack@5.113.0",
+      "type": "DIRECT"
+    },
+    {
       "from": "pkg:npm/schema-utils@4.8.7",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@types/json-schema@7.0.15",
@@ -4516,6 +4696,12 @@
       "from": "pkg:npm/schema-utils@4.8.7",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/ajv@8.20.0",
+      "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/schema-utils@4.8.7",
+      "origin": "file:///sboms/npm-webpack.cdx.json",
+      "to": "pkg:npm/webpack@5.113.0",
       "type": "DIRECT"
     },
     {
@@ -4563,6 +4749,12 @@
     {
       "from": "pkg:npm/update-browserslist-db@1.4.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
+      "to": "pkg:npm/browserslist@4.29.6",
+      "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/update-browserslist-db@1.4.0",
+      "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/escalade@3.2.0",
       "type": "DIRECT"
     },
@@ -4605,12 +4797,6 @@
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/@jridgewell/source-map@0.3.11",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@jridgewell/sourcemap-codec@1.6.0",
       "type": "UNKNOWN"
     },
@@ -4636,7 +4822,7 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@types/json-schema@7.0.15",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4659,44 +4845,26 @@
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/@webassemblyjs/ast@1.14.1",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@webassemblyjs/floating-point-hex-parser@1.13.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@webassemblyjs/helper-api-error@1.13.2",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/@webassemblyjs/helper-buffer@1.14.1",
       "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@webassemblyjs/helper-buffer@1.14.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@webassemblyjs/helper-numbers@1.13.2",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/@webassemblyjs/helper-wasm-bytecode@1.13.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4713,26 +4881,8 @@
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/@webassemblyjs/helper-wasm-section@1.14.1",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/@webassemblyjs/ieee754@1.13.2",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@webassemblyjs/ieee754@1.13.2",
       "type": "UNKNOWN"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/@webassemblyjs/leb128@1.13.2",
-      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4744,7 +4894,13 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@webassemblyjs/utf8@1.13.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/webpack@5.113.0",
+      "origin": "file:///sboms/npm-webpack.cdx.json",
+      "to": "pkg:npm/@webassemblyjs/wasm-edit@1.14.1",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4761,14 +4917,8 @@
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/@webassemblyjs/wasm-gen@1.14.1",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@webassemblyjs/wasm-opt@1.14.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4780,13 +4930,13 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@webassemblyjs/wasm-parser@1.14.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/@webassemblyjs/wast-printer@1.14.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4803,20 +4953,8 @@
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/@xtuc/long@4.2.2",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/acorn@8.19.2",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/ajv-formats@3.0.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4829,18 +4967,6 @@
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/ajv-keywords@5.1.0",
       "type": "UNKNOWN"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/ajv-keywords@5.1.0",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/ajv@8.20.0",
-      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4852,13 +4978,19 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/baseline-browser-mapping@2.11.44",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/browserslist@4.29.6",
       "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/webpack@5.113.0",
+      "origin": "file:///sboms/npm-webpack.cdx.json",
+      "to": "pkg:npm/browserslist@4.29.6",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4870,7 +5002,7 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/caniuse-lite@1.0.30001833",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4882,13 +5014,19 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/commander@2.20.3",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/electron-to-chromium@1.5.506",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/webpack@5.113.0",
+      "origin": "file:///sboms/npm-webpack.cdx.json",
+      "to": "pkg:npm/enhanced-resolve@5.27.2",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4900,7 +5038,7 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/escalade@3.2.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4936,7 +5074,7 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/graceful-fs@4.2.12",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4949,12 +5087,6 @@
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/jest-worker@27.5.1",
       "type": "UNKNOWN"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/jest-worker@27.5.1",
-      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -4978,19 +5110,25 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/minimizer-webpack-plugin@5.16.1",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/webpack@5.113.0",
+      "origin": "file:///sboms/npm-webpack.cdx.json",
+      "to": "pkg:npm/minimizer-webpack-plugin@5.16.1",
       "type": "DIRECT"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/node-releases@2.0.69",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/picocolors@1.1.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -5002,19 +5140,13 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/schema-utils@4.8.7",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/webpack@5.113.0",
-      "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/schema-utils@4.8.7",
       "type": "DIRECT"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
-      "to": "pkg:npm/source-map-support@0.5.21",
-      "type": "INDIRECT"
+      "to": "pkg:npm/schema-utils@4.8.7",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -5044,13 +5176,13 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/tapable@2.3.6",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/terser@5.51.4",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -5062,13 +5194,19 @@
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/update-browserslist-db@1.4.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
       "origin": "file:///sboms/npm-webpack.cdx.json",
       "to": "pkg:npm/watchpack@2.6.4",
       "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/webpack@5.113.0",
+      "origin": "file:///sboms/npm-webpack.cdx.json",
+      "to": "pkg:npm/watchpack@2.6.4",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/webpack@5.113.0",
@@ -5242,7 +5380,7 @@
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/@colors/colors@1.6.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
@@ -5254,13 +5392,13 @@
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/@colors/colors@1.6.1",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/@colors/colors@1.6.1",
-      "type": "DIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
@@ -5271,26 +5409,26 @@
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
+      "to": "pkg:npm/@dabh/diagnostics@2.0.9",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/winston@3.19.0",
+      "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/@so-ric/colorspace@1.1.6",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/@types/triple-beam@1.3.5",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/async@3.2.6",
       "type": "DIRECT"
-    },
-    {
-      "from": "pkg:npm/winston@3.19.0",
-      "origin": "file:///sboms/npm-winston.cdx.json",
-      "to": "pkg:npm/color-convert@3.1.3",
-      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
@@ -5313,32 +5451,26 @@
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
-      "to": "pkg:npm/color-string@2.1.4",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/winston@3.19.0",
-      "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/color@5.0.3",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/enabled@2.0.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/fecha@4.2.3",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/fn.name@1.1.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
@@ -5350,7 +5482,7 @@
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/inherits@2.0.4",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
@@ -5362,7 +5494,7 @@
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/kuler@2.0.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
@@ -5374,13 +5506,19 @@
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/logform@2.7.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/ms@2.1.3",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/winston@3.19.0",
+      "origin": "file:///sboms/npm-winston.cdx.json",
+      "to": "pkg:npm/one-time@1.0.0",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
@@ -5392,31 +5530,31 @@
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/readable-stream@3.6.2",
-      "type": "DIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/readable-stream@3.6.2",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/safe-buffer@5.2.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/winston@3.19.0",
+      "origin": "file:///sboms/npm-winston.cdx.json",
+      "to": "pkg:npm/safe-stable-stringify@2.5.0",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/safe-stable-stringify@2.5.0",
       "type": "DIRECT"
-    },
-    {
-      "from": "pkg:npm/winston@3.19.0",
-      "origin": "file:///sboms/npm-winston.cdx.json",
-      "to": "pkg:npm/safe-stable-stringify@2.5.0",
-      "type": "INDIRECT"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
@@ -5428,19 +5566,13 @@
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/string_decoder@1.4.0",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/text-hex@1.0.0",
-      "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:npm/winston@3.19.0",
-      "origin": "file:///sboms/npm-winston.cdx.json",
-      "to": "pkg:npm/triple-beam@1.4.1",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
@@ -5451,14 +5583,26 @@
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
+      "to": "pkg:npm/triple-beam@1.4.1",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:npm/winston@3.19.0",
+      "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/util-deprecate@1.0.2",
-      "type": "INDIRECT"
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
       "origin": "file:///sboms/npm-winston.cdx.json",
       "to": "pkg:npm/winston-transport@4.9.0",
       "type": "DIRECT"
+    },
+    {
+      "from": "pkg:npm/winston@3.19.0",
+      "origin": "file:///sboms/npm-winston.cdx.json",
+      "to": "pkg:npm/winston-transport@4.9.0",
+      "type": "UNKNOWN"
     },
     {
       "from": "pkg:npm/winston@3.19.0",
@@ -5524,13 +5668,13 @@
       "from": "pkg:pypi/celery@5.7.0",
       "origin": "file:///sboms/pypi-celery.cdx.json",
       "to": "pkg:pypi/click@8.5.1",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:pypi/celery@5.7.0",
       "origin": "file:///sboms/pypi-celery.cdx.json",
       "to": "pkg:pypi/click@8.5.1",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:pypi/celery@5.7.0",
@@ -5584,7 +5728,7 @@
       "from": "pkg:pypi/celery@5.7.0",
       "origin": "file:///sboms/pypi-celery.cdx.json",
       "to": "pkg:pypi/vine@5.1.0",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:pypi/celery@5.7.0",
@@ -5596,7 +5740,7 @@
       "from": "pkg:pypi/celery@5.7.0",
       "origin": "file:///sboms/pypi-celery.cdx.json",
       "to": "pkg:pypi/vine@5.1.0",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:pypi/celery@5.7.0",
@@ -5812,6 +5956,12 @@
       "from": "pkg:pypi/fastapi@0.168.0",
       "origin": "file:///sboms/pypi-fastapi.cdx.json",
       "to": "pkg:pypi/typing-extensions@4.16.0",
+      "type": "UNKNOWN"
+    },
+    {
+      "from": "pkg:pypi/fastapi@0.168.0",
+      "origin": "file:///sboms/pypi-fastapi.cdx.json",
+      "to": "pkg:pypi/typing-extensions@4.16.0",
       "type": "DIRECT"
     },
     {
@@ -5819,12 +5969,6 @@
       "origin": "file:///sboms/pypi-fastapi.cdx.json",
       "to": "pkg:pypi/typing-extensions@4.16.0",
       "type": "INDIRECT"
-    },
-    {
-      "from": "pkg:pypi/fastapi@0.168.0",
-      "origin": "file:///sboms/pypi-fastapi.cdx.json",
-      "to": "pkg:pypi/typing-extensions@4.16.0",
-      "type": "UNKNOWN"
     },
     {
       "from": "pkg:pypi/fastapi@0.168.0",
@@ -5944,13 +6088,13 @@
       "from": "pkg:pypi/flask@3.1.3",
       "origin": "file:///sboms/pypi-flask.cdx.json",
       "to": "pkg:pypi/markupsafe@3.0.4",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:pypi/flask@3.1.3",
       "origin": "file:///sboms/pypi-flask.cdx.json",
       "to": "pkg:pypi/markupsafe@3.0.4",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:pypi/flask@3.1.3",
@@ -6022,13 +6166,13 @@
       "from": "pkg:pypi/httpx@0.29.0",
       "origin": "file:///sboms/pypi-httpx.cdx.json",
       "to": "pkg:pypi/certifi@2026.11.20",
-      "type": "INDIRECT"
+      "type": "DIRECT"
     },
     {
       "from": "pkg:pypi/httpx@0.29.0",
       "origin": "file:///sboms/pypi-httpx.cdx.json",
       "to": "pkg:pypi/certifi@2026.11.20",
-      "type": "DIRECT"
+      "type": "INDIRECT"
     },
     {
       "from": "pkg:pypi/httpx@0.29.0",

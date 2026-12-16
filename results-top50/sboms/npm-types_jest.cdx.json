@@ -2424,13 +2424,6 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/%40types/jest@30.0.0?package-id=5fa4ca78cd284668",
-   "dependsOn": [
-    "pkg:npm/expect@30.5.2?package-id=db7dde2b1cd5645f",
-    "pkg:npm/pretty-format@30.5.1?package-id=a19203f938451709"
-   ]
-  },
-  {
    "ref": "pkg:npm/%40babel/code-frame@7.29.17?package-id=71a8abd8f0c8d887",
    "dependsOn": [
     "pkg:npm/%40babel/helper-validator-identifier@7.29.17?package-id=7b488ae88e531fcf",
@@ -2479,6 +2472,13 @@
    "ref": "pkg:npm/%40types/istanbul-reports@3.0.4?package-id=860c9723652654c9",
    "dependsOn": [
     "pkg:npm/%40types/istanbul-lib-report@3.0.3?package-id=cb15b9592acb3e34"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40types/jest@30.0.0?package-id=5fa4ca78cd284668",
+   "dependsOn": [
+    "pkg:npm/expect@30.5.2?package-id=db7dde2b1cd5645f",
+    "pkg:npm/pretty-format@30.5.1?package-id=a19203f938451709"
    ]
   },
   {
@@ -2588,7 +2588,9 @@
    "dependsOn": [
     "pkg:npm/%40jest/schemas@30.5.0?package-id=6d6ebb14beeb5b2c",
     "pkg:npm/ansi-styles@4.3.0?package-id=d7348151a8592cc2",
-    "pkg:npm/ansi-styles@5.2.0?package-id=218f8392b3a7c957"
+    "pkg:npm/ansi-styles@5.2.0?package-id=218f8392b3a7c957",
+    "pkg:npm/react-is@18.3.1?package-id=756017d5bfb89c54",
+    "pkg:npm/react-is@19.3.1?package-id=b3f9bbcfe3ad2441"
    ]
   },
   {

@@ -998,23 +998,38 @@
    ]
   },
   {
+   "ref": "pkg:npm/icss-utils@5.1.0?package-id=558f7e5b1ef0c1ce",
+   "dependsOn": [
+    "pkg:npm/postcss@8.5.35?package-id=4c83318cdc1736a3"
+   ]
+  },
+  {
+   "ref": "pkg:npm/postcss-modules-extract-imports@3.1.0?package-id=3cd10d765e9251b3",
+   "dependsOn": [
+    "pkg:npm/postcss@8.5.35?package-id=4c83318cdc1736a3"
+   ]
+  },
+  {
    "ref": "pkg:npm/postcss-modules-local-by-default@4.2.0?package-id=1b0398daf3bb68c0",
    "dependsOn": [
     "pkg:npm/icss-utils@5.1.0?package-id=558f7e5b1ef0c1ce",
     "pkg:npm/postcss-selector-parser@7.2.1?package-id=16cf8a1877316f64",
-    "pkg:npm/postcss-value-parser@4.2.0?package-id=d70570520f43a33c"
+    "pkg:npm/postcss-value-parser@4.2.0?package-id=d70570520f43a33c",
+    "pkg:npm/postcss@8.5.35?package-id=4c83318cdc1736a3"
    ]
   },
   {
    "ref": "pkg:npm/postcss-modules-scope@3.2.1?package-id=228a97aab0ecf09a",
    "dependsOn": [
-    "pkg:npm/postcss-selector-parser@7.2.1?package-id=16cf8a1877316f64"
+    "pkg:npm/postcss-selector-parser@7.2.1?package-id=16cf8a1877316f64",
+    "pkg:npm/postcss@8.5.35?package-id=4c83318cdc1736a3"
    ]
   },
   {
    "ref": "pkg:npm/postcss-modules-values@4.0.0?package-id=f6113cc74b47f8bd",
    "dependsOn": [
-    "pkg:npm/icss-utils@5.1.0?package-id=558f7e5b1ef0c1ce"
+    "pkg:npm/icss-utils@5.1.0?package-id=558f7e5b1ef0c1ce",
+    "pkg:npm/postcss@8.5.35?package-id=4c83318cdc1736a3"
    ]
   },
   {

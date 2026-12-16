@@ -1274,27 +1274,6 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/mocha@12.0.3?package-id=4a6864496c90eddb",
-   "dependsOn": [
-    "pkg:npm/browser-stdout@1.3.1?package-id=76b4a3863f3b779e",
-    "pkg:npm/chokidar@5.0.0?package-id=19ee884cf5c45a6d",
-    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
-    "pkg:npm/diff@9.0.0?package-id=38cf72331e9b211a",
-    "pkg:npm/find-up-simple@1.0.1?package-id=62a408c00e0dd602",
-    "pkg:npm/glob@13.0.7?package-id=68d60f76bdd96aa9",
-    "pkg:npm/is-path-inside@4.0.0?package-id=eb497bd870184480",
-    "pkg:npm/is-unicode-supported@0.1.0?package-id=d377e29130e0aad7",
-    "pkg:npm/js-yaml@5.6.0?package-id=37690d883d16943a",
-    "pkg:npm/minimatch@10.2.6?package-id=5107f04f450e2843",
-    "pkg:npm/ms@2.1.3?package-id=bb1077662b3cb7e0",
-    "pkg:npm/picocolors@1.1.1?package-id=9b208867cdc8b323",
-    "pkg:npm/serialize-javascript@7.1.5?package-id=e6991e90d74f4d3d",
-    "pkg:npm/strip-json-comments@5.1.0?package-id=ba45844437d35a09",
-    "pkg:npm/supports-color@8.1.1?package-id=33023633a6985ef5",
-    "pkg:npm/workerpool@10.0.3?package-id=20e0588e9f1402e4"
-   ]
-  },
-  {
    "ref": "pkg:npm/brace-expansion@5.1.4?package-id=cdc9503de98586b3",
    "dependsOn": [
     "pkg:npm/balanced-match@4.0.4?package-id=702d5c544613a42c"
@@ -1336,6 +1315,27 @@
    "ref": "pkg:npm/minimatch@10.2.6?package-id=5107f04f450e2843",
    "dependsOn": [
     "pkg:npm/brace-expansion@5.1.4?package-id=cdc9503de98586b3"
+   ]
+  },
+  {
+   "ref": "pkg:npm/mocha@12.0.3?package-id=4a6864496c90eddb",
+   "dependsOn": [
+    "pkg:npm/browser-stdout@1.3.1?package-id=76b4a3863f3b779e",
+    "pkg:npm/chokidar@5.0.0?package-id=19ee884cf5c45a6d",
+    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
+    "pkg:npm/diff@9.0.0?package-id=38cf72331e9b211a",
+    "pkg:npm/find-up-simple@1.0.1?package-id=62a408c00e0dd602",
+    "pkg:npm/glob@13.0.7?package-id=68d60f76bdd96aa9",
+    "pkg:npm/is-path-inside@4.0.0?package-id=eb497bd870184480",
+    "pkg:npm/is-unicode-supported@0.1.0?package-id=d377e29130e0aad7",
+    "pkg:npm/js-yaml@5.6.0?package-id=37690d883d16943a",
+    "pkg:npm/minimatch@10.2.6?package-id=5107f04f450e2843",
+    "pkg:npm/ms@2.1.3?package-id=bb1077662b3cb7e0",
+    "pkg:npm/picocolors@1.1.1?package-id=9b208867cdc8b323",
+    "pkg:npm/serialize-javascript@7.1.5?package-id=e6991e90d74f4d3d",
+    "pkg:npm/strip-json-comments@5.1.0?package-id=ba45844437d35a09",
+    "pkg:npm/supports-color@8.1.1?package-id=33023633a6985ef5",
+    "pkg:npm/workerpool@10.0.3?package-id=20e0588e9f1402e4"
    ]
   },
   {

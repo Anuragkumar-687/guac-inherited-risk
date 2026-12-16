@@ -10493,28 +10493,6 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/node-sass@9.0.0?package-id=fba071e2d2cafa85",
-   "dependsOn": [
-    "pkg:npm/async-foreach@0.1.3?package-id=8cbaa74d81bfa942",
-    "pkg:npm/chalk@4.1.2?package-id=aaa6fcec50031317",
-    "pkg:npm/cross-spawn@7.1.2?package-id=7c0d679190eefd84",
-    "pkg:npm/gaze@1.1.3?package-id=b3868de2233b12b8",
-    "pkg:npm/get-stdin@4.0.1?package-id=57d476a32bf15f5d",
-    "pkg:npm/glob@7.1.7?package-id=79a725ac025ef2a0",
-    "pkg:npm/glob@7.2.3?package-id=ff0fe4c6f443f1f8",
-    "pkg:npm/glob@8.1.0?package-id=b03a9cea7b3736bb",
-    "pkg:npm/lodash@4.18.1?package-id=ac9c211256bf6980",
-    "pkg:npm/make-fetch-happen@10.2.1?package-id=516f3c604984e6d0",
-    "pkg:npm/make-fetch-happen@9.1.0?package-id=4ea316df03e32d7d",
-    "pkg:npm/meow@9.0.0?package-id=eabf27e218851659",
-    "pkg:npm/nan@2.30.0?package-id=e8d22a614d8c8289",
-    "pkg:npm/node-gyp@8.4.1?package-id=6b0b6d69f6e97284",
-    "pkg:npm/sass-graph@4.0.1?package-id=94c0424af6c2336b",
-    "pkg:npm/stdout-stream@1.4.1?package-id=2b3a4a13e71bb08a",
-    "pkg:npm/true-case-path@2.2.1?package-id=dcc4a4adb14fdc7e"
-   ]
-  },
-  {
    "ref": "pkg:npm/%40babel/code-frame@7.29.17?package-id=71a8abd8f0c8d887",
    "dependsOn": [
     "pkg:npm/%40babel/helper-validator-identifier@7.29.17?package-id=7b488ae88e531fcf",
@@ -11004,6 +10982,7 @@
   {
    "ref": "pkg:npm/minipass-fetch@1.4.1?package-id=6690b601ef12b6e1",
    "dependsOn": [
+    "pkg:npm/encoding@0.1.14?package-id=24dec1d7ce8199d7",
     "pkg:npm/minipass-sized@1.0.3?package-id=58884bdf9701892f",
     "pkg:npm/minipass@3.3.6?package-id=169dab1e07a09d81",
     "pkg:npm/minipass@5.0.0?package-id=f6ac99042a927c8e",
@@ -11013,6 +10992,7 @@
   {
    "ref": "pkg:npm/minipass-fetch@2.1.2?package-id=34475e653fce064d",
    "dependsOn": [
+    "pkg:npm/encoding@0.1.14?package-id=24dec1d7ce8199d7",
     "pkg:npm/minipass-sized@1.0.3?package-id=58884bdf9701892f",
     "pkg:npm/minipass@3.3.6?package-id=169dab1e07a09d81",
     "pkg:npm/minipass@5.0.0?package-id=f6ac99042a927c8e",
@@ -11071,6 +11051,28 @@
     "pkg:npm/semver@7.8.6?package-id=0be4804fb6e23f3b",
     "pkg:npm/tar@6.2.1?package-id=b2e681b3df814ffc",
     "pkg:npm/which@2.0.2?package-id=414763db2a64d1aa"
+   ]
+  },
+  {
+   "ref": "pkg:npm/node-sass@9.0.0?package-id=fba071e2d2cafa85",
+   "dependsOn": [
+    "pkg:npm/async-foreach@0.1.3?package-id=8cbaa74d81bfa942",
+    "pkg:npm/chalk@4.1.2?package-id=aaa6fcec50031317",
+    "pkg:npm/cross-spawn@7.1.2?package-id=7c0d679190eefd84",
+    "pkg:npm/gaze@1.1.3?package-id=b3868de2233b12b8",
+    "pkg:npm/get-stdin@4.0.1?package-id=57d476a32bf15f5d",
+    "pkg:npm/glob@7.1.7?package-id=79a725ac025ef2a0",
+    "pkg:npm/glob@7.2.3?package-id=ff0fe4c6f443f1f8",
+    "pkg:npm/glob@8.1.0?package-id=b03a9cea7b3736bb",
+    "pkg:npm/lodash@4.18.1?package-id=ac9c211256bf6980",
+    "pkg:npm/make-fetch-happen@10.2.1?package-id=516f3c604984e6d0",
+    "pkg:npm/make-fetch-happen@9.1.0?package-id=4ea316df03e32d7d",
+    "pkg:npm/meow@9.0.0?package-id=eabf27e218851659",
+    "pkg:npm/nan@2.30.0?package-id=e8d22a614d8c8289",
+    "pkg:npm/node-gyp@8.4.1?package-id=6b0b6d69f6e97284",
+    "pkg:npm/sass-graph@4.0.1?package-id=94c0424af6c2336b",
+    "pkg:npm/stdout-stream@1.4.1?package-id=2b3a4a13e71bb08a",
+    "pkg:npm/true-case-path@2.2.1?package-id=dcc4a4adb14fdc7e"
    ]
   },
   {

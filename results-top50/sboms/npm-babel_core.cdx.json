@@ -2104,6 +2104,13 @@
  ],
  "dependencies": [
   {
+   "ref": "pkg:npm/%40babel/code-frame@8.1.5?package-id=5a15833f85ebc893",
+   "dependsOn": [
+    "pkg:npm/%40babel/helper-validator-identifier@8.1.5?package-id=8a22e39a7702a042",
+    "pkg:npm/js-tokens@10.0.2?package-id=17fdabf7722dee44"
+   ]
+  },
+  {
    "ref": "pkg:npm/%40babel/core@8.1.7?package-id=bae85ea71712da31",
    "dependsOn": [
     "pkg:npm/%40babel/code-frame@8.1.5?package-id=5a15833f85ebc893",
@@ -2123,13 +2130,6 @@
     "pkg:npm/json5@2.2.3?package-id=1d43f712aa42066e",
     "pkg:npm/obug@3.0.0?package-id=e0e4b225b91901c6",
     "pkg:npm/verkit@0.5.0?package-id=c881ba890fba8ddb"
-   ]
-  },
-  {
-   "ref": "pkg:npm/%40babel/code-frame@8.1.5?package-id=5a15833f85ebc893",
-   "dependsOn": [
-    "pkg:npm/%40babel/helper-validator-identifier@8.1.5?package-id=8a22e39a7702a042",
-    "pkg:npm/js-tokens@10.0.2?package-id=17fdabf7722dee44"
    ]
   },
   {
@@ -2226,6 +2226,7 @@
   {
    "ref": "pkg:npm/update-browserslist-db@1.4.0?package-id=dbf6eb760b8e1019",
    "dependsOn": [
+    "pkg:npm/browserslist@4.29.6?package-id=fcbd6b528a0e576e",
     "pkg:npm/escalade@3.2.0?package-id=2a58ccd5fc44a7b2",
     "pkg:npm/picocolors@1.1.1?package-id=9b208867cdc8b323"
    ]

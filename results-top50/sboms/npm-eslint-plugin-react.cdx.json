@@ -11585,33 +11585,11 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/eslint-plugin-react@7.37.5?package-id=cb29afd9a07c9f8e",
-   "dependsOn": [
-    "pkg:npm/array-includes@3.2.1?package-id=ce25379e04ac6165",
-    "pkg:npm/array.prototype.findlast@1.2.5?package-id=bea4b79a7d86726d",
-    "pkg:npm/array.prototype.flatmap@1.3.3?package-id=39082bca2498b521",
-    "pkg:npm/array.prototype.tosorted@1.1.4?package-id=b2a9110e4efcc257",
-    "pkg:npm/doctrine@2.1.0?package-id=6a31282aec6c810a",
-    "pkg:npm/es-iterator-helpers@1.4.0?package-id=75243dba6e3e6e9d",
-    "pkg:npm/estraverse@5.3.0?package-id=9b8d7f03494d21cb",
-    "pkg:npm/hasown@2.0.4?package-id=ad3baa160b5a466b",
-    "pkg:npm/jsx-ast-utils@3.3.5?package-id=5dd6db1464785562",
-    "pkg:npm/minimatch@3.1.5?package-id=9514b69da6a9a890",
-    "pkg:npm/object.entries@1.1.9?package-id=3b6b459f97b0b2c5",
-    "pkg:npm/object.fromentries@2.0.8?package-id=2ae85dae9a25c7a9",
-    "pkg:npm/object.values@1.2.1?package-id=4f94eeaf6883b154",
-    "pkg:npm/prop-types@15.8.1?package-id=2485766b0114da33",
-    "pkg:npm/resolve@2.0.0-next.7?package-id=53556b245ac81276",
-    "pkg:npm/semver@6.3.2?package-id=c864228e3d39a318",
-    "pkg:npm/string.prototype.matchall@4.1.0?package-id=8553a78bcaff38ec",
-    "pkg:npm/string.prototype.repeat@1.0.0?package-id=bc0e702dafcc1fc4"
-   ]
-  },
-  {
    "ref": "pkg:npm/%40eslint-community/eslint-utils@4.10.1?package-id=3cdb04087c0ca8a6",
    "dependsOn": [
     "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
-    "pkg:npm/eslint-visitor-keys@4.2.1?package-id=86ebaf434de8a421"
+    "pkg:npm/eslint-visitor-keys@4.2.1?package-id=86ebaf434de8a421",
+    "pkg:npm/eslint@9.39.5?package-id=daa310e6abb64d9a"
    ]
   },
   {
@@ -11667,6 +11645,12 @@
     "pkg:npm/%40humanfs/core@0.19.2?package-id=0aa69b00319208ce",
     "pkg:npm/%40humanfs/types@0.15.0?package-id=bbb11ed5c6ff0b5b",
     "pkg:npm/%40humanwhocodes/retry@0.4.3?package-id=0d93bc811a31af26"
+   ]
+  },
+  {
+   "ref": "pkg:npm/acorn-jsx@5.3.2?package-id=ce1cd2bfc526c0fd",
+   "dependsOn": [
+    "pkg:npm/acorn@8.19.2?package-id=9a8c2089c072244b"
    ]
   },
   {
@@ -11991,6 +11975,30 @@
     "pkg:npm/is-callable@1.2.7?package-id=2539a7665cdab499",
     "pkg:npm/is-date-object@1.1.0?package-id=178145996cdd3995",
     "pkg:npm/is-symbol@1.1.1?package-id=1208126218841988"
+   ]
+  },
+  {
+   "ref": "pkg:npm/eslint-plugin-react@7.37.5?package-id=cb29afd9a07c9f8e",
+   "dependsOn": [
+    "pkg:npm/array-includes@3.2.1?package-id=ce25379e04ac6165",
+    "pkg:npm/array.prototype.findlast@1.2.5?package-id=bea4b79a7d86726d",
+    "pkg:npm/array.prototype.flatmap@1.3.3?package-id=39082bca2498b521",
+    "pkg:npm/array.prototype.tosorted@1.1.4?package-id=b2a9110e4efcc257",
+    "pkg:npm/doctrine@2.1.0?package-id=6a31282aec6c810a",
+    "pkg:npm/es-iterator-helpers@1.4.0?package-id=75243dba6e3e6e9d",
+    "pkg:npm/eslint@9.39.5?package-id=daa310e6abb64d9a",
+    "pkg:npm/estraverse@5.3.0?package-id=9b8d7f03494d21cb",
+    "pkg:npm/hasown@2.0.4?package-id=ad3baa160b5a466b",
+    "pkg:npm/jsx-ast-utils@3.3.5?package-id=5dd6db1464785562",
+    "pkg:npm/minimatch@3.1.5?package-id=9514b69da6a9a890",
+    "pkg:npm/object.entries@1.1.9?package-id=3b6b459f97b0b2c5",
+    "pkg:npm/object.fromentries@2.0.8?package-id=2ae85dae9a25c7a9",
+    "pkg:npm/object.values@1.2.1?package-id=4f94eeaf6883b154",
+    "pkg:npm/prop-types@15.8.1?package-id=2485766b0114da33",
+    "pkg:npm/resolve@2.0.0-next.7?package-id=53556b245ac81276",
+    "pkg:npm/semver@6.3.2?package-id=c864228e3d39a318",
+    "pkg:npm/string.prototype.matchall@4.1.0?package-id=8553a78bcaff38ec",
+    "pkg:npm/string.prototype.repeat@1.0.0?package-id=bc0e702dafcc1fc4"
    ]
   },
   {

@@ -1,6 +1,6 @@
 # Inherited supply-chain risk through GUAC: pilot report
 
-147 roots (49 go, 50 npm, 48 pypi), 1473 unique package versions, 968 source repositories.
+147 roots (49 go, 50 npm, 48 pypi), 1687 unique package versions, 967 source repositories.
 
 Definitions: weak = aggregate Scorecard < 5.0 or >= 1 OSV advisory (aliases merged); well-scored root = Scorecard >= 7.0; a check fails at 0-4, and -1 is left out of the denominator.
 
@@ -8,36 +8,36 @@ Definitions: weak = aggregate Scorecard < 5.0 or >= 1 OSV advisory (aliases merg
 
 | Check | go fail (n) | npm fail (n) | pypi fail (n) |
 |---|---:|---:|---:|
-| CII-Best-Practices | 100% (53) | 100% (617) | 96% (113) |
-| Branch-Protection | 89% (27) | 95% (424) | 88% (65) |
-| SAST | 81% (53) | 89% (616) | 78% (113) |
+| CII-Best-Practices | 100% (53) | 100% (681) | 96% (113) |
+| Branch-Protection | 89% (27) | 95% (486) | 88% (65) |
+| SAST | 81% (53) | 90% (680) | 78% (113) |
 | Signed-Releases | 67% (3) | 100% (3) | 57% (37) |
-| Fuzzing | 72% (53) | 98% (617) | 51% (113) |
-| Pinned-Dependencies | 55% (42) | 88% (496) | 74% (108) |
-| Code-Review | 45% (53) | 75% (617) | 58% (111) |
-| Maintained | 68% (53) | 74% (617) | 34% (113) |
-| Token-Permissions | 49% (41) | 71% (496) | 53% (106) |
-| Security-Policy | 68% (53) | 32% (617) | 42% (113) |
-| License | 0% (53) | 1% (617) | 5% (113) |
-| Binary-Artifacts | 0% (53) | 0% (617) | 2% (113) |
-| Dangerous-Workflow | 0% (41) | 0% (496) | 0% (106) |
-| Packaging | 0% (3) | 0% (26) | 0% (44) |
+| Fuzzing | 72% (53) | 98% (681) | 51% (113) |
+| Pinned-Dependencies | 55% (42) | 88% (511) | 74% (108) |
+| Code-Review | 45% (53) | 77% (681) | 58% (111) |
+| Maintained | 68% (53) | 76% (681) | 34% (113) |
+| Token-Permissions | 49% (41) | 72% (511) | 53% (106) |
+| Security-Policy | 68% (53) | 36% (681) | 42% (113) |
+| License | 0% (53) | 1% (681) | 5% (113) |
+| Binary-Artifacts | 0% (53) | 0% (681) | 2% (113) |
+| Dangerous-Workflow | 0% (41) | 0% (511) | 0% (106) |
+| Packaging | 0% (3) | 0% (27) | 0% (44) |
 
 ## Q2. Do well-scored roots inherit weak dependencies? (GUAC view)
 
 | Root | Score | Deps | Weak | Vulnerable | Unknown | Shallowest weak |
 |---|---:|---:|---:|---:|---:|---:|
-| typescript@7.0.2 | 8.2 | 0 | 0 | 0 | 0 | – |
+| typescript@7.0.2 | 8.2 | 20 | 0 | 0 | 0 | – |
 | mocha@12.0.3 | 7.3 | 24 | 16 | 2 | 3 | 1 |
 | @babel/core@8.1.7 | 7.2 | 38 | 12 | 0 | 8 | 1 |
 | lodash@4.18.1 | 7.5 | 0 | 0 | 0 | 0 | – |
-| @babel/preset-env@8.1.5 | 7.2 | 110 | 20 | 0 | 7 | 1 |
+| @babel/preset-env@8.1.5 | 7.2 | 119 | 23 | 0 | 9 | 1 |
 | babel-core@6.26.3 | 7.2 | 49 | 27 | 2 | 8 | 1 |
-| babel-cli@6.26.0 | 7.2 | 65 | 38 | 3 | 10 | 1 |
+| babel-cli@6.26.0 | 7.2 | 187 | 138 | 8 | 29 | 1 |
 | axios@1.22.0 | 7.7 | 25 | 8 | 0 | 14 | 1 |
 | express@5.3.0 | 8.5 | 64 | 18 | 0 | 16 | 1 |
 | babel-preset-es2015@6.24.1 | 7.2 | 65 | 21 | 1 | 3 | 2 |
-| @babel/cli@8.1.7 | 7.2 | 14 | 4 | 0 | 5 | 1 |
+| @babel/cli@8.1.7 | 7.2 | 49 | 15 | 0 | 10 | 1 |
 | commander@15.1.0 | 7.5 | 0 | 0 | 0 | 0 | – |
 | numpy@2.5.5 | 7.6 | 0 | 0 | 0 | 0 | – |
 | requests@2.34.2 | 8.2 | 4 | 0 | 0 | 1 | – |
@@ -73,8 +73,8 @@ Well-scored roots with at least one weak dependency, for different cut-offs (GUA
 
 | Well-scored at | weak < 4 | weak < 5 | weak < 6 |
 |---|---:|---:|---:|
-| >= 6 | 25/64 · 21/59 | 34/64 · 27/59 | 37/64 · 29/59 |
-| >= 7 | 14/37 · 11/37 | 20/37 · 16/37 | 22/37 · 17/37 |
+| >= 6 | 25/64 · 22/59 | 34/64 · 28/59 | 37/64 · 30/59 |
+| >= 7 | 14/37 · 12/37 | 20/37 · 17/37 | 22/37 · 18/37 |
 | >= 8 | 3/12 · 4/15 | 6/12 · 7/15 | 7/12 · 8/15 |
 
 ## Components the SBOM lists but does not link to the root
@@ -84,30 +84,28 @@ Packages present in an SBOM but not reachable from its root through `dependsOn`,
 | Ecosystem | Roots with gaps | Unlinked / listed components |
 |---|---:|---:|
 | go | 0 of 49 | 0 / 59 |
-| npm | 25 of 50 | 1283 / 3276 |
+| npm | 0 of 50 | 0 / 3276 |
 | pypi | 0 of 48 | 0 / 215 |
-
-Most affected roots: ts-jest@29.4.15 (299 unlinked, 139 weak), babel-cli@6.26.0 (122 unlinked, 100 weak), eslint-plugin-react@7.37.5 (80 unlinked, 44 weak), eslint-plugin-import@2.32.0 (77 unlinked, 43 weak), eslint-plugin-prettier@5.5.7 (77 unlinked, 33 weak), eslint-config-prettier@10.2.0 (76 unlinked, 33 weak), babel-eslint@10.1.0 (72 unlinked, 31 weak), @typescript-eslint/parser@8.75.0 (69 unlinked, 31 weak).
 
 ## Q3. Shared weak points (GUAC view)
 
 | Package | Roots depending on it | Why weak |
 |---|---:|---|
-| npm/picocolors | 13 | scorecard 3.2 |
-| npm/js-tokens | 12 | scorecard 2.9 |
-| npm/supports-color | 11 | scorecard 4.2 |
-| npm/ansi-styles | 9 | scorecard 4 |
-| npm/chalk | 9 | scorecard 4.6 |
-| npm/function-bind | 9 | scorecard 4.5 |
-| npm/hasown | 9 | scorecard 4 |
-| npm/escape-string-regexp | 8 | scorecard 3.7 |
-| npm/esutils | 8 | scorecard 2.3 |
-| npm/jsesc | 8 | scorecard 2.1 |
-| npm/@jridgewell/resolve-uri | 7 | scorecard 2.8 |
-| npm/ansi-regex | 7 | scorecard 3.8 |
-| npm/escalade | 7 | scorecard 2.9 |
-| npm/graceful-fs | 7 | scorecard 3.4 |
-| npm/has-flag | 7 | scorecard 3.6 |
+| npm/picocolors | 18 | scorecard 3.2 |
+| npm/escape-string-regexp | 16 | scorecard 3.7 |
+| npm/supports-color | 16 | scorecard 4.2 |
+| npm/js-tokens | 15 | scorecard 2.9 |
+| npm/esutils | 13 | scorecard 2.3 |
+| npm/is-extglob | 13 | scorecard 3 |
+| npm/is-glob | 13 | scorecard 3.6 |
+| npm/isexe | 13 | scorecard 4.5 |
+| npm/acorn | 12 | scorecard 4.9 |
+| npm/ajv | 12 | scorecard 4.8 |
+| npm/ansi-styles | 12 | scorecard 4 |
+| npm/chalk | 12 | scorecard 4.6 |
+| npm/cross-spawn | 12 | scorecard 3.2 |
+| npm/escalade | 12 | scorecard 2.9 |
+| npm/fast-deep-equal | 12 | scorecard 2.3 |
 
 ## Does going through GUAC change the answers?
 
@@ -116,8 +114,8 @@ Same graph, two sources of enrichment: GUAC's built-in deps.dev and OSV enrichme
 - **Scorecard freshness.** GUAC's Scorecards (from deps.dev) have a median age of 112 days, against 14 days for the Scorecard API (as of 2026-12-14). For 761 of 776 repos the API result is more than 30 days newer.
 - **Scores move.** The median absolute difference is 0.1, but 94 repos differ by a point or more and 47 cross the weak threshold.
 - **Question 2 changes.** 25 of 147 roots change either their well-scored status or whether they have a weak dependency: mocha@12.0.3, webpack@5.113.0, @babel/core@8.1.7, chai@6.3.0, lodash@4.18.1, @babel/preset-env@8.1.5, babel-core@6.26.3, rollup@4.70.2, @typescript-eslint/eslint-plugin@8.75.0, @typescript-eslint/parser@8.75.0, babel-cli@6.26.0, babel-preset-es2015@6.24.1, @babel/cli@8.1.7, pandas@3.1.2, scipy@1.18.1, tqdm@4.70.1, pydantic@2.14.4, aiohttp@3.14.5, importlib-metadata@10.2.0, pillow@13.0.0, tox@4.68.3, build@1.6.1, go.uber.org/atomic@v1.12.0, go.uber.org/zap@v1.28.0, github.com/klauspost/compress@v1.20.5.
-- **Coverage.** Of 968 mapped repos: 776 have a Scorecard in both, 71 only through deps.dev, 12 only in the API, 109 in neither.
-- **Lost source links.** 138 package versions have no source repository in GUAC (4 go, 111 npm, 23 pypi), so they show up as unknown.
-- **Alias double counting.** GUAC stores 60 vulnerability IDs that collapse to 59 distinct advisories once OSV aliases are merged.
+- **Coverage.** Of 967 mapped repos: 776 have a Scorecard in both, 71 only through deps.dev, 11 only in the API, 109 in neither.
+- **Lost source links.** 151 package versions have no source repository in GUAC (4 go, 124 npm, 23 pypi), so they show up as unknown.
+- **Alias double counting.** GUAC stores 66 vulnerability IDs that collapse to 65 distinct advisories once OSV aliases are merged.
 - **OSV agreement.** 0 packages disagree between GUAC's OSV enrichment and a direct OSV query.
 - **Edges.** Every SBOM's declared edges came back out of GUAC unchanged.

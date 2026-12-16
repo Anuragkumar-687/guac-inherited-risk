@@ -326,17 +326,18 @@
  ],
  "dependencies": [
   {
+   "ref": "pkg:npm/gir-root@0.0.0?package-id=10dc658cf16e3b63",
+   "dependsOn": [
+    "pkg:npm/lint-staged@17.7.0?package-id=b852aa134318e3c3"
+   ]
+  },
+  {
    "ref": "pkg:npm/lint-staged@17.7.0?package-id=b852aa134318e3c3",
    "dependsOn": [
     "pkg:npm/picomatch@4.0.7?package-id=d27ea56c3adb6f6f",
     "pkg:npm/string-argv@0.4.0?package-id=c478d51c3b6a60b8",
-    "pkg:npm/tinyexec@1.5.1?package-id=08b8c62a06f25448"
-   ]
-  },
-  {
-   "ref": "pkg:npm/gir-root@0.0.0?package-id=10dc658cf16e3b63",
-   "dependsOn": [
-    "pkg:npm/lint-staged@17.7.0?package-id=b852aa134318e3c3"
+    "pkg:npm/tinyexec@1.5.1?package-id=08b8c62a06f25448",
+    "pkg:npm/yaml@2.9.1?package-id=6c27379240c744b9"
    ]
   }
  ]

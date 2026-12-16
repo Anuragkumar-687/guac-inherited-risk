@@ -4858,20 +4858,6 @@
  ],
  "dependencies": [
   {
-   "ref": "pkg:npm/%40typescript-eslint/eslint-plugin@8.75.0?package-id=aa8dc25156ed8db8",
-   "dependsOn": [
-    "pkg:npm/%40eslint-community/regexpp@4.12.4?package-id=c2066f42c86f95f0",
-    "pkg:npm/%40typescript-eslint/scope-manager@8.75.0?package-id=f7152462506dc8ae",
-    "pkg:npm/%40typescript-eslint/type-utils@8.75.0?package-id=2d0efd1a90224958",
-    "pkg:npm/%40typescript-eslint/utils@8.75.0?package-id=e1f8d896df2f3d57",
-    "pkg:npm/%40typescript-eslint/visitor-keys@8.75.0?package-id=134012247e69740b",
-    "pkg:npm/ignore@5.3.2?package-id=003647bf04ac7b3e",
-    "pkg:npm/ignore@7.0.17?package-id=f08d98e8c5065c78",
-    "pkg:npm/natural-compare@1.4.0?package-id=da3a9ae8896b29c2",
-    "pkg:npm/ts-api-utils@2.5.0?package-id=ae72f17b6951bc05"
-   ]
-  },
-  {
    "ref": "pkg:npm/%40cacheable/memory@2.2.0?package-id=7df1212734813034",
    "dependsOn": [
     "pkg:npm/%40cacheable/utils@2.5.0?package-id=fecfb4351671fce4",
@@ -4892,7 +4878,8 @@
    "ref": "pkg:npm/%40eslint-community/eslint-utils@4.10.1?package-id=3cdb04087c0ca8a6",
    "dependsOn": [
     "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
-    "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf"
+    "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf",
+    "pkg:npm/eslint@10.17.0?package-id=dab2d2a9bde39edc"
    ]
   },
   {
@@ -4941,7 +4928,25 @@
    "dependsOn": [
     "pkg:npm/hashery@1.5.1?package-id=4388c761d063d97d",
     "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
-    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376"
+    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376",
+    "pkg:npm/keyv@5.6.0?package-id=c4dc93e9e18af7dc"
+   ]
+  },
+  {
+   "ref": "pkg:npm/%40typescript-eslint/eslint-plugin@8.75.0?package-id=aa8dc25156ed8db8",
+   "dependsOn": [
+    "pkg:npm/%40eslint-community/regexpp@4.12.4?package-id=c2066f42c86f95f0",
+    "pkg:npm/%40typescript-eslint/parser@8.75.0?package-id=7c83dab628739b0b",
+    "pkg:npm/%40typescript-eslint/scope-manager@8.75.0?package-id=f7152462506dc8ae",
+    "pkg:npm/%40typescript-eslint/type-utils@8.75.0?package-id=2d0efd1a90224958",
+    "pkg:npm/%40typescript-eslint/utils@8.75.0?package-id=e1f8d896df2f3d57",
+    "pkg:npm/%40typescript-eslint/visitor-keys@8.75.0?package-id=134012247e69740b",
+    "pkg:npm/eslint@10.17.0?package-id=dab2d2a9bde39edc",
+    "pkg:npm/ignore@5.3.2?package-id=003647bf04ac7b3e",
+    "pkg:npm/ignore@7.0.17?package-id=f08d98e8c5065c78",
+    "pkg:npm/natural-compare@1.4.0?package-id=da3a9ae8896b29c2",
+    "pkg:npm/ts-api-utils@2.5.0?package-id=ae72f17b6951bc05",
+    "pkg:npm/typescript@6.0.3?package-id=05478577af159d4e"
    ]
   },
   {
@@ -4951,7 +4956,9 @@
     "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
     "pkg:npm/%40typescript-eslint/typescript-estree@8.75.0?package-id=053ff280cdc69151",
     "pkg:npm/%40typescript-eslint/visitor-keys@8.75.0?package-id=134012247e69740b",
-    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062"
+    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
+    "pkg:npm/eslint@10.17.0?package-id=dab2d2a9bde39edc",
+    "pkg:npm/typescript@6.0.3?package-id=05478577af159d4e"
    ]
   },
   {
@@ -4959,7 +4966,8 @@
    "dependsOn": [
     "pkg:npm/%40typescript-eslint/tsconfig-utils@8.75.0?package-id=9c8e2a342912948b",
     "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
-    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062"
+    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
+    "pkg:npm/typescript@6.0.3?package-id=05478577af159d4e"
    ]
   },
   {
@@ -4970,13 +4978,21 @@
    ]
   },
   {
+   "ref": "pkg:npm/%40typescript-eslint/tsconfig-utils@8.75.0?package-id=9c8e2a342912948b",
+   "dependsOn": [
+    "pkg:npm/typescript@6.0.3?package-id=05478577af159d4e"
+   ]
+  },
+  {
    "ref": "pkg:npm/%40typescript-eslint/type-utils@8.75.0?package-id=2d0efd1a90224958",
    "dependsOn": [
     "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
     "pkg:npm/%40typescript-eslint/typescript-estree@8.75.0?package-id=053ff280cdc69151",
     "pkg:npm/%40typescript-eslint/utils@8.75.0?package-id=e1f8d896df2f3d57",
     "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
-    "pkg:npm/ts-api-utils@2.5.0?package-id=ae72f17b6951bc05"
+    "pkg:npm/eslint@10.17.0?package-id=dab2d2a9bde39edc",
+    "pkg:npm/ts-api-utils@2.5.0?package-id=ae72f17b6951bc05",
+    "pkg:npm/typescript@6.0.3?package-id=05478577af159d4e"
    ]
   },
   {
@@ -4990,7 +5006,8 @@
     "pkg:npm/minimatch@11.0.12?package-id=5574a65f0f79f943",
     "pkg:npm/semver@7.8.6?package-id=0be4804fb6e23f3b",
     "pkg:npm/tinyglobby@0.2.17?package-id=bb22278e2058089b",
-    "pkg:npm/ts-api-utils@2.5.0?package-id=ae72f17b6951bc05"
+    "pkg:npm/ts-api-utils@2.5.0?package-id=ae72f17b6951bc05",
+    "pkg:npm/typescript@6.0.3?package-id=05478577af159d4e"
    ]
   },
   {
@@ -4999,7 +5016,9 @@
     "pkg:npm/%40eslint-community/eslint-utils@4.10.1?package-id=3cdb04087c0ca8a6",
     "pkg:npm/%40typescript-eslint/scope-manager@8.75.0?package-id=f7152462506dc8ae",
     "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
-    "pkg:npm/%40typescript-eslint/typescript-estree@8.75.0?package-id=053ff280cdc69151"
+    "pkg:npm/%40typescript-eslint/typescript-estree@8.75.0?package-id=053ff280cdc69151",
+    "pkg:npm/eslint@10.17.0?package-id=dab2d2a9bde39edc",
+    "pkg:npm/typescript@6.0.3?package-id=05478577af159d4e"
    ]
   },
   {
@@ -5008,6 +5027,12 @@
     "pkg:npm/%40typescript-eslint/types@8.75.0?package-id=c2330a8899fa14bd",
     "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
     "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf"
+   ]
+  },
+  {
+   "ref": "pkg:npm/acorn-jsx@5.3.2?package-id=ce1cd2bfc526c0fd",
+   "dependsOn": [
+    "pkg:npm/acorn@8.19.2?package-id=9a8c2089c072244b"
    ]
   },
   {
@@ -5107,6 +5132,12 @@
    "ref": "pkg:npm/esquery@1.7.0?package-id=91d7a515c5c689da",
    "dependsOn": [
     "pkg:npm/estraverse@5.3.0?package-id=9b8d7f03494d21cb"
+   ]
+  },
+  {
+   "ref": "pkg:npm/fdir@6.5.0?package-id=4d9064c107e69a4e",
+   "dependsOn": [
+    "pkg:npm/picomatch@4.0.7?package-id=d27ea56c3adb6f6f"
    ]
   },
   {
@@ -5223,6 +5254,12 @@
    "dependsOn": [
     "pkg:npm/fdir@6.5.0?package-id=4d9064c107e69a4e",
     "pkg:npm/picomatch@4.0.7?package-id=d27ea56c3adb6f6f"
+   ]
+  },
+  {
+   "ref": "pkg:npm/ts-api-utils@2.5.0?package-id=ae72f17b6951bc05",
+   "dependsOn": [
+    "pkg:npm/typescript@6.0.3?package-id=05478577af159d4e"
    ]
   },
   {

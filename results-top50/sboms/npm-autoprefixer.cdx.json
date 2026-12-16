@@ -845,7 +845,8 @@
     "pkg:npm/caniuse-lite@1.0.30001833?package-id=9195b35015d06ace",
     "pkg:npm/fraction.js@5.3.4?package-id=f45608cb782e3ae1",
     "pkg:npm/picocolors@1.1.1?package-id=9b208867cdc8b323",
-    "pkg:npm/postcss-value-parser@4.2.0?package-id=d70570520f43a33c"
+    "pkg:npm/postcss-value-parser@4.2.0?package-id=d70570520f43a33c",
+    "pkg:npm/postcss@8.5.35?package-id=4c83318cdc1736a3"
    ]
   },
   {
@@ -875,6 +876,7 @@
   {
    "ref": "pkg:npm/update-browserslist-db@1.4.0?package-id=dbf6eb760b8e1019",
    "dependsOn": [
+    "pkg:npm/browserslist@4.29.6?package-id=fcbd6b528a0e576e",
     "pkg:npm/escalade@3.2.0?package-id=2a58ccd5fc44a7b2",
     "pkg:npm/picocolors@1.1.1?package-id=9b208867cdc8b323"
    ]

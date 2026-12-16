@@ -1503,17 +1503,17 @@
  ],
  "dependencies": [
   {
+   "ref": "pkg:npm/agent-base@6.0.2?package-id=12d1ed2dd95a1a7c",
+   "dependsOn": [
+    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062"
+   ]
+  },
+  {
    "ref": "pkg:npm/axios@1.22.0?package-id=16b30c02732cd95d",
    "dependsOn": [
     "pkg:npm/follow-redirects@1.16.3?package-id=b7abd8f730b351c8",
     "pkg:npm/form-data@4.0.7?package-id=3b223fd8ce2d2018",
     "pkg:npm/https-proxy-agent@5.0.1?package-id=ac843d04db23cee1"
-   ]
-  },
-  {
-   "ref": "pkg:npm/agent-base@6.0.2?package-id=12d1ed2dd95a1a7c",
-   "dependsOn": [
-    "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062"
    ]
   },
   {
