@@ -56,6 +56,36 @@ def render(result: dict, roots: list[dict]) -> str:
     out += ["", f"{pct(sum(1 for r in well if r['weak']), len(well))} well-scored roots have at least one weak "
             f"dependency; {pct(sum(1 for r in well if r['vulnerable']), len(well))} have a dependency with a known OSV advisory.", ""]
 
+    sens = result.get("q2_threshold_sensitivity")
+    if sens:
+        out += ["### How the answer depends on the thresholds", "",
+                "Well-scored roots with at least one weak dependency, for different cut-offs "
+                "(GUAC Scorecards / Scorecard API):", "",
+                "| Well-scored at | weak < 4 | weak < 5 | weak < 6 |", "|---|---:|---:|---:|"]
+        for well in sorted({row["well_at_least"] for row in sens["guac"]}):
+            cells = []
+            for weak in (4.0, 5.0, 6.0):
+                g = next(x for x in sens["guac"] if x["well_at_least"] == well and x["weak_below"] == weak)
+                a = next(x for x in sens["api"] if x["well_at_least"] == well and x["weak_below"] == weak)
+                cells.append(f"{g['with_weak_dep']}/{g['well_scored']} · {a['with_weak_dep']}/{a['well_scored']}")
+            out.append(f"| >= {well:g} | " + " | ".join(cells) + " |")
+        out.append("")
+
+    gaps = result.get("sbom_gaps")
+    if gaps and gaps["by_ecosystem"]:
+        out += ["## Components the SBOM lists but does not link to the root", "",
+                "Packages present in an SBOM but not reachable from its root through `dependsOn`, so they fall "
+                "outside the tree used above. Syft links npm packages through `dependencies` only, so peer and "
+                "optional dependencies that npm installs are listed without an edge.", "",
+                "| Ecosystem | Roots with gaps | Unlinked / listed components |", "|---|---:|---:|"]
+        for eco, g in sorted(gaps["by_ecosystem"].items()):
+            out.append(f"| {eco} | {g['roots_with_gaps']} of {g['roots']} | {g['unlinked']} / {g['components']} |")
+        top = gaps["roots"][:8]
+        if top:
+            out += ["", "Most affected roots: " + ", ".join(
+                f"{short(x['root'])} ({x['unlinked']} unlinked, {x['unlinked_weak']} weak)" for x in top) + "."]
+        out.append("")
+
     out += ["## Q3. Shared weak points (GUAC view)", "", "| Package | Roots depending on it | Why weak |", "|---|---:|---|"]
     for row in result["q3_guac"]:
         out.append(f"| {row['package'][4:]} | {row['roots']} | {row['reason']} |")
@@ -69,7 +99,8 @@ def render(result: dict, roots: list[dict]) -> str:
         "Scorecard API and OSV directly.",
         "",
         f"- **Scorecard freshness.** GUAC's Scorecards (from deps.dev) have a median age of "
-        f"{x['guac_scorecard_age_days_median']} days, against {x['api_scorecard_age_days_median']} days for the Scorecard API. "
+        f"{x['guac_scorecard_age_days_median']:g} days, against {x['api_scorecard_age_days_median']:g} days for the Scorecard API "
+        f"(as of {x['as_of']}). "
         f"For {x['api_newer_by_days']['over_30']} of {cov['both']} repos the API result is more than 30 days newer.",
         f"- **Scores move.** The median absolute difference is {x['score_abs_delta']['median']}, but "
         f"{x['score_abs_delta']['at_least_1']} repos differ by a point or more and {len(x['weak_flips'])} cross the "

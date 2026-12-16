@@ -134,7 +134,9 @@ def step_direct() -> None:
 def step_analyze() -> None:
     roots = load("roots.lock.json")
     edges = {r["origin"]: r["sbom_edges"] for r in roots}
-    result = analyze.analyze(roots, load("snapshot.json"), load("direct.json"), edges)
+    sboms = {r["origin"]: json.loads(p.read_text())
+             for r in roots if (p := RESULTS / "sboms" / Path(r["origin"]).name).exists()}
+    result = analyze.analyze(roots, load("snapshot.json"), load("direct.json"), edges, sboms)
     save("analysis.json", result)
     (RESULTS / "report.md").write_text(report.render(result, roots))
     print(f"wrote {RESULTS / 'report.md'}")

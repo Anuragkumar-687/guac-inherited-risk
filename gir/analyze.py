@@ -17,6 +17,8 @@ from collections import Counter, defaultdict, deque
 from datetime import date
 from statistics import median
 
+from .guac import purl_key
+
 WEAK = 5.0
 WELL = 7.0
 
@@ -85,9 +87,9 @@ class View:
         ids = self.vulns.get(purl)
         return None if ids is None else alias_groups(ids, self.aliases)
 
-    def status(self, purl: str) -> str:
+    def status(self, purl: str, weak_below: float = WEAK) -> str:
         card = self.card(purl)
-        if (self.vuln_count(purl) or 0) > 0 or (card and card["score"] < WEAK):
+        if (self.vuln_count(purl) or 0) > 0 or (card and card["score"] < weak_below):
             return "weak"
         return "ok" if card else "unknown"
 
@@ -138,6 +140,56 @@ def q2_roots(roots: list[dict], trees: dict[str, dict[str, int]], view: View) ->
     return rows
 
 
+def sensitivity(roots: list[dict], trees: dict[str, dict[str, int]], view: View,
+                weak_cuts=(4.0, 5.0, 6.0), well_cuts=(6.0, 7.0, 8.0)) -> list[dict]:
+    """How the question 2 answer moves with the two thresholds."""
+    rows = []
+    for well in well_cuts:
+        well_roots = [r for r in roots if (c := view.card(r["purl"])) and c["score"] >= well]
+        for weak in weak_cuts:
+            hit = sum(1 for r in well_roots
+                      if any(view.status(p, weak) == "weak" for p in trees[r["purl"]] if p != r["purl"]))
+            rows.append({"well_at_least": well, "weak_below": weak, "well_scored": len(well_roots),
+                         "with_weak_dep": hit})
+    return rows
+
+
+def sbom_gaps(roots: list[dict], sboms: dict[str, dict], trees: dict[str, dict[str, int]], view: View) -> dict:
+    """Components listed in an SBOM but not reachable from its root through dependsOn.
+
+    Syft links npm packages through `dependencies` only, so peer and optional dependencies that
+    npm installs (eslint for eslint plugins, fsevents, platform binaries) are listed without an edge
+    and fall outside the root's tree.
+    """
+    per_root, by_eco = [], defaultdict(lambda: {"roots": 0, "roots_with_gaps": 0, "components": 0, "unlinked": 0})
+    for r in roots:
+        bom = sboms.get(r["origin"])
+        if bom is None:
+            continue
+        root_ref = bom["metadata"]["component"].get("bom-ref")
+        comps = {c["bom-ref"]: c for c in bom.get("components", [])
+                 if c.get("purl") and not c["purl"].startswith(("pkg:golang/stdlib", f"pkg:{r['ecosystem']}/gir-root"))
+                 and c["bom-ref"] != root_ref}
+        adj = {d["ref"]: d.get("dependsOn", []) for d in bom.get("dependencies", [])}
+        seen, stack = {root_ref}, [root_ref]
+        while stack:
+            for nxt in adj.get(stack.pop(), []):
+                if nxt not in seen:
+                    seen.add(nxt)
+                    stack.append(nxt)
+        unlinked = {purl_key(c["purl"]) for ref, c in comps.items() if ref not in seen} - set(trees[r["purl"]])
+        eco = by_eco[r["ecosystem"]]
+        eco["roots"] += 1
+        eco["components"] += len(comps)
+        eco["unlinked"] += len(unlinked)
+        eco["roots_with_gaps"] += bool(unlinked)
+        if unlinked:
+            per_root.append({"root": r["purl"], "unlinked": len(unlinked),
+                             "unlinked_weak": sum(1 for p in unlinked if view.status(p) == "weak")})
+    per_root.sort(key=lambda x: -x["unlinked"])
+    return {"by_ecosystem": dict(by_eco), "roots": per_root}
+
+
 def q3_shared(roots: list[dict], trees: dict[str, dict[str, int]], view: View, top: int = 15) -> list[dict]:
     users: dict[str, set[str]] = defaultdict(set)
     reason: dict[str, str] = {}
@@ -159,7 +211,7 @@ def days_between(a: str, b: str) -> int:
     return (date.fromisoformat(b) - date.fromisoformat(a)).days
 
 
-def crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edges) -> dict:
+def crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edges, as_of: str) -> dict:
     repos = sorted(set(snapshot["sources"].values()))
     g, d = guac_view.cards, direct_view.cards
     both = [r for r in repos if r in g and r in d]
@@ -194,6 +246,7 @@ def crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edge
 
     packages_without_source = [p for p in queryable if not guac_view.repo(p)]
     return {
+        "as_of": as_of,
         "repos_mapped": len(repos),
         "packages": len(queryable),
         "packages_without_source": len(packages_without_source),
@@ -204,8 +257,8 @@ def crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edge
             "api_only": sum(1 for r in repos if r in d and r not in g),
             "neither": sum(1 for r in repos if r not in g and r not in d),
         },
-        "guac_scorecard_age_days_median": median(days_between(g[r]["date"], date.today().isoformat()) for r in g) if g else None,
-        "api_scorecard_age_days_median": median(days_between(d[r]["date"], date.today().isoformat()) for r in d) if d else None,
+        "guac_scorecard_age_days_median": median(days_between(g[r]["date"], as_of) for r in g) if g else None,
+        "api_scorecard_age_days_median": median(days_between(d[r]["date"], as_of) for r in d) if d else None,
         "api_newer_by_days": {"median": median(lag) if lag else None, "max": max(lag) if lag else None,
                               "over_30": sum(1 for x in lag if x > 30)},
         "score_abs_delta": {"median": round(median(delta), 2) if delta else None,
@@ -219,10 +272,15 @@ def crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edge
     }
 
 
-def analyze(roots: list[dict], snapshot: dict, direct: dict, sbom_edges: dict[str, int]) -> dict:
+def analyze(roots: list[dict], snapshot: dict, direct: dict, sbom_edges: dict[str, int],
+            sboms: dict[str, dict] | None = None) -> dict:
     trees = {r["purl"]: tree(snapshot["edges"], r["origin"], r["purl"]) for r in roots}
     guac_view = View(snapshot, snapshot["scorecards"], snapshot["vulns"], direct["aliases"])
     direct_view = View(snapshot, direct["scorecards"], direct["vulns"], direct["aliases"])
+
+    # Ages are measured against the day the Scorecard API was queried (its newest result),
+    # so rerunning the analysis later gives the same numbers.
+    as_of = max((c["date"] for c in direct["scorecards"].values() if c), default=date.today().isoformat())
 
     by_eco: dict[str, set[str]] = defaultdict(set)
     for r in roots:
@@ -235,5 +293,8 @@ def analyze(roots: list[dict], snapshot: dict, direct: dict, sbom_edges: dict[st
         "q1_checks_api": q1_checks(by_eco, direct_view),
         "q2_guac": q2_roots(roots, trees, guac_view),
         "q3_guac": q3_shared(roots, trees, guac_view),
-        "crosscheck": crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edges),
+        "q2_threshold_sensitivity": {"guac": sensitivity(roots, trees, guac_view),
+                                     "api": sensitivity(roots, trees, direct_view)},
+        "sbom_gaps": sbom_gaps(roots, sboms or {}, trees, guac_view),
+        "crosscheck": crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edges, as_of),
     }

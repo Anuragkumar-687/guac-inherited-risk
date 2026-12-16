@@ -139,3 +139,29 @@ class ScorecardCasingTest(unittest.TestCase):
         cards, respelled = direct.scorecards(["github.com/vercel/ms"], fetch, lookup=lookup, today=date(2026, 12, 14))
         self.assertEqual(cards["github.com/vercel/ms"]["score"], 5.0)
         self.assertEqual(respelled, {})
+
+
+class DesignQuestionTest(unittest.TestCase):
+    def setUp(self):
+        self.snapshot = {"sources": {"pkg:npm/root@1.0.0": "github.com/o/root", "pkg:npm/a@1.0.0": "github.com/o/a",
+                                     "pkg:npm/peer@1.0.0": "github.com/o/peer"}}
+        cards = {"github.com/o/root": {"score": 7.5, "checks": {}}, "github.com/o/a": {"score": 4.5, "checks": {}},
+                 "github.com/o/peer": {"score": 2.0, "checks": {}}}
+        self.view = analyze.View(self.snapshot, cards, {}, {})
+        self.roots = [{"purl": "pkg:npm/root@1.0.0", "ecosystem": "npm", "origin": "file:///sboms/root.json"}]
+        self.trees = {"pkg:npm/root@1.0.0": {"pkg:npm/root@1.0.0": 0, "pkg:npm/a@1.0.0": 1}}
+
+    def test_sensitivity_moves_with_the_weak_cut(self):
+        rows = analyze.sensitivity(self.roots, self.trees, self.view, weak_cuts=(4.0, 5.0), well_cuts=(7.0,))
+        self.assertEqual([r["with_weak_dep"] for r in rows], [0, 1])
+
+    def test_sbom_gap_counts_components_without_a_path_from_the_root(self):
+        bom = {"metadata": {"component": {"bom-ref": "r"}},
+               "components": [{"bom-ref": "r", "purl": "pkg:npm/root@1.0.0"},
+                              {"bom-ref": "a", "purl": "pkg:npm/a@1.0.0"},
+                              {"bom-ref": "p", "purl": "pkg:npm/peer@1.0.0"},
+                              {"bom-ref": "w", "purl": "pkg:npm/gir-root@0.0.0"}],
+               "dependencies": [{"ref": "w", "dependsOn": ["r", "p"]}, {"ref": "r", "dependsOn": ["a"]}]}
+        gaps = analyze.sbom_gaps(self.roots, {"file:///sboms/root.json": bom}, self.trees, self.view)
+        self.assertEqual(gaps["roots"], [{"root": "pkg:npm/root@1.0.0", "unlinked": 1, "unlinked_weak": 1}])
+        self.assertEqual(gaps["by_ecosystem"]["npm"]["components"], 2)

@@ -40,7 +40,7 @@ class Fetcher:
         cache.mkdir(parents=True, exist_ok=True)
 
     def get(self, url: str, body: dict | None = None) -> dict | None:
-        """Return parsed JSON, None for 404. Retries 429/5xx/network errors, caches only successes."""
+        """Return parsed JSON, None for 404. Retries 429/5xx/network errors; caches answers (including 404), never failures."""
         key = hashlib.sha256((url + json.dumps(body, sort_keys=True)).encode()).hexdigest()[:32]
         path = self.cache / f"{key}.json"
         if path.exists():
