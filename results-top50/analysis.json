@@ -6,6 +6,7 @@
       "over_30": 761
     },
     "api_scorecard_age_days_median": 14.0,
+    "as_of": "2026-12-14",
     "edge_gaps": {},
     "guac_scorecard_age_days_median": 112.0,
     "osv": {
@@ -2865,6 +2866,120 @@
       "well_scored": false
     }
   ],
+  "q2_threshold_sensitivity": {
+    "api": [
+      {
+        "weak_below": 4.0,
+        "well_at_least": 6.0,
+        "well_scored": 59,
+        "with_weak_dep": 21
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 6.0,
+        "well_scored": 59,
+        "with_weak_dep": 27
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 6.0,
+        "well_scored": 59,
+        "with_weak_dep": 29
+      },
+      {
+        "weak_below": 4.0,
+        "well_at_least": 7.0,
+        "well_scored": 37,
+        "with_weak_dep": 11
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 7.0,
+        "well_scored": 37,
+        "with_weak_dep": 16
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 7.0,
+        "well_scored": 37,
+        "with_weak_dep": 17
+      },
+      {
+        "weak_below": 4.0,
+        "well_at_least": 8.0,
+        "well_scored": 15,
+        "with_weak_dep": 4
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 8.0,
+        "well_scored": 15,
+        "with_weak_dep": 7
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 8.0,
+        "well_scored": 15,
+        "with_weak_dep": 8
+      }
+    ],
+    "guac": [
+      {
+        "weak_below": 4.0,
+        "well_at_least": 6.0,
+        "well_scored": 64,
+        "with_weak_dep": 25
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 6.0,
+        "well_scored": 64,
+        "with_weak_dep": 34
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 6.0,
+        "well_scored": 64,
+        "with_weak_dep": 37
+      },
+      {
+        "weak_below": 4.0,
+        "well_at_least": 7.0,
+        "well_scored": 37,
+        "with_weak_dep": 14
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 7.0,
+        "well_scored": 37,
+        "with_weak_dep": 20
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 7.0,
+        "well_scored": 37,
+        "with_weak_dep": 22
+      },
+      {
+        "weak_below": 4.0,
+        "well_at_least": 8.0,
+        "well_scored": 12,
+        "with_weak_dep": 3
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 8.0,
+        "well_scored": 12,
+        "with_weak_dep": 6
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 8.0,
+        "well_scored": 12,
+        "with_weak_dep": 7
+      }
+    ]
+  },
   "q3_guac": [
     {
       "package": "pkg:npm/picocolors",
@@ -2942,5 +3057,154 @@
       "roots": 7
     }
   ],
-  "roots": 147
+  "roots": 147,
+  "sbom_gaps": {
+    "by_ecosystem": {
+      "go": {
+        "components": 59,
+        "roots": 49,
+        "roots_with_gaps": 0,
+        "unlinked": 0
+      },
+      "npm": {
+        "components": 3276,
+        "roots": 50,
+        "roots_with_gaps": 25,
+        "unlinked": 1283
+      },
+      "pypi": {
+        "components": 215,
+        "roots": 48,
+        "roots_with_gaps": 0,
+        "unlinked": 0
+      }
+    },
+    "roots": [
+      {
+        "root": "pkg:npm/ts-jest@29.4.15",
+        "unlinked": 299,
+        "unlinked_weak": 139
+      },
+      {
+        "root": "pkg:npm/babel-cli@6.26.0",
+        "unlinked": 122,
+        "unlinked_weak": 100
+      },
+      {
+        "root": "pkg:npm/eslint-plugin-react@7.37.5",
+        "unlinked": 80,
+        "unlinked_weak": 44
+      },
+      {
+        "root": "pkg:npm/eslint-plugin-import@2.32.0",
+        "unlinked": 77,
+        "unlinked_weak": 43
+      },
+      {
+        "root": "pkg:npm/eslint-plugin-prettier@5.5.7",
+        "unlinked": 77,
+        "unlinked_weak": 33
+      },
+      {
+        "root": "pkg:npm/eslint-config-prettier@10.2.0",
+        "unlinked": 76,
+        "unlinked_weak": 33
+      },
+      {
+        "root": "pkg:npm/babel-eslint@10.1.0",
+        "unlinked": 72,
+        "unlinked_weak": 31
+      },
+      {
+        "root": "pkg:npm/@typescript-eslint/parser@8.75.0",
+        "unlinked": 69,
+        "unlinked_weak": 31
+      },
+      {
+        "root": "pkg:npm/@typescript-eslint/eslint-plugin@8.75.0",
+        "unlinked": 66,
+        "unlinked_weak": 30
+      },
+      {
+        "root": "pkg:npm/style-loader@4.0.0",
+        "unlinked": 62,
+        "unlinked_weak": 37
+      },
+      {
+        "root": "pkg:npm/webpack-cli@7.3.3",
+        "unlinked": 61,
+        "unlinked_weak": 37
+      },
+      {
+        "root": "pkg:npm/babel-loader@10.1.1",
+        "unlinked": 39,
+        "unlinked_weak": 12
+      },
+      {
+        "root": "pkg:npm/jest@30.5.2",
+        "unlinked": 36,
+        "unlinked_weak": 12
+      },
+      {
+        "root": "pkg:npm/@babel/cli@8.1.7",
+        "unlinked": 35,
+        "unlinked_weak": 11
+      },
+      {
+        "root": "pkg:npm/rollup@4.70.2",
+        "unlinked": 27,
+        "unlinked_weak": 1
+      },
+      {
+        "root": "pkg:npm/ts-node@10.9.2",
+        "unlinked": 23,
+        "unlinked_weak": 0
+      },
+      {
+        "root": "pkg:npm/tslint@6.1.3",
+        "unlinked": 21,
+        "unlinked_weak": 0
+      },
+      {
+        "root": "pkg:npm/typescript@7.0.2",
+        "unlinked": 20,
+        "unlinked_weak": 0
+      },
+      {
+        "root": "pkg:npm/@babel/preset-env@8.1.5",
+        "unlinked": 9,
+        "unlinked_weak": 3
+      },
+      {
+        "root": "pkg:npm/autoprefixer@10.7.1",
+        "unlinked": 3,
+        "unlinked_weak": 1
+      },
+      {
+        "root": "pkg:npm/node-sass@9.0.0",
+        "unlinked": 3,
+        "unlinked_weak": 2
+      },
+      {
+        "root": "pkg:npm/@types/jest@30.0.0",
+        "unlinked": 2,
+        "unlinked_weak": 0
+      },
+      {
+        "root": "pkg:npm/gulp@5.0.1",
+        "unlinked": 2,
+        "unlinked_weak": 1
+      },
+      {
+        "root": "pkg:npm/react-dom@19.3.1",
+        "unlinked": 1,
+        "unlinked_weak": 0
+      },
+      {
+        "root": "pkg:npm/lint-staged@17.7.0",
+        "unlinked": 1,
+        "unlinked_weak": 0
+      }
+    ]
+  }
 }

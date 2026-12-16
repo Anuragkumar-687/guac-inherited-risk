@@ -1,5 +1,7 @@
 # guac-inherited-risk
 
+[![test](https://github.com/Anuragkumar-687/guac-inherited-risk/actions/workflows/test.yml/badge.svg)](https://github.com/Anuragkumar-687/guac-inherited-risk/actions/workflows/test.yml)
+
 A small, reproducible pilot for the OpenSSF BEAR question *"do projects with good
 Scorecard scores still inherit risk from weak or vulnerable dependencies?"*, built
 the way the project describes it: **Syft SBOMs → GUAC → Scorecard + OSV**, with the
@@ -7,6 +9,28 @@ three study questions answered from what GUAC knows.
 
 It also answers a methodology question: **does going through GUAC change the answers**
 compared with calling the Scorecard API and OSV directly, as most quick pilots do?
+
+## At a glance
+
+On the 50 most depended-on packages per ecosystem (147 roots, 1,473 package versions, 968 repos):
+
+- **Hidden dependency risk.** 20 of the 37 well-scored roots (Scorecard >= 7) depend on at least one
+  weak package, and 7 on a package with a known OSV advisory. Depending on the thresholds, that is
+  anywhere from 14 to 22 of 37 ([table](#thresholds)).
+- **The data source matters.** Through GUAC, Scorecards come from deps.dev and are dated 2026-08-24.
+  Against the Scorecard API, 47 repos cross the "< 5" line and 25 of 147 roots change their answer.
+- **Missing data has causes.** 138 package versions lose their source link in GUAC because of URL forms
+  it rejects. In npm, 1,283 components that npm installs (peer and optional dependencies) are not linked
+  to the root at all in Syft's SBOMs ([details](#incomplete-sboms)).
+- **Shared weak points.** `picocolors` (Scorecard 3.2) is in 13 of the 50 npm trees, `js-tokens` (2.9) in
+  12, `supports-color` (4.2) in 11.
+
+Upstream work that came out of this pilot:
+
+- guacsec/guac#3364: normalize `http://` and scp-style source URLs from deps.dev (builds on #3363)
+- guacsec/guac#3365: deps.dev lookup errors were hidden behind a missing metrics counter
+- google/deps.dev#432: deps.dev Scorecard data has not been refreshed since 2026-08-24
+- ossf/wg-bear#94: write-up and open questions for the BEAR project
 
 Results for 24 roots (8 npm, 8 PyPI, 8 Go) are in [`results/report.md`](results/report.md).
 A larger run over the 50 most depended-on packages per ecosystem (ranked by
@@ -41,7 +65,8 @@ python3 -m unittest discover -s tests -t .
 ```
 
 The SBOMs, GUAC export (`snapshot.json`), direct-API responses (`raw/`) and analysis
-are committed, so `python3 -m gir analyze` reproduces the report offline.
+are committed, so `python3 -m gir analyze` reproduces the report offline. CI checks that it
+reproduces byte for byte on every push.
 
 ## What going through GUAC changes
 
@@ -61,10 +86,10 @@ From the 2026-12-13 run, with Scorecard API lookups redone on 2026-12-14 (detail
    (fix in #3363); `http://` and scp-style URLs are not covered by that fix.
 3. **Vulnerability IDs are not alias-merged.** GUAC stores GHSA, PYSEC and GO IDs
    separately: 62 IDs are 47 distinct advisories.
-4. **The dependency graph itself survives intact.** Once each SBOM is anchored on its root
-   package, every declared edge comes back out of GUAC unchanged, and edges stay
-   attributable to their SBOM through `origin`, so roots that share packages don't leak
-   edges into each other's trees.
+4. **GUAC keeps the edges it is given.** Once each SBOM is anchored on its root package, every
+   `dependsOn` edge comes back out of GUAC unchanged, and edges stay attributable to their SBOM
+   through `origin`, so roots that share packages don't leak edges into each other's trees.
+   The edges Syft never writes are a different problem ([below](#incomplete-sboms)).
 
 Setup pitfalls worth knowing:
 
@@ -95,6 +120,38 @@ The same effects hold on the larger sample (1,473 package versions, 968 repos):
   driven by `golang.org/x` modules.
 - Ranking by dependents favours npm build tooling (typescript, eslint, babel), and only
   17 of the 49 Go roots have any module dependencies.
+
+## Open design questions from the project description
+
+### Thresholds
+
+Well-scored roots with at least one weak dependency (147 roots; GUAC Scorecards · Scorecard API).
+The definitions used everywhere else are the middle cell.
+
+| Well-scored at | weak < 4 | weak < 5 | weak < 6 |
+|---|---:|---:|---:|
+| >= 6 | 25/64 · 21/59 | 34/64 · 27/59 | 37/64 · 29/59 |
+| >= 7 | 14/37 · 11/37 | **20/37** · 16/37 | 22/37 · 17/37 |
+| >= 8 | 3/12 · 4/15 | 6/12 · 7/15 | 7/12 · 8/15 |
+
+The answer to question 2 moves more with the weak cut-off than with the data source, so the study
+should publish it as a range, not a single number.
+
+### Incomplete SBOMs
+
+A component can be in an SBOM without any path to the root. Syft links npm packages through
+`dependencies` only, so peer and optional dependencies that npm installs are listed without an edge
+and fall outside the root's tree. In the 147-root run this affects 25 of 50 npm roots: 1,283 of 3,276
+listed components are unlinked. Checked against each root's `package-lock.json`, 958 of them are peer
+dependencies (eslint and its plugins pulled in by eslint plugins, `@babel/core` by babel tools) and 284
+are optional (`fsevents`, platform binaries such as `@rollup/rollup-darwin-arm64`); 41 could not be matched. PyPI and Go SBOMs
+have no unlinked components.
+
+It does not change which well-scored roots have a weak dependency in GUAC's data, but it does hide
+weak packages: 19 npm roots have weak packages among their unlinked components. `rollup` is an
+example (pointed out on ossf/wg-bear#94): `fsevents` (3.1) is installed but unlinked, and with the
+Scorecard API's 7.1 for rollup it would count as a well-scored root with a weak dependency. Adding
+edges from the lockfile, as the pipeline already does for Go with `go mod graph`, is the fix.
 
 ## Corrections
 

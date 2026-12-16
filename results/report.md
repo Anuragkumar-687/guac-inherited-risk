@@ -39,6 +39,26 @@ Definitions: weak = aggregate Scorecard < 5.0 or >= 1 OSV advisory (aliases merg
 
 7/9 (78%) well-scored roots have at least one weak dependency; 2/9 (22%) have a dependency with a known OSV advisory.
 
+### How the answer depends on the thresholds
+
+Well-scored roots with at least one weak dependency, for different cut-offs (GUAC Scorecards / Scorecard API):
+
+| Well-scored at | weak < 4 | weak < 5 | weak < 6 |
+|---|---:|---:|---:|
+| >= 6 | 11/17 · 11/16 | 13/17 · 13/16 | 14/17 · 14/16 |
+| >= 7 | 6/9 · 7/11 | 7/9 · 8/11 | 8/9 · 9/11 |
+| >= 8 | 2/3 · 2/2 | 2/3 · 2/2 | 2/3 · 2/2 |
+
+## Components the SBOM lists but does not link to the root
+
+Packages present in an SBOM but not reachable from its root through `dependsOn`, so they fall outside the tree used above. Syft links npm packages through `dependencies` only, so peer and optional dependencies that npm installs are listed without an edge.
+
+| Ecosystem | Roots with gaps | Unlinked / listed components |
+|---|---:|---:|
+| go | 0 of 8 | 0 / 50 |
+| npm | 0 of 8 | 0 / 311 |
+| pypi | 0 of 8 | 0 / 50 |
+
 ## Q3. Shared weak points (GUAC view)
 
 | Package | Roots depending on it | Why weak |
@@ -63,7 +83,7 @@ Definitions: weak = aggregate Scorecard < 5.0 or >= 1 OSV advisory (aliases merg
 
 Same graph, two sources of enrichment: GUAC's built-in deps.dev and OSV enrichment versus calling the Scorecard API and OSV directly.
 
-- **Scorecard freshness.** GUAC's Scorecards (from deps.dev) have a median age of 112.0 days, against 14 days for the Scorecard API. For 228 of 239 repos the API result is more than 30 days newer.
+- **Scorecard freshness.** GUAC's Scorecards (from deps.dev) have a median age of 112 days, against 14 days for the Scorecard API (as of 2026-12-14). For 228 of 239 repos the API result is more than 30 days newer.
 - **Scores move.** The median absolute difference is 0.1, but 27 repos differ by a point or more and 16 cross the weak threshold.
 - **Question 2 changes.** 5 of 24 roots change either their well-scored status or whether they have a weak dependency: webpack@5.113.0, mocha@12.0.3, fastapi@0.168.0, celery@5.7.0, go.uber.org/zap@v1.28.0.
 - **Coverage.** Of 287 mapped repos: 239 have a Scorecard in both, 3 only through deps.dev, 2 only in the API, 43 in neither.

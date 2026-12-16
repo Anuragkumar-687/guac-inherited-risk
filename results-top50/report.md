@@ -67,6 +67,28 @@ Definitions: weak = aggregate Scorecard < 5.0 or >= 1 OSV advisory (aliases merg
 
 20/37 (54%) well-scored roots have at least one weak dependency; 7/37 (19%) have a dependency with a known OSV advisory.
 
+### How the answer depends on the thresholds
+
+Well-scored roots with at least one weak dependency, for different cut-offs (GUAC Scorecards / Scorecard API):
+
+| Well-scored at | weak < 4 | weak < 5 | weak < 6 |
+|---|---:|---:|---:|
+| >= 6 | 25/64 · 21/59 | 34/64 · 27/59 | 37/64 · 29/59 |
+| >= 7 | 14/37 · 11/37 | 20/37 · 16/37 | 22/37 · 17/37 |
+| >= 8 | 3/12 · 4/15 | 6/12 · 7/15 | 7/12 · 8/15 |
+
+## Components the SBOM lists but does not link to the root
+
+Packages present in an SBOM but not reachable from its root through `dependsOn`, so they fall outside the tree used above. Syft links npm packages through `dependencies` only, so peer and optional dependencies that npm installs are listed without an edge.
+
+| Ecosystem | Roots with gaps | Unlinked / listed components |
+|---|---:|---:|
+| go | 0 of 49 | 0 / 59 |
+| npm | 25 of 50 | 1283 / 3276 |
+| pypi | 0 of 48 | 0 / 215 |
+
+Most affected roots: ts-jest@29.4.15 (299 unlinked, 139 weak), babel-cli@6.26.0 (122 unlinked, 100 weak), eslint-plugin-react@7.37.5 (80 unlinked, 44 weak), eslint-plugin-import@2.32.0 (77 unlinked, 43 weak), eslint-plugin-prettier@5.5.7 (77 unlinked, 33 weak), eslint-config-prettier@10.2.0 (76 unlinked, 33 weak), babel-eslint@10.1.0 (72 unlinked, 31 weak), @typescript-eslint/parser@8.75.0 (69 unlinked, 31 weak).
+
 ## Q3. Shared weak points (GUAC view)
 
 | Package | Roots depending on it | Why weak |
@@ -91,7 +113,7 @@ Definitions: weak = aggregate Scorecard < 5.0 or >= 1 OSV advisory (aliases merg
 
 Same graph, two sources of enrichment: GUAC's built-in deps.dev and OSV enrichment versus calling the Scorecard API and OSV directly.
 
-- **Scorecard freshness.** GUAC's Scorecards (from deps.dev) have a median age of 112.0 days, against 14.0 days for the Scorecard API. For 761 of 776 repos the API result is more than 30 days newer.
+- **Scorecard freshness.** GUAC's Scorecards (from deps.dev) have a median age of 112 days, against 14 days for the Scorecard API (as of 2026-12-14). For 761 of 776 repos the API result is more than 30 days newer.
 - **Scores move.** The median absolute difference is 0.1, but 94 repos differ by a point or more and 47 cross the weak threshold.
 - **Question 2 changes.** 25 of 147 roots change either their well-scored status or whether they have a weak dependency: mocha@12.0.3, webpack@5.113.0, @babel/core@8.1.7, chai@6.3.0, lodash@4.18.1, @babel/preset-env@8.1.5, babel-core@6.26.3, rollup@4.70.2, @typescript-eslint/eslint-plugin@8.75.0, @typescript-eslint/parser@8.75.0, babel-cli@6.26.0, babel-preset-es2015@6.24.1, @babel/cli@8.1.7, pandas@3.1.2, scipy@1.18.1, tqdm@4.70.1, pydantic@2.14.4, aiohttp@3.14.5, importlib-metadata@10.2.0, pillow@13.0.0, tox@4.68.3, build@1.6.1, go.uber.org/atomic@v1.12.0, go.uber.org/zap@v1.28.0, github.com/klauspost/compress@v1.20.5.
 - **Coverage.** Of 968 mapped repos: 776 have a Scorecard in both, 71 only through deps.dev, 12 only in the API, 109 in neither.

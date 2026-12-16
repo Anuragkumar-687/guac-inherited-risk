@@ -6,6 +6,7 @@
       "over_30": 228
     },
     "api_scorecard_age_days_median": 14,
+    "as_of": "2026-12-14",
     "edge_gaps": {},
     "guac_scorecard_age_days_median": 112.0,
     "osv": {
@@ -1208,6 +1209,120 @@
       "well_scored": true
     }
   ],
+  "q2_threshold_sensitivity": {
+    "api": [
+      {
+        "weak_below": 4.0,
+        "well_at_least": 6.0,
+        "well_scored": 16,
+        "with_weak_dep": 11
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 6.0,
+        "well_scored": 16,
+        "with_weak_dep": 13
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 6.0,
+        "well_scored": 16,
+        "with_weak_dep": 14
+      },
+      {
+        "weak_below": 4.0,
+        "well_at_least": 7.0,
+        "well_scored": 11,
+        "with_weak_dep": 7
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 7.0,
+        "well_scored": 11,
+        "with_weak_dep": 8
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 7.0,
+        "well_scored": 11,
+        "with_weak_dep": 9
+      },
+      {
+        "weak_below": 4.0,
+        "well_at_least": 8.0,
+        "well_scored": 2,
+        "with_weak_dep": 2
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 8.0,
+        "well_scored": 2,
+        "with_weak_dep": 2
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 8.0,
+        "well_scored": 2,
+        "with_weak_dep": 2
+      }
+    ],
+    "guac": [
+      {
+        "weak_below": 4.0,
+        "well_at_least": 6.0,
+        "well_scored": 17,
+        "with_weak_dep": 11
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 6.0,
+        "well_scored": 17,
+        "with_weak_dep": 13
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 6.0,
+        "well_scored": 17,
+        "with_weak_dep": 14
+      },
+      {
+        "weak_below": 4.0,
+        "well_at_least": 7.0,
+        "well_scored": 9,
+        "with_weak_dep": 6
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 7.0,
+        "well_scored": 9,
+        "with_weak_dep": 7
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 7.0,
+        "well_scored": 9,
+        "with_weak_dep": 8
+      },
+      {
+        "weak_below": 4.0,
+        "well_at_least": 8.0,
+        "well_scored": 3,
+        "with_weak_dep": 2
+      },
+      {
+        "weak_below": 5.0,
+        "well_at_least": 8.0,
+        "well_scored": 3,
+        "with_weak_dep": 2
+      },
+      {
+        "weak_below": 6.0,
+        "well_at_least": 8.0,
+        "well_scored": 3,
+        "with_weak_dep": 2
+      }
+    ]
+  },
   "q3_guac": [
     {
       "package": "pkg:golang/github.com/cespare/xxhash/v2",
@@ -1285,5 +1400,28 @@
       "roots": 1
     }
   ],
-  "roots": 24
+  "roots": 24,
+  "sbom_gaps": {
+    "by_ecosystem": {
+      "go": {
+        "components": 50,
+        "roots": 8,
+        "roots_with_gaps": 0,
+        "unlinked": 0
+      },
+      "npm": {
+        "components": 311,
+        "roots": 8,
+        "roots_with_gaps": 0,
+        "unlinked": 0
+      },
+      "pypi": {
+        "components": 50,
+        "roots": 8,
+        "roots_with_gaps": 0,
+        "unlinked": 0
+      }
+    },
+    "roots": []
+  }
 }
