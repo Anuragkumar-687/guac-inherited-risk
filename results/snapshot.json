@@ -11438,6 +11438,7 @@
     "pkg:pypi/wcwidth": "github.com/jquast/wcwidth",
     "pkg:pypi/werkzeug": "github.com/pallets/werkzeug"
   },
+  "version_sources": {},
   "vulns": {
     "pkg:golang/github.com/beorn7/perks@v1.0.1": [],
     "pkg:golang/github.com/bytedance/gopkg@v0.1.3": [],

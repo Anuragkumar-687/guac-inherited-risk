@@ -12,13 +12,13 @@ compared with calling the Scorecard API and OSV directly, as most quick pilots d
 
 ## At a glance
 
-On the 50 most depended-on packages per ecosystem (147 roots, 1,687 package versions, 967 repos):
+On the 50 most depended-on packages per ecosystem (147 roots, 1,687 package versions, 980 repos):
 
 - **Hidden dependency risk.** 20 of the 37 well-scored roots (Scorecard >= 7) depend on at least one
   weak package, and 8 on a package with a known OSV advisory. Depending on the thresholds, that is
   anywhere from 15 to 22 of 37 ([table](#thresholds)).
 - **The data source matters.** Through GUAC, Scorecards come from deps.dev and are dated 2026-08-24.
-  Against the Scorecard API, 47 repos cross the "< 5" line and 25 of 147 roots change their answer.
+  Against the Scorecard API, 49 repos cross the "< 5" line and 25 of 147 roots change their answer.
 - **Missing data has causes.** 150 package versions lose their source link in GUAC because of URL forms
   it rejects. Syft's npm SBOMs left 1,283 installed peer and optional dependencies unlinked from the
   root and linked some packages to the wrong copy of a dependency; the pipeline now builds npm edges
@@ -112,9 +112,9 @@ Setup pitfalls worth knowing:
 
 ## At 147 roots
 
-The same effects hold on the larger sample (1,687 package versions, 967 repos):
+The same effects hold on the larger sample (1,687 package versions, 980 repos):
 
-- GUAC's Scorecards: median age 112 days vs 14 for the API; 47 repos cross the < 5
+- GUAC's Scorecards: median age 112 days vs 14 for the API; 49 repos cross the < 5
   threshold and 25 of 147 roots change their question 2 classification.
 - 150 package versions have no source link in GUAC v1.1.0 (123 npm, 23 PyPI, 4 Go). With
   guacsec/guac#3363 and #3364 applied, 32 remained in the Dec 16 run, and GUAC ingested 963
@@ -135,9 +135,9 @@ The definitions used everywhere else are the middle cell.
 
 | Well-scored at | weak < 4 | weak < 5 | weak < 6 |
 |---|---:|---:|---:|
-| >= 6 | 27/64 · 22/59 | 34/64 · 28/59 | 37/64 · 30/59 |
-| >= 7 | 15/37 · 12/37 | **20/37** · 17/37 | 22/37 · 18/37 |
-| >= 8 | 4/12 · 4/15 | 6/12 · 7/15 | 7/12 · 8/15 |
+| >= 6 | 27/64 · 23/59 | 34/64 · 28/59 | 37/64 · 30/59 |
+| >= 7 | 15/37 · 13/37 | **20/37** · 17/37 | 22/37 · 18/37 |
+| >= 8 | 4/12 · 5/15 | 6/12 · 7/15 | 7/12 · 8/15 |
 
 The answer to question 2 moves more with the weak cut-off than with the data source, so the study
 should publish it as a range, not a single number.
@@ -188,11 +188,21 @@ peers). Question 2 is the same either way:
   edges. OSV narrowed GHSA-c6wh-w8c3-cv3g to `glob` 14.0.0–14.0.5 and added advisories for
   `pillow` 13.0.0 and `docutils` 0.22.4, so 8 of 37 well-scored roots now depend on a package with an
   advisory (was 7; `matplotlib` is new). deps.dev now links `@babel/plugin-transform-class-properties`
-  to a repo, so 150 package versions lack a source link (was 151). And GUAC can link one package name to
-  two repos; the export used to keep whichever came last, so the result could change between runs. It
-  now prefers the repo with a Scorecard. That gives `@jridgewell/trace-mapping` (2.8) a Scorecard
-  instead of none, which adds one weak package to 11 npm trees. With the new advisories, the weak < 4
-  column of the threshold table moves up by 1–2. The 20 of 37 headline and the per-ecosystem split are unchanged.
+  to a repo, so 150 package versions lack a source link (was 151). The 20 of 37 headline and the
+  per-ecosystem split are unchanged.
+- 2026-12-23, later: package versions are now scored against the repo they were published from.
+  GUAC's deps.dev ingest attaches each version's source repo to the package name
+  (`PkgMatchTypeAllVersions` in `pkg/ingestor/parser/deps_dev/deps_dev.go`), so a package whose
+  versions came from different repos is linked to all of them: 14 npm packages in the 147-root run,
+  such as `glob-parent` (2.0.0 from `es128/glob-parent`, 5.1.2 and 6.0.2 from `gulpjs/glob-parent`).
+  Earlier runs scored every version against whichever repo the export kept, and the first commit of
+  the day picked the one with a Scorecard, which gave `@jridgewell/trace-mapping` 0.3.31 the 2.8 of
+  its old repo although it is published from `jridgewell/sourcemaps`, which has no Scorecard in GUAC.
+  The pipeline now looks up each of the 32 affected versions on deps.dev; 7 of them come from repos
+  with no Scorecard in GUAC and count as unknown, following the rule agreed on ossf/wg-bear#101. The
+  repo count goes from 967 to 980 and 49 repos cross the weak line against the API (was 47). At the
+  default thresholds question 2 is unchanged (20 of 37 with GUAC's Scorecards, 17 of 37 with the API);
+  together with the OSV changes, the weak < 4 column of the threshold table is 1–2 higher than on Dec 16.
 
 ## Limitations
 

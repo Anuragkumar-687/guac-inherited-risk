@@ -128,12 +128,15 @@ def render(result: dict, roots: list[dict]) -> str:
         f"- **Lost source links.** {x['packages_without_source']} package versions have no source repository in GUAC "
         f"({', '.join(f'{v} {k}' for k, v in x['packages_without_source_by_eco'].items())}), so they show up as unknown.",
     ] + ([
-        f"- **Ambiguous source links.** deps.dev links {x['source_alternatives']} packages to more than one repo "
-        "(usually an old and a new home); the pipeline uses the one GUAC has a Scorecard for, then the first by name. "
-        + (f"For {x['source_alternatives_scores_differ']} of them the candidates' Scorecards differ."
-           if x["source_alternatives_scores_differ"] else
-           "Where more than one candidate has a Scorecard in GUAC, it is the same Scorecard."),
-    ] if x.get("source_alternatives") else []) + [
+        f"- **Per-version source repos.** GUAC attaches each version's source repo to the package name, so "
+        f"{vs['packages']} packages whose versions were published from different repos are linked to all of them. "
+        f"The pipeline looks up the repo of each of their {vs['versions']} versions on deps.dev instead"
+        + (f" ({vs['without_repo']} have none)" if vs["without_repo"] else "")
+        + f"; {len(vs['guac_without_scorecard'])} of those repos have no Scorecard in GUAC, so the versions count as "
+        "unknown rather than borrowing another repo's score"
+        + (": " + ", ".join(short(p) for p in vs["guac_without_scorecard"]) if vs["guac_without_scorecard"] else "")
+        + ".",
+    ] if (vs := x.get("version_sources")) else []) + [
         f"- **Alias double counting.** GUAC stores {x['osv']['guac_raw_ids_vs_distinct'][0]} vulnerability IDs that collapse "
         f"to {x['osv']['guac_raw_ids_vs_distinct'][1]} distinct advisories once OSV aliases are merged.",
         f"- **OSV agreement.** {len(x['osv']['packages_count_disagrees'])} packages disagree between GUAC's OSV enrichment "

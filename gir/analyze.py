@@ -330,13 +330,14 @@ def analyze(roots: list[dict], snapshot: dict, direct: dict, sbom_edges: dict[st
         "sbom_gaps": sbom_gaps(roots, sboms or {}, trees, guac_view),
         "crosscheck": crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edges, as_of),
     }
-    if "source_alternatives" in snapshot:
-        alts = snapshot["source_alternatives"]
-        cards = snapshot["scorecards"]
-        result["crosscheck"]["source_alternatives"] = len(alts)
-        # Do the candidates disagree on the Scorecard GUAC has for them?
-        result["crosscheck"]["source_alternatives_scores_differ"] = sum(
-            1 for repos in alts.values() if len({cards[r]["score"] for r in repos if r in cards}) > 1)
+    if snapshot.get("source_alternatives"):
+        found = snapshot.get("version_sources", {})
+        result["crosscheck"]["version_sources"] = {
+            "packages": len(snapshot["source_alternatives"]),
+            "versions": len(found),
+            "without_repo": sum(1 for r in found.values() if not r),
+            "guac_without_scorecard": sorted(p for p, r in found.items() if r and r not in snapshot["scorecards"]),
+        }
     if peer_edges:
         result["npm_peer_edges"] = without_peers(roots, snapshot, trees, peer_edges,
                                                  {"guac": guac_view, "api": direct_view})

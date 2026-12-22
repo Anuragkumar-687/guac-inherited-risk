@@ -12,6 +12,7 @@ import json
 import os
 import subprocess
 import time
+import urllib.parse
 import urllib.request
 from contextlib import contextmanager
 from pathlib import Path
@@ -138,15 +139,17 @@ def export(client: Client) -> dict:
                 "checks": {k["check"]: k["score"] for k in card["checks"]},
             }
 
-    # deps.dev can link one package name to several repos (old and new homes, such as
-    # es128/glob-parent and gulpjs/glob-parent). Pick one the same way every run: a repo
-    # with a Scorecard first, then by name, and keep the others for the report.
+    # GUAC's deps.dev ingest attaches each version's source repo to the package name
+    # (PkgMatchTypeAllVersions), so a package whose versions were published from different
+    # repos ends up linked to all of them (glob-parent 2.0.0 from es128, 5.x and 6.x from
+    # gulpjs). Those names get no name-level link here; version_sources() fills in the
+    # repo of each version instead.
     snap["source_alternatives"] = {}
     for purl, repos in sorted(linked.items()):
-        ranked = sorted(repos, key=lambda r: (r not in snap["scorecards"], r))
-        snap["sources"][purl] = ranked[0]
-        if len(ranked) > 1:
-            snap["source_alternatives"][purl] = ranked
+        if len(repos) == 1:
+            snap["sources"][purl] = next(iter(repos))
+        else:
+            snap["source_alternatives"][purl] = sorted(repos)
 
     vulns = client.query(
         f"{{ CertifyVuln(certifyVulnSpec: {{}}) {{ package {PKG} vulnerability {{ type vulnerabilityIDs {{ vulnerabilityID }} }} }} }}"
@@ -162,3 +165,29 @@ def export(client: Client) -> dict:
     snap["edges"].sort(key=lambda e: (e["origin"], e["from"], e["to"]))
     snap["vulns"] = {k: sorted(set(v)) for k, v in sorted(snap["vulns"].items())}
     return snap
+
+
+DEPSDEV_SYSTEMS = {"npm": "NPM", "pypi": "PYPI", "golang": "GO", "cargo": "CARGO", "maven": "MAVEN"}
+
+
+def version_sources(snap: dict, packages: list[str], fetch) -> dict[str, str | None]:
+    """Each version's own source repo, from deps.dev, for packages GUAC linked to several repos.
+
+    Adds purl@version -> repo to snap["sources"] and returns what it found (None where
+    deps.dev lists no source repo for that version, which then counts as unknown).
+    """
+    found = {}
+    for purl in packages:
+        name, _, version = purl.rpartition("@")
+        if name not in snap.get("source_alternatives", {}):
+            continue
+        eco, pkg = name[len("pkg:"):].split("/", 1)
+        url = (f"https://api.deps.dev/v3/systems/{DEPSDEV_SYSTEMS[eco]}/packages/"
+               f"{urllib.parse.quote(pkg, safe='')}/versions/{urllib.parse.quote(version, safe='')}")
+        rel = (fetch.get(url) or {}).get("relatedProjects") or []
+        repo = next((r["projectKey"]["id"].lower() for r in rel if r.get("relationType") == "SOURCE_REPO"), None)
+        found[purl] = repo
+        if repo:
+            snap["sources"][purl] = repo
+    return found
+

@@ -127,7 +127,11 @@ def step_guac() -> None:
             guac.ingest(Path("sboms"), client, WORK / "ingest.log")
         finally:
             os.chdir(cwd)
-        save("snapshot.json", guac.export(client))
+        snap = guac.export(client)
+    roots = load("roots.lock.json")
+    packages = sorted({p for r in roots for p in analyze.tree(snap["edges"], r["origin"], r["purl"])})
+    snap["version_sources"] = guac.version_sources(snap, packages, direct.Fetcher(RESULTS / "raw"))
+    save("snapshot.json", snap)
 
 
 def step_direct() -> None:

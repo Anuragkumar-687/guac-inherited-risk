@@ -71,8 +71,6 @@
       "guac_only": 3,
       "neither": 43
     },
-    "source_alternatives": 0,
-    "source_alternatives_scores_differ": 0,
     "weak_flips": [
       {
         "api": 5.2,

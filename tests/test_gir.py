@@ -245,7 +245,7 @@ class WithoutPeersTest(unittest.TestCase):
 
 
 class ExportTest(unittest.TestCase):
-    def test_package_linked_to_two_repos_gets_the_one_with_a_scorecard(self):
+    def test_each_version_is_scored_against_its_own_repo(self):
         def pkg(name):
             return {"type": "npm", "namespaces": [{"namespace": "", "names": [{"name": name, "versions": []}]}]}
 
@@ -265,6 +265,19 @@ class ExportTest(unittest.TestCase):
                 return {"CertifyVuln": []}
 
         snap = guac.export(Fake())
-        self.assertEqual(snap["sources"]["pkg:npm/glob-parent"], "github.com/gulpjs/glob-parent")
+        self.assertNotIn("pkg:npm/glob-parent", snap["sources"])
         self.assertEqual(snap["source_alternatives"]["pkg:npm/glob-parent"],
-                         ["github.com/gulpjs/glob-parent", "github.com/es128/glob-parent"])
+                         ["github.com/es128/glob-parent", "github.com/gulpjs/glob-parent"])
+
+        class Deps:
+            def get(self, url):
+                repo = "gulpjs/glob-parent" if url.endswith("/versions/6.0.2") else "es128/glob-parent"
+                return {"relatedProjects": [{"projectKey": {"id": "github.com/x/issues"}, "relationType": "ISSUE_TRACKER"},
+                                            {"projectKey": {"id": f"github.com/{repo}"}, "relationType": "SOURCE_REPO"}]}
+
+        found = guac.version_sources(snap, ["pkg:npm/glob-parent@2.0.0", "pkg:npm/glob-parent@6.0.2", "pkg:npm/other@1.0.0"], Deps())
+        self.assertEqual(found, {"pkg:npm/glob-parent@2.0.0": "github.com/es128/glob-parent",
+                                 "pkg:npm/glob-parent@6.0.2": "github.com/gulpjs/glob-parent"})
+        view = analyze.View(snap, {"github.com/gulpjs/glob-parent": {"score": 5.6}}, {}, {})
+        self.assertEqual(view.status("pkg:npm/glob-parent@6.0.2"), "ok")
+        self.assertEqual(view.status("pkg:npm/glob-parent@2.0.0"), "unknown")  # its own repo has no Scorecard
