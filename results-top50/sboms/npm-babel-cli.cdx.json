@@ -10039,7 +10039,6 @@
    "ref": "pkg:npm/anymatch@1.3.2?package-id=7572ba42a7a1d9fb",
    "dependsOn": [
     "pkg:npm/micromatch@2.3.11?package-id=e49a7e19a49a170c",
-    "pkg:npm/micromatch@3.1.10?package-id=91ae8d647daa7155",
     "pkg:npm/normalize-path@2.1.1?package-id=c319895819661472"
    ]
   },
@@ -10132,8 +10131,7 @@
    "dependsOn": [
     "pkg:npm/babel-runtime@6.26.0?package-id=7e1a29f015a3aae8",
     "pkg:npm/core-js@2.6.12?package-id=88a305ef380b6864",
-    "pkg:npm/regenerator-runtime@0.10.5?package-id=03bce45441dccfff",
-    "pkg:npm/regenerator-runtime@0.11.1?package-id=ad42f77c0d08add9"
+    "pkg:npm/regenerator-runtime@0.10.5?package-id=03bce45441dccfff"
    ]
   },
   {
@@ -10152,7 +10150,6 @@
    "ref": "pkg:npm/babel-runtime@6.26.0?package-id=7e1a29f015a3aae8",
    "dependsOn": [
     "pkg:npm/core-js@2.6.12?package-id=88a305ef380b6864",
-    "pkg:npm/regenerator-runtime@0.10.5?package-id=03bce45441dccfff",
     "pkg:npm/regenerator-runtime@0.11.1?package-id=ad42f77c0d08add9"
    ]
   },
@@ -10195,10 +10192,7 @@
     "pkg:npm/cache-base@1.0.1?package-id=cc74e8f557486a5f",
     "pkg:npm/class-utils@0.3.6?package-id=01ee854c3e2ba420",
     "pkg:npm/component-emitter@1.3.1?package-id=b2ca7f5842ecfec3",
-    "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
     "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
-    "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c",
     "pkg:npm/mixin-deep@1.3.2?package-id=2905007384ac2edd",
     "pkg:npm/pascalcase@0.1.1?package-id=9c3f0e3470daf68c"
@@ -10229,13 +10223,9 @@
    "ref": "pkg:npm/braces@2.3.2?package-id=9b6d5698a0106530",
    "dependsOn": [
     "pkg:npm/arr-flatten@1.1.0?package-id=6722619247b08ddf",
-    "pkg:npm/array-unique@0.2.1?package-id=99481aeba0222cf8",
     "pkg:npm/array-unique@0.3.2?package-id=b02b895e0d5a9266",
     "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
-    "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
-    "pkg:npm/fill-range@2.2.4?package-id=da07d0653567c9ca",
     "pkg:npm/fill-range@4.0.0?package-id=f1ba4f5ba3e6346e",
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c",
     "pkg:npm/repeat-element@1.1.4?package-id=ce8df98591974529",
     "pkg:npm/snapdragon-node@2.1.1?package-id=486939f8e0699ab1",
@@ -10250,9 +10240,7 @@
     "pkg:npm/collection-visit@1.0.0?package-id=50ecefe19641301d",
     "pkg:npm/component-emitter@1.3.1?package-id=b2ca7f5842ecfec3",
     "pkg:npm/get-value@2.0.6?package-id=147b2b0b7e992499",
-    "pkg:npm/has-value@0.3.1?package-id=8a53c9026d1c7b90",
     "pkg:npm/has-value@1.0.0?package-id=8cfd1b6963797583",
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c",
     "pkg:npm/set-value@2.0.1?package-id=f2bcff89a2597c1e",
     "pkg:npm/to-object-path@0.3.0?package-id=66115d82ff6dbb3a",
@@ -10289,9 +10277,6 @@
    "dependsOn": [
     "pkg:npm/arr-union@3.1.0?package-id=04dd9cbb94668bea",
     "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
-    "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
-    "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c",
     "pkg:npm/static-extend@0.1.2?package-id=ae4d720c30d43361"
    ]
@@ -10312,23 +10297,19 @@
   {
    "ref": "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
    "dependsOn": [
-    "pkg:npm/is-descriptor@0.1.8?package-id=f54863f6f74a5e85",
-    "pkg:npm/is-descriptor@1.0.4?package-id=ce684e4ffe122bd0"
+    "pkg:npm/is-descriptor@0.1.8?package-id=f54863f6f74a5e85"
    ]
   },
   {
    "ref": "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
    "dependsOn": [
-    "pkg:npm/is-descriptor@0.1.8?package-id=f54863f6f74a5e85",
     "pkg:npm/is-descriptor@1.0.4?package-id=ce684e4ffe122bd0"
    ]
   },
   {
    "ref": "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
    "dependsOn": [
-    "pkg:npm/is-descriptor@0.1.8?package-id=f54863f6f74a5e85",
     "pkg:npm/is-descriptor@1.0.4?package-id=ce684e4ffe122bd0",
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c"
    ]
   },
@@ -10349,10 +10330,7 @@
    "dependsOn": [
     "pkg:npm/debug@2.6.9?package-id=791d0c8d38a3b042",
     "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
-    "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
-    "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
     "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
-    "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
     "pkg:npm/posix-character-classes@0.1.1?package-id=b13333a6316cde87",
     "pkg:npm/regex-not@1.0.2?package-id=fd1cb48cec7b9a90",
     "pkg:npm/snapdragon@0.8.2?package-id=0a6aecabed918bb2",
@@ -10362,22 +10340,19 @@
   {
    "ref": "pkg:npm/expand-range@1.8.2?package-id=ef8c1e42ee548712",
    "dependsOn": [
-    "pkg:npm/fill-range@2.2.4?package-id=da07d0653567c9ca",
-    "pkg:npm/fill-range@4.0.0?package-id=f1ba4f5ba3e6346e"
+    "pkg:npm/fill-range@2.2.4?package-id=da07d0653567c9ca"
    ]
   },
   {
    "ref": "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
    "dependsOn": [
-    "pkg:npm/is-extendable@0.1.1?package-id=b38a92379a4a6f4d",
-    "pkg:npm/is-extendable@1.0.1?package-id=46636db4e52fc8c8"
+    "pkg:npm/is-extendable@0.1.1?package-id=b38a92379a4a6f4d"
    ]
   },
   {
    "ref": "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
    "dependsOn": [
     "pkg:npm/assign-symbols@1.0.0?package-id=b023f715309a3a58",
-    "pkg:npm/is-extendable@0.1.1?package-id=b38a92379a4a6f4d",
     "pkg:npm/is-extendable@1.0.1?package-id=46636db4e52fc8c8"
    ]
   },
@@ -10390,15 +10365,10 @@
   {
    "ref": "pkg:npm/extglob@2.0.4?package-id=852a54f65b6d70ca",
    "dependsOn": [
-    "pkg:npm/array-unique@0.2.1?package-id=99481aeba0222cf8",
     "pkg:npm/array-unique@0.3.2?package-id=b02b895e0d5a9266",
-    "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
     "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
-    "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
-    "pkg:npm/expand-brackets@0.1.5?package-id=f7a76e88735d9443",
     "pkg:npm/expand-brackets@2.1.4?package-id=2b9d191e57d9643c",
     "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
-    "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
     "pkg:npm/fragment-cache@0.2.1?package-id=be4a59c89f7cd447",
     "pkg:npm/regex-not@1.0.2?package-id=fd1cb48cec7b9a90",
     "pkg:npm/snapdragon@0.8.2?package-id=0a6aecabed918bb2",
@@ -10409,10 +10379,7 @@
    "ref": "pkg:npm/fill-range@2.2.4?package-id=da07d0653567c9ca",
    "dependsOn": [
     "pkg:npm/is-number@2.1.0?package-id=a6e3a093ceaf2439",
-    "pkg:npm/is-number@3.0.0?package-id=c3995f664a4c5643",
-    "pkg:npm/is-number@4.0.0?package-id=231d9eeccfb87b61",
     "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
-    "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c",
     "pkg:npm/randomatic@3.1.1?package-id=282faf89c50dcc9a",
     "pkg:npm/repeat-element@1.1.4?package-id=ce8df98591974529",
     "pkg:npm/repeat-string@1.6.1?package-id=13270fba70cb957e"
@@ -10422,10 +10389,7 @@
    "ref": "pkg:npm/fill-range@4.0.0?package-id=f1ba4f5ba3e6346e",
    "dependsOn": [
     "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
-    "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
-    "pkg:npm/is-number@2.1.0?package-id=a6e3a093ceaf2439",
     "pkg:npm/is-number@3.0.0?package-id=c3995f664a4c5643",
-    "pkg:npm/is-number@4.0.0?package-id=231d9eeccfb87b61",
     "pkg:npm/repeat-string@1.6.1?package-id=13270fba70cb957e",
     "pkg:npm/to-regex-range@2.1.1?package-id=4242208ae6a86419"
    ]
@@ -10490,30 +10454,22 @@
    "dependsOn": [
     "pkg:npm/get-value@2.0.6?package-id=147b2b0b7e992499",
     "pkg:npm/has-values@0.1.4?package-id=1c5188bfa3585f7b",
-    "pkg:npm/has-values@1.0.0?package-id=ace1c43730511e50",
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
-    "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c"
+    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f"
    ]
   },
   {
    "ref": "pkg:npm/has-value@1.0.0?package-id=8cfd1b6963797583",
    "dependsOn": [
     "pkg:npm/get-value@2.0.6?package-id=147b2b0b7e992499",
-    "pkg:npm/has-values@0.1.4?package-id=1c5188bfa3585f7b",
     "pkg:npm/has-values@1.0.0?package-id=ace1c43730511e50",
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c"
    ]
   },
   {
    "ref": "pkg:npm/has-values@1.0.0?package-id=ace1c43730511e50",
    "dependsOn": [
-    "pkg:npm/is-number@2.1.0?package-id=a6e3a093ceaf2439",
     "pkg:npm/is-number@3.0.0?package-id=c3995f664a4c5643",
-    "pkg:npm/is-number@4.0.0?package-id=231d9eeccfb87b61",
-    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce",
-    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb",
-    "pkg:npm/kind-of@6.0.3?package-id=acb7f2d4284e75ae"
+    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb"
    ]
   },
   {
@@ -10595,23 +10551,18 @@
   {
    "ref": "pkg:npm/is-number@2.1.0?package-id=a6e3a093ceaf2439",
    "dependsOn": [
-    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce",
-    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb",
-    "pkg:npm/kind-of@6.0.3?package-id=acb7f2d4284e75ae"
+    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce"
    ]
   },
   {
    "ref": "pkg:npm/is-number@3.0.0?package-id=c3995f664a4c5643",
    "dependsOn": [
-    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce",
-    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb",
-    "pkg:npm/kind-of@6.0.3?package-id=acb7f2d4284e75ae"
+    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce"
    ]
   },
   {
    "ref": "pkg:npm/is-plain-object@2.0.4?package-id=bc6f55184533a992",
    "dependsOn": [
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c"
    ]
   },
@@ -10649,21 +10600,14 @@
    "ref": "pkg:npm/micromatch@2.3.11?package-id=e49a7e19a49a170c",
    "dependsOn": [
     "pkg:npm/arr-diff@2.0.0?package-id=591a14206f9e508b",
-    "pkg:npm/arr-diff@4.0.0?package-id=c4c064365806dbbe",
     "pkg:npm/array-unique@0.2.1?package-id=99481aeba0222cf8",
-    "pkg:npm/array-unique@0.3.2?package-id=b02b895e0d5a9266",
     "pkg:npm/braces@1.8.5?package-id=da27c73aa0fff658",
-    "pkg:npm/braces@2.3.2?package-id=9b6d5698a0106530",
     "pkg:npm/expand-brackets@0.1.5?package-id=f7a76e88735d9443",
-    "pkg:npm/expand-brackets@2.1.4?package-id=2b9d191e57d9643c",
     "pkg:npm/extglob@0.3.2?package-id=fbac943ae23cc689",
-    "pkg:npm/extglob@2.0.4?package-id=852a54f65b6d70ca",
     "pkg:npm/filename-regex@2.0.1?package-id=0e92c117c55ced1d",
     "pkg:npm/is-extglob@1.0.0?package-id=009686f1923c0613",
     "pkg:npm/is-glob@2.0.1?package-id=7a80bc82549ebd08",
     "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce",
-    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb",
-    "pkg:npm/kind-of@6.0.3?package-id=acb7f2d4284e75ae",
     "pkg:npm/normalize-path@2.1.1?package-id=c319895819661472",
     "pkg:npm/object.omit@2.0.1?package-id=c16a9e21f05c58ad",
     "pkg:npm/parse-glob@3.0.4?package-id=efa4177f60cd12e2",
@@ -10673,22 +10617,13 @@
   {
    "ref": "pkg:npm/micromatch@3.1.10?package-id=91ae8d647daa7155",
    "dependsOn": [
-    "pkg:npm/arr-diff@2.0.0?package-id=591a14206f9e508b",
     "pkg:npm/arr-diff@4.0.0?package-id=c4c064365806dbbe",
-    "pkg:npm/array-unique@0.2.1?package-id=99481aeba0222cf8",
     "pkg:npm/array-unique@0.3.2?package-id=b02b895e0d5a9266",
-    "pkg:npm/braces@1.8.5?package-id=da27c73aa0fff658",
     "pkg:npm/braces@2.3.2?package-id=9b6d5698a0106530",
-    "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
-    "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
     "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
-    "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
     "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
-    "pkg:npm/extglob@0.3.2?package-id=fbac943ae23cc689",
     "pkg:npm/extglob@2.0.4?package-id=852a54f65b6d70ca",
     "pkg:npm/fragment-cache@0.2.1?package-id=be4a59c89f7cd447",
-    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce",
-    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb",
     "pkg:npm/kind-of@6.0.3?package-id=acb7f2d4284e75ae",
     "pkg:npm/nanomatch@1.2.13?package-id=6b4672edf708f60c",
     "pkg:npm/object.pick@1.3.0?package-id=a10b94da82f0360f",
@@ -10707,7 +10642,6 @@
    "ref": "pkg:npm/mixin-deep@1.3.2?package-id=2905007384ac2edd",
    "dependsOn": [
     "pkg:npm/for-in@1.0.2?package-id=9792dacc64c24fbd",
-    "pkg:npm/is-extendable@0.1.1?package-id=b38a92379a4a6f4d",
     "pkg:npm/is-extendable@1.0.1?package-id=46636db4e52fc8c8"
    ]
   },
@@ -10720,19 +10654,12 @@
   {
    "ref": "pkg:npm/nanomatch@1.2.13?package-id=6b4672edf708f60c",
    "dependsOn": [
-    "pkg:npm/arr-diff@2.0.0?package-id=591a14206f9e508b",
     "pkg:npm/arr-diff@4.0.0?package-id=c4c064365806dbbe",
-    "pkg:npm/array-unique@0.2.1?package-id=99481aeba0222cf8",
     "pkg:npm/array-unique@0.3.2?package-id=b02b895e0d5a9266",
-    "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
-    "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
     "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
-    "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
     "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
     "pkg:npm/fragment-cache@0.2.1?package-id=be4a59c89f7cd447",
     "pkg:npm/is-windows@1.0.2?package-id=d982ec8361d9b111",
-    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce",
-    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb",
     "pkg:npm/kind-of@6.0.3?package-id=acb7f2d4284e75ae",
     "pkg:npm/object.pick@1.3.0?package-id=a10b94da82f0360f",
     "pkg:npm/regex-not@1.0.2?package-id=fd1cb48cec7b9a90",
@@ -10751,17 +10678,12 @@
    "dependsOn": [
     "pkg:npm/copy-descriptor@0.1.1?package-id=e84d4814cd93866f",
     "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
-    "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
-    "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
-    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce",
-    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb",
-    "pkg:npm/kind-of@6.0.3?package-id=acb7f2d4284e75ae"
+    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce"
    ]
   },
   {
    "ref": "pkg:npm/object-visit@1.0.1?package-id=f2133bfdb8f5aba1",
    "dependsOn": [
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c"
    ]
   },
@@ -10769,14 +10691,12 @@
    "ref": "pkg:npm/object.omit@2.0.1?package-id=c16a9e21f05c58ad",
    "dependsOn": [
     "pkg:npm/for-own@0.1.5?package-id=2cfc9464b4132884",
-    "pkg:npm/is-extendable@0.1.1?package-id=b38a92379a4a6f4d",
-    "pkg:npm/is-extendable@1.0.1?package-id=46636db4e52fc8c8"
+    "pkg:npm/is-extendable@0.1.1?package-id=b38a92379a4a6f4d"
    ]
   },
   {
    "ref": "pkg:npm/object.pick@1.3.0?package-id=a10b94da82f0360f",
    "dependsOn": [
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c"
    ]
   },
@@ -10806,11 +10726,7 @@
   {
    "ref": "pkg:npm/randomatic@3.1.1?package-id=282faf89c50dcc9a",
    "dependsOn": [
-    "pkg:npm/is-number@2.1.0?package-id=a6e3a093ceaf2439",
-    "pkg:npm/is-number@3.0.0?package-id=c3995f664a4c5643",
     "pkg:npm/is-number@4.0.0?package-id=231d9eeccfb87b61",
-    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce",
-    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb",
     "pkg:npm/kind-of@6.0.3?package-id=acb7f2d4284e75ae",
     "pkg:npm/math-random@1.0.4?package-id=dce4ffe18b0b3cb8"
    ]
@@ -10831,7 +10747,6 @@
    "ref": "pkg:npm/readdirp@2.2.1?package-id=7a267454a2c6e66a",
    "dependsOn": [
     "pkg:npm/graceful-fs@4.2.12?package-id=5088f9ed4785edcc",
-    "pkg:npm/micromatch@2.3.11?package-id=e49a7e19a49a170c",
     "pkg:npm/micromatch@3.1.10?package-id=91ae8d647daa7155",
     "pkg:npm/readable-stream@2.3.8?package-id=deca1a198ab80d23"
    ]
@@ -10845,7 +10760,6 @@
   {
    "ref": "pkg:npm/regex-not@1.0.2?package-id=fd1cb48cec7b9a90",
    "dependsOn": [
-    "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
     "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
     "pkg:npm/safe-regex@1.1.0?package-id=31105e0d981dfb36"
    ]
@@ -10866,9 +10780,7 @@
    "ref": "pkg:npm/set-value@2.0.1?package-id=f2bcff89a2597c1e",
    "dependsOn": [
     "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
-    "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
     "pkg:npm/is-extendable@0.1.1?package-id=b38a92379a4a6f4d",
-    "pkg:npm/is-extendable@1.0.1?package-id=46636db4e52fc8c8",
     "pkg:npm/is-plain-object@2.0.4?package-id=bc6f55184533a992",
     "pkg:npm/split-string@3.1.0?package-id=5b472bbc6127c3ae"
    ]
@@ -10876,10 +10788,7 @@
   {
    "ref": "pkg:npm/snapdragon-node@2.1.1?package-id=486939f8e0699ab1",
    "dependsOn": [
-    "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
     "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
-    "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c",
     "pkg:npm/snapdragon-util@3.0.1?package-id=afb559de327aa4ed"
    ]
@@ -10887,9 +10796,7 @@
   {
    "ref": "pkg:npm/snapdragon-util@3.0.1?package-id=afb559de327aa4ed",
    "dependsOn": [
-    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce",
-    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb",
-    "pkg:npm/kind-of@6.0.3?package-id=acb7f2d4284e75ae"
+    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce"
    ]
   },
   {
@@ -10898,10 +10805,7 @@
     "pkg:npm/base@0.11.2?package-id=7490b6d0c75d1cc4",
     "pkg:npm/debug@2.6.9?package-id=791d0c8d38a3b042",
     "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
-    "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
-    "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
     "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
-    "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
     "pkg:npm/map-cache@0.2.2?package-id=df41687ccfca7fda",
     "pkg:npm/source-map-resolve@0.5.3?package-id=dfdc8061a8203e38",
     "pkg:npm/source-map@0.5.7?package-id=90564c80a7368a9d",
@@ -10927,7 +10831,6 @@
   {
    "ref": "pkg:npm/split-string@3.1.0?package-id=5b472bbc6127c3ae",
    "dependsOn": [
-    "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
     "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3"
    ]
   },
@@ -10935,8 +10838,6 @@
    "ref": "pkg:npm/static-extend@0.1.2?package-id=ae4d720c30d43361",
    "dependsOn": [
     "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
-    "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
-    "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
     "pkg:npm/object-copy@0.1.0?package-id=643bf3ad959baf02"
    ]
   },
@@ -10955,27 +10856,20 @@
   {
    "ref": "pkg:npm/to-object-path@0.3.0?package-id=66115d82ff6dbb3a",
    "dependsOn": [
-    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce",
-    "pkg:npm/kind-of@4.0.0?package-id=ecbcf87ae76c87eb",
-    "pkg:npm/kind-of@6.0.3?package-id=acb7f2d4284e75ae"
+    "pkg:npm/kind-of@3.2.2?package-id=e40a70875be08cce"
    ]
   },
   {
    "ref": "pkg:npm/to-regex-range@2.1.1?package-id=4242208ae6a86419",
    "dependsOn": [
-    "pkg:npm/is-number@2.1.0?package-id=a6e3a093ceaf2439",
     "pkg:npm/is-number@3.0.0?package-id=c3995f664a4c5643",
-    "pkg:npm/is-number@4.0.0?package-id=231d9eeccfb87b61",
     "pkg:npm/repeat-string@1.6.1?package-id=13270fba70cb957e"
    ]
   },
   {
    "ref": "pkg:npm/to-regex@3.0.2?package-id=e3380973e22aa0e8",
    "dependsOn": [
-    "pkg:npm/define-property@0.2.5?package-id=81753f6252e24c3b",
-    "pkg:npm/define-property@1.0.0?package-id=cdd068d22909280d",
     "pkg:npm/define-property@2.0.2?package-id=eb9dfaa30544d638",
-    "pkg:npm/extend-shallow@2.0.1?package-id=e6ddf7429864ebe3",
     "pkg:npm/extend-shallow@3.0.2?package-id=0763256cb8dba4c3",
     "pkg:npm/regex-not@1.0.2?package-id=fd1cb48cec7b9a90",
     "pkg:npm/safe-regex@1.1.0?package-id=31105e0d981dfb36"
@@ -10987,7 +10881,6 @@
     "pkg:npm/arr-union@3.1.0?package-id=04dd9cbb94668bea",
     "pkg:npm/get-value@2.0.6?package-id=147b2b0b7e992499",
     "pkg:npm/is-extendable@0.1.1?package-id=b38a92379a4a6f4d",
-    "pkg:npm/is-extendable@1.0.1?package-id=46636db4e52fc8c8",
     "pkg:npm/set-value@2.0.1?package-id=f2bcff89a2597c1e"
    ]
   },
@@ -10995,8 +10888,6 @@
    "ref": "pkg:npm/unset-value@1.0.0?package-id=4aab346e3d1212e9",
    "dependsOn": [
     "pkg:npm/has-value@0.3.1?package-id=8a53c9026d1c7b90",
-    "pkg:npm/has-value@1.0.0?package-id=8cfd1b6963797583",
-    "pkg:npm/isobject@2.1.0?package-id=4733f230b74ef53f",
     "pkg:npm/isobject@3.0.1?package-id=e1ac65445aa0025c"
    ]
   },

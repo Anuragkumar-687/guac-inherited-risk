@@ -22,6 +22,8 @@ import subprocess
 from pathlib import Path
 from urllib.parse import unquote
 
+from .guac import purl_key
+
 # GUAC v1.1.0 does not recognise CycloneDX 1.7 (Syft 1.57's default);
 # support landed later in guacsec/guac#3120.
 SYFT_FORMAT = "cyclonedx-json@1.6"
@@ -120,7 +122,7 @@ def add_go_edges(bom: dict, graph: str, selected: dict[str, str]) -> dict:
     return bom
 
 
-NPM_EDGE_FIELDS = ("dependencies", "optionalDependencies", "peerDependencies")
+NPM_EDGE_FIELDS = (("dependencies", "dependency"), ("optionalDependencies", "optional"), ("peerDependencies", "peer"))
 
 
 def _npm_resolve(lock: dict, from_path: str, dep: str) -> str | None:
@@ -136,39 +138,75 @@ def _npm_resolve(lock: dict, from_path: str, dep: str) -> str | None:
         base = base[:cut] if cut > 0 else ""
 
 
-def add_npm_edges(bom: dict, lock: dict) -> dict:
-    """Add the edges Syft leaves out of npm SBOMs, using package-lock.json (v2/v3).
-
-    Syft links a package only through `dependencies`, so optional dependencies (fsevents,
-    platform binaries) and peer dependencies that npm installs are listed without an edge.
-    Every installed dependency, optional or peer, is linked here; existing edges are kept.
-    """
-    packages = lock.get("packages") or {}
+def _npm_refs(bom: dict) -> dict[tuple[str, str], str]:
+    """(name, version) -> bom-ref for every npm component, the root included."""
     ref = {}
     for comp in [bom.get("metadata", {}).get("component") or {}, *bom.get("components", [])]:
         purl = strip_qualifiers(comp.get("purl") or "")
         if purl.startswith("pkg:npm/") and "@" in purl[len("pkg:npm/"):] and comp.get("bom-ref"):
             name, version = unquote(purl[len("pkg:npm/"):]).rsplit("@", 1)
             ref[(name, version)] = comp["bom-ref"]
+    return ref
 
-    edges = {d["ref"]: set(d.get("dependsOn", [])) for d in bom.get("dependencies", [])}
+
+def npm_lock_edges(bom: dict, lock: dict) -> tuple[set[str], dict[tuple[str, str], set[str]]]:
+    """Edges between installed packages as npm resolves them, with the lockfile fields they come from.
+
+    Returns the refs of components found in the lockfile and {(from_ref, to_ref): {kinds}}.
+    A dependency that is not installed (an optional one for another platform, or a peer
+    nobody provides) has no entry in the lockfile and gets no edge.
+    """
+    packages = lock.get("packages") or {}
+    ref = _npm_refs(bom)
+    in_lock, edges = set(), {}
     for path, entry in packages.items():
         if not path:
             continue
         src = ref.get((entry.get("name") or path.rsplit("node_modules/", 1)[-1], entry.get("version")))
         if src is None:
             continue
-        for field in NPM_EDGE_FIELDS:
+        in_lock.add(src)
+        for field, kind in NPM_EDGE_FIELDS:
             for dep in entry.get(field) or {}:
                 target = _npm_resolve(packages, path, dep)
                 if target is None:
-                    continue  # optional dependency for another platform, or peer not installed
+                    continue
                 t = packages[target]
                 dst = ref.get((t.get("name") or dep, t.get("version")))
                 if dst and dst != src:
-                    edges.setdefault(src, set()).add(dst)
+                    edges.setdefault((src, dst), set()).add(kind)
+    return in_lock, edges
+
+
+def add_npm_edges(bom: dict, lock: dict) -> dict:
+    """Rebuild the npm edges of an SBOM from package-lock.json (v2/v3).
+
+    Syft matches dependencies by name, so a package can end up linked to every installed
+    copy of a dependency instead of the one Node resolves (gulp's chokidar and glob-stream
+    each get both glob-parent 5.1.2 and 6.0.2), and it skips optional and peer dependencies.
+    Every package found in the lockfile gets exactly the edges npm resolves for it; edges of
+    components that are not in the lockfile are kept as Syft wrote them.
+    """
+    in_lock, lock_edges = npm_lock_edges(bom, lock)
+    edges = {d["ref"]: set(d.get("dependsOn", [])) for d in bom.get("dependencies", []) if d["ref"] not in in_lock}
+    for src, dst in lock_edges:
+        edges.setdefault(src, set()).add(dst)
     bom["dependencies"] = [{"ref": r, "dependsOn": sorted(d)} for r, d in sorted(edges.items())]
     return bom
+
+
+def npm_peer_edges(bom: dict, lock: dict) -> list[list[str]]:
+    """Edges that exist only because of peerDependencies, as [from_purl, to_purl] keys.
+
+    A peer is a requirement on the host project, not something the package installs, so the
+    analysis reports question 2 with and without these edges.
+    """
+    purl = {}
+    for comp in [bom.get("metadata", {}).get("component") or {}, *bom.get("components", [])]:
+        if comp.get("bom-ref") and comp.get("purl"):
+            purl[comp["bom-ref"]] = purl_key(comp["purl"])
+    _, lock_edges = npm_lock_edges(bom, lock)
+    return sorted([purl[s], purl[d]] for (s, d), kinds in lock_edges.items() if kinds == {"peer"})
 
 
 def anchor(bom: dict, root_purl: str) -> dict:

@@ -11,8 +11,8 @@
     "guac_scorecard_age_days_median": 112.0,
     "osv": {
       "guac_raw_ids_vs_distinct": [
-        62,
-        47
+        61,
+        46
       ],
       "packages_count_disagrees": [],
       "packages_with_no_guac_vuln_node": 0
@@ -71,6 +71,8 @@
       "guac_only": 3,
       "neither": 43
     },
+    "source_alternatives": 0,
+    "source_alternatives_scores_differ": 0,
     "weak_flips": [
       {
         "api": 5.2,
@@ -158,6 +160,26 @@
     "check_fail_below": 5,
     "weak_below": 5.0,
     "well_scored_at_least": 7.0
+  },
+  "npm_peer_edges": {
+    "most_affected": [],
+    "peer_edges": 7,
+    "peer_only_packages": 0,
+    "q2": {
+      "api": {
+        "changed": [],
+        "well_scored": 11,
+        "with_peers": 8,
+        "without_peers": 8
+      },
+      "guac": {
+        "changed": [],
+        "well_scored": 9,
+        "with_peers": 7,
+        "without_peers": 7
+      }
+    },
+    "roots_with_peer_only_packages": 0
   },
   "q1_checks_api": {
     "go": [

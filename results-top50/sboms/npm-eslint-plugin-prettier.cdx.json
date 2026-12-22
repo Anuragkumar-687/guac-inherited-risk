@@ -4253,7 +4253,6 @@
     "pkg:npm/%40cacheable/utils@2.5.0?package-id=fecfb4351671fce4",
     "pkg:npm/%40keyv/bigmap@1.3.1?package-id=6b503e28d88355b7",
     "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
-    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376",
     "pkg:npm/keyv@5.6.0?package-id=c4dc93e9e18af7dc"
    ]
   },
@@ -4268,7 +4267,6 @@
    "ref": "pkg:npm/%40eslint-community/eslint-utils@4.10.1?package-id=3cdb04087c0ca8a6",
    "dependsOn": [
     "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
-    "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf",
     "pkg:npm/eslint@10.17.0?package-id=dab2d2a9bde39edc"
    ]
   },
@@ -4318,7 +4316,6 @@
    "dependsOn": [
     "pkg:npm/hashery@1.5.1?package-id=4388c761d063d97d",
     "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
-    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376",
     "pkg:npm/keyv@5.6.0?package-id=c4dc93e9e18af7dc"
    ]
   },
@@ -4349,7 +4346,6 @@
     "pkg:npm/%40cacheable/memory@2.2.0?package-id=7df1212734813034",
     "pkg:npm/%40cacheable/utils@2.5.0?package-id=fecfb4351671fce4",
     "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
-    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376",
     "pkg:npm/keyv@5.6.0?package-id=c4dc93e9e18af7dc",
     "pkg:npm/qified@0.10.1?package-id=6a25e13795eacb8f"
    ]
@@ -4402,7 +4398,6 @@
     "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
     "pkg:npm/escape-string-regexp@4.0.0?package-id=187134a6087c893e",
     "pkg:npm/eslint-scope@9.1.3?package-id=2baf82a2dcce3465",
-    "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
     "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf",
     "pkg:npm/espree@11.2.0?package-id=85593a3226db0c86",
     "pkg:npm/esquery@1.7.0?package-id=91d7a515c5c689da",
@@ -4425,7 +4420,6 @@
    "dependsOn": [
     "pkg:npm/acorn-jsx@5.3.2?package-id=ce1cd2bfc526c0fd",
     "pkg:npm/acorn@8.19.2?package-id=9a8c2089c072244b",
-    "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
     "pkg:npm/eslint-visitor-keys@5.0.1?package-id=54c2e98aa934eddf"
    ]
   },
@@ -4453,8 +4447,7 @@
    "dependsOn": [
     "pkg:npm/cacheable@2.5.0?package-id=4beebebc3201d776",
     "pkg:npm/flatted@3.6.1?package-id=daf15240afcfd7a5",
-    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
-    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376"
+    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7"
    ]
   },
   {
@@ -4472,8 +4465,7 @@
   {
    "ref": "pkg:npm/hashery@1.5.1?package-id=4388c761d063d97d",
    "dependsOn": [
-    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
-    "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376"
+    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7"
    ]
   },
   {
@@ -4540,7 +4532,6 @@
   {
    "ref": "pkg:npm/qified@0.10.1?package-id=6a25e13795eacb8f",
    "dependsOn": [
-    "pkg:npm/hookified@1.15.1?package-id=dae0527eaa1b8bd7",
     "pkg:npm/hookified@2.2.0?package-id=c1ecb886298a4376"
    ]
   },

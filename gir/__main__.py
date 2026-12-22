@@ -76,7 +76,7 @@ def step_sbom() -> None:
     sboms = RESULTS / "sboms"
     sboms.mkdir(parents=True, exist_ok=True)
     spec = json.loads(ROOTS.read_text())
-    resolved, skipped = [], []
+    resolved, skipped, peers = [], [], {}
     for eco, roots in spec.items():
         if eco.startswith("_"):
             continue
@@ -100,6 +100,9 @@ def step_sbom() -> None:
                 print(f"skip  {eco:5} {root['name']}: {skipped[-1]['reason']}", file=sys.stderr)
                 continue
             (sboms / fname).write_text(json.dumps(bom, indent=1) + "\n")
+            lock = WORK / f"{eco}-{root['name'].replace('/', '_')}" / "package-lock.json"
+            if eco == "npm" and lock.exists():
+                peers[f"file:///sboms/{fname}"] = sbom.npm_peer_edges(bom, json.loads(lock.read_text()))
             resolved.append({
                 "ecosystem": eco,
                 "name": root["name"],
@@ -112,6 +115,7 @@ def step_sbom() -> None:
             print(f"{eco:5} {root['name']}@{root['version']}: {resolved[-1]['components']} components")
     save("roots.lock.json", resolved)
     save("skipped.json", skipped)
+    save("peer_edges.json", peers)
 
 
 def step_guac() -> None:
@@ -139,7 +143,8 @@ def step_analyze() -> None:
     edges = {r["origin"]: r["sbom_edges"] for r in roots}
     sboms = {r["origin"]: json.loads(p.read_text())
              for r in roots if (p := RESULTS / "sboms" / Path(r["origin"]).name).exists()}
-    result = analyze.analyze(roots, load("snapshot.json"), load("direct.json"), edges, sboms)
+    peers = load("peer_edges.json") if (RESULTS / "peer_edges.json").exists() else None
+    result = analyze.analyze(roots, load("snapshot.json"), load("direct.json"), edges, sboms, peers)
     save("analysis.json", result)
     (RESULTS / "report.md").write_text(report.render(result, roots))
     print(f"wrote {RESULTS / 'report.md'}")

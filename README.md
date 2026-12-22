@@ -15,13 +15,14 @@ compared with calling the Scorecard API and OSV directly, as most quick pilots d
 On the 50 most depended-on packages per ecosystem (147 roots, 1,687 package versions, 967 repos):
 
 - **Hidden dependency risk.** 20 of the 37 well-scored roots (Scorecard >= 7) depend on at least one
-  weak package, and 7 on a package with a known OSV advisory. Depending on the thresholds, that is
-  anywhere from 14 to 22 of 37 ([table](#thresholds)).
+  weak package, and 8 on a package with a known OSV advisory. Depending on the thresholds, that is
+  anywhere from 15 to 22 of 37 ([table](#thresholds)).
 - **The data source matters.** Through GUAC, Scorecards come from deps.dev and are dated 2026-08-24.
   Against the Scorecard API, 47 repos cross the "< 5" line and 25 of 147 roots change their answer.
-- **Missing data has causes.** 151 package versions lose their source link in GUAC because of URL forms
+- **Missing data has causes.** 150 package versions lose their source link in GUAC because of URL forms
   it rejects. Syft's npm SBOMs left 1,283 installed peer and optional dependencies unlinked from the
-  root; the pipeline now adds those edges from `package-lock.json` ([details](#incomplete-sboms)).
+  root and linked some packages to the wrong copy of a dependency; the pipeline now builds npm edges
+  from `package-lock.json` ([details](#incomplete-sboms)).
 - **Shared weak points.** `picocolors` (Scorecard 3.2) is in 18 of the 50 npm trees,
   `escape-string-regexp` (3.7) and `supports-color` (4.2) in 16, `js-tokens` (2.9) in 15.
 
@@ -44,7 +45,8 @@ A larger run over the 50 most depended-on packages per ecosystem (ranked by
 roots.json ──► sbom   one throwaway workspace per root (npm lock / uv lock / go mod tidy)
                       Syft → CycloneDX 1.6, re-anchored on the real root package
                       Go: edges added from `go mod graph` (Syft emits none for Go)
-                      npm: optional and peer edges added from package-lock.json
+                      npm: edges rebuilt from package-lock.json (peer edges listed
+                      in peer_edges.json)
           ──► guac    in-memory guacgql, `guacone collect files`
                       with --add-depsdev-on-ingest (sources + Scorecards) and
                       --add-vuln-on-ingest (OSV); export via GraphQL
@@ -87,7 +89,7 @@ From the 2026-12-13 run, with Scorecard API lookups redone on 2026-12-14 (detail
    Scorecard in GUAC and count as *unknown*. The `git://` case is guacsec/guac#3362
    (fix in #3363); `http://` and scp-style URLs are not covered by that fix.
 3. **Vulnerability IDs are not alias-merged.** GUAC stores GHSA, PYSEC and GO IDs
-   separately: 62 IDs are 47 distinct advisories.
+   separately: 61 IDs are 46 distinct advisories.
 4. **GUAC keeps the edges it is given.** Once each SBOM is anchored on its root package, every
    `dependsOn` edge comes back out of GUAC unchanged, and edges stay attributable to their SBOM
    through `origin`, so roots that share packages don't leak edges into each other's trees.
@@ -114,8 +116,9 @@ The same effects hold on the larger sample (1,687 package versions, 967 repos):
 
 - GUAC's Scorecards: median age 112 days vs 14 for the API; 47 repos cross the < 5
   threshold and 25 of 147 roots change their question 2 classification.
-- 151 package versions have no source link in GUAC v1.1.0 (124 npm, 23 PyPI, 4 Go). With
-  guacsec/guac#3363 and #3364 applied, 32 remain, and GUAC ingests 963 Scorecards instead of 858.
+- 150 package versions have no source link in GUAC v1.1.0 (123 npm, 23 PyPI, 4 Go). With
+  guacsec/guac#3363 and #3364 applied, 32 remained in the Dec 16 run, and GUAC ingested 963
+  Scorecards instead of 858.
 - Shared weak points show up in npm: `picocolors` (Scorecard 3.2) is in 18 of 50 root
   trees, `escape-string-regexp` (3.7) and `supports-color` (4.2) in 16, `js-tokens` (2.9) in 15.
 - Alias double counting is small here (66 IDs, 65 advisories); the 24-root figure was
@@ -132,9 +135,9 @@ The definitions used everywhere else are the middle cell.
 
 | Well-scored at | weak < 4 | weak < 5 | weak < 6 |
 |---|---:|---:|---:|
-| >= 6 | 25/64 · 22/59 | 34/64 · 28/59 | 37/64 · 30/59 |
-| >= 7 | 14/37 · 12/37 | **20/37** · 17/37 | 22/37 · 18/37 |
-| >= 8 | 3/12 · 4/15 | 6/12 · 7/15 | 7/12 · 8/15 |
+| >= 6 | 27/64 · 22/59 | 34/64 · 28/59 | 37/64 · 30/59 |
+| >= 7 | 15/37 · 12/37 | **20/37** · 17/37 | 22/37 · 18/37 |
+| >= 8 | 4/12 · 4/15 | 6/12 · 7/15 | 7/12 · 8/15 |
 
 The answer to question 2 moves more with the weak cut-off than with the data source, so the study
 should publish it as a range, not a single number.
@@ -156,6 +159,22 @@ edges. The trees grow from 1,473 to 1,687 package versions. Which well-scored ro
 dependency does not change with GUAC's Scorecards (20 of 37), but with the Scorecard API it goes from
 16 to 17 (rollup), and the shared weak points get sharper: `picocolors` goes from 13 to 18 npm trees.
 
+Syft also links npm packages to their dependencies by name, so when a lockfile has two versions of
+a package, every package that needs it gets an edge to both. In `gulp`, `chokidar` asks for
+`glob-parent ~5.1.2` (the hoisted copy) and `glob-stream` for `^6.0.2` (a nested copy), and Syft
+links each of them to both. That was 499 edges in 16 of the 50 npm SBOMs. The pipeline now builds
+every npm edge from `package-lock.json`, resolving each dependency the way Node does (nearest
+`node_modules` first), and keeps Syft's edges only for components the lockfile doesn't list. No tree
+gains or loses a package, so the answers don't change; the depths and paths are now correct.
+
+Peer dependencies are a judgment call: npm installs them, but they are requirements on the host
+project rather than something the package itself pulls in. The pipeline links them and writes the
+edges that exist only because of a peer to `peer_edges.json`; the report gives question 2 with and
+without them. In the 147-root run, 226 edges are peer-only, and leaving them out removes 1,077 packages
+from 17 trees (`ts-jest` loses 300, since `jest`, `babel-jest`, `@babel/core` and `typescript` are its
+peers). Question 2 is the same either way:
+20 of 37 with GUAC's Scorecards, 17 of 37 with the API.
+
 ## Corrections
 
 - 2026-12-14: the first version of these results queried the Scorecard API with GUAC's
@@ -164,6 +183,16 @@ dependency does not change with GUAC's Scorecards (20 of 37), but with the Score
   (was 45) and 25 of 147 roots change their question 2 answer (was 27; `typescript` and
   `flake8` drop out). In the 24-root run, 5 roots change (was 6; `jsonwebtoken` drops out).
   The GUAC-side results (questions 1–3) are unchanged, and so are the conclusions.
+
+- 2026-12-23: rerun with lockfile-only npm edges (above). Three things moved that are not about
+  edges. OSV narrowed GHSA-c6wh-w8c3-cv3g to `glob` 14.0.0–14.0.5 and added advisories for
+  `pillow` 13.0.0 and `docutils` 0.22.4, so 8 of 37 well-scored roots now depend on a package with an
+  advisory (was 7; `matplotlib` is new). deps.dev now links `@babel/plugin-transform-class-properties`
+  to a repo, so 150 package versions lack a source link (was 151). And GUAC can link one package name to
+  two repos; the export used to keep whichever came last, so the result could change between runs. It
+  now prefers the repo with a Scorecard. That gives `@jridgewell/trace-mapping` (2.8) a Scorecard
+  instead of none, which adds one weak package to 11 npm trees. With the new advisories, the weak < 4
+  column of the threshold table moves up by 1–2. The 20 of 37 headline and the per-ecosystem split are unchanged.
 
 ## Limitations
 

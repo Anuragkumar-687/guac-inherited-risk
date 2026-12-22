@@ -4355,7 +4355,6 @@
    "dependsOn": [
     "pkg:npm/%40jridgewell/source-map@0.3.11?package-id=995bb7e1c9192b91",
     "pkg:npm/acorn@8.19.2?package-id=9a8c2089c072244b",
-    "pkg:npm/commander@14.0.3?package-id=43ddc3ab10c3fa57",
     "pkg:npm/commander@2.20.3?package-id=9ea2edd8d5790fd2",
     "pkg:npm/source-map-support@0.5.21?package-id=3d35b8fa79afc6b3"
    ]
@@ -4379,7 +4378,6 @@
    "dependsOn": [
     "pkg:npm/%40discoveryjs/json-ext@1.1.0?package-id=8c63cbc6760bfd38",
     "pkg:npm/commander@14.0.3?package-id=43ddc3ab10c3fa57",
-    "pkg:npm/commander@2.20.3?package-id=9ea2edd8d5790fd2",
     "pkg:npm/envinfo@7.21.0?package-id=576af0d56078e9ce",
     "pkg:npm/interpret@3.1.1?package-id=0fa34a525173ae02",
     "pkg:npm/rechoir@1.0.0?package-id=e33e2dc78615244e",

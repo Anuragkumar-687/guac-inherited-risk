@@ -3,25 +3,25 @@
     "api_newer_by_days": {
       "max": 112,
       "median": 98.0,
-      "over_30": 761
+      "over_30": 762
     },
-    "api_scorecard_age_days_median": 14,
+    "api_scorecard_age_days_median": 14.0,
     "as_of": "2026-12-14",
     "edge_gaps": {},
     "guac_scorecard_age_days_median": 112.0,
     "osv": {
       "guac_raw_ids_vs_distinct": [
-        66,
-        65
+        64,
+        63
       ],
       "packages_count_disagrees": [],
       "packages_with_no_guac_vuln_node": 0
     },
     "packages": 1687,
-    "packages_without_source": 151,
+    "packages_without_source": 150,
     "packages_without_source_by_eco": {
       "go": 4,
-      "npm": 124,
+      "npm": 123,
       "pypi": 23
     },
     "q2_changes": [
@@ -33,16 +33,16 @@
         "root": "pkg:npm/mocha@12.0.3"
       },
       {
-        "direct_weak": 37,
+        "direct_weak": 38,
         "direct_well": true,
-        "guac_weak": 37,
+        "guac_weak": 38,
         "guac_well": false,
         "root": "pkg:npm/webpack@5.113.0"
       },
       {
-        "direct_weak": 11,
+        "direct_weak": 12,
         "direct_well": false,
-        "guac_weak": 12,
+        "guac_weak": 13,
         "guac_well": true,
         "root": "pkg:npm/@babel/core@8.1.7"
       },
@@ -61,16 +61,16 @@
         "root": "pkg:npm/lodash@4.18.1"
       },
       {
-        "direct_weak": 20,
+        "direct_weak": 21,
         "direct_well": false,
-        "guac_weak": 23,
+        "guac_weak": 24,
         "guac_well": true,
         "root": "pkg:npm/@babel/preset-env@8.1.5"
       },
       {
         "direct_weak": 28,
         "direct_well": false,
-        "guac_weak": 27,
+        "guac_weak": 28,
         "guac_well": true,
         "root": "pkg:npm/babel-core@6.26.3"
       },
@@ -96,7 +96,7 @@
         "root": "pkg:npm/@typescript-eslint/parser@8.75.0"
       },
       {
-        "direct_weak": 138,
+        "direct_weak": 137,
         "direct_well": false,
         "guac_weak": 138,
         "guac_well": true,
@@ -110,9 +110,9 @@
         "root": "pkg:npm/babel-preset-es2015@6.24.1"
       },
       {
-        "direct_weak": 13,
+        "direct_weak": 14,
         "direct_well": false,
-        "guac_weak": 15,
+        "guac_weak": 16,
         "guac_well": true,
         "root": "pkg:npm/@babel/cli@8.1.7"
       },
@@ -201,17 +201,19 @@
         "root": "pkg:golang/github.com/klauspost/compress@v1.20.5"
       }
     ],
-    "repos_mapped": 967,
+    "repos_mapped": 968,
     "score_abs_delta": {
-      "at_least_1": 94,
+      "at_least_1": 93,
       "median": 0.1
     },
     "scorecard_coverage": {
-      "api_only": 11,
-      "both": 776,
+      "api_only": 10,
+      "both": 778,
       "guac_only": 71,
       "neither": 109
     },
+    "source_alternatives": 14,
+    "source_alternatives_scores_differ": 0,
     "weak_flips": [
       {
         "api": 6,
@@ -222,6 +224,11 @@
         "api": 5.2,
         "guac": 4.2,
         "repo": "github.com/annotated-types/annotated-types"
+      },
+      {
+        "api": 7.6,
+        "guac": 3.8,
+        "repo": "github.com/aseemk/json5"
       },
       {
         "api": 5.4,
@@ -244,6 +251,11 @@
         "repo": "github.com/es-shims/iterator-helpers"
       },
       {
+        "api": 5.6,
+        "guac": 3.7,
+        "repo": "github.com/es128/glob-parent"
+      },
+      {
         "api": 4.6,
         "guac": 5.4,
         "repo": "github.com/fatih/color"
@@ -262,11 +274,6 @@
         "api": 5.2,
         "guac": 3.8,
         "repo": "github.com/gulpjs/flagged-respawn"
-      },
-      {
-        "api": 5.6,
-        "guac": 3.7,
-        "repo": "github.com/gulpjs/glob-parent"
       },
       {
         "api": 5.5,
@@ -322,11 +329,6 @@
         "api": 5.1,
         "guac": 4.2,
         "repo": "github.com/joblib/threadpoolctl"
-      },
-      {
-        "api": 7.6,
-        "guac": 3.8,
-        "repo": "github.com/json5/json5"
       },
       {
         "api": 5.5,
@@ -389,7 +391,7 @@
         "repo": "github.com/pytorch/pytorch"
       },
       {
-        "api": 5.6,
+        "api": 5.2,
         "guac": 4.5,
         "repo": "github.com/rich-harris/magic-string"
       },
@@ -454,6 +456,51 @@
     "check_fail_below": 5,
     "weak_below": 5.0,
     "well_scored_at_least": 7.0
+  },
+  "npm_peer_edges": {
+    "most_affected": [
+      [
+        "pkg:npm/ts-jest@29.4.15",
+        300
+      ],
+      [
+        "pkg:npm/eslint-plugin-react@7.37.5",
+        80
+      ],
+      [
+        "pkg:npm/eslint-plugin-import@2.32.0",
+        78
+      ],
+      [
+        "pkg:npm/eslint-plugin-prettier@5.5.7",
+        77
+      ],
+      [
+        "pkg:npm/eslint-config-prettier@10.2.0",
+        76
+      ],
+      [
+        "pkg:npm/babel-eslint@10.1.0",
+        74
+      ]
+    ],
+    "peer_edges": 226,
+    "peer_only_packages": 1077,
+    "q2": {
+      "api": {
+        "changed": [],
+        "well_scored": 37,
+        "with_peers": 17,
+        "without_peers": 17
+      },
+      "guac": {
+        "changed": [],
+        "well_scored": 37,
+        "with_peers": 20,
+        "without_peers": 20
+      }
+    },
+    "roots_with_peer_only_packages": 17
   },
   "q1_checks_api": {
     "go": [
@@ -607,80 +654,80 @@
         "check": "Signed-Releases",
         "fail": 3,
         "fail_rate": 1.0,
-        "na": 612,
-        "repos": 615,
+        "na": 613,
+        "repos": 616,
         "scored": 3
       },
       {
         "check": "CII-Best-Practices",
-        "fail": 611,
-        "fail_rate": 0.993,
+        "fail": 612,
+        "fail_rate": 0.994,
         "na": 0,
-        "repos": 615,
-        "scored": 615
+        "repos": 616,
+        "scored": 616
       },
       {
         "check": "Fuzzing",
-        "fail": 604,
+        "fail": 605,
         "fail_rate": 0.984,
         "na": 1,
-        "repos": 615,
-        "scored": 614
+        "repos": 616,
+        "scored": 615
       },
       {
         "check": "Branch-Protection",
-        "fail": 460,
-        "fail_rate": 0.95,
+        "fail": 461,
+        "fail_rate": 0.951,
         "na": 131,
-        "repos": 615,
-        "scored": 484
+        "repos": 616,
+        "scored": 485
       },
       {
         "check": "SAST",
         "fail": 530,
         "fail_rate": 0.886,
         "na": 14,
-        "repos": 615,
+        "repos": 616,
         "scored": 598
       },
       {
         "check": "Code-Review",
-        "fail": 521,
-        "fail_rate": 0.847,
+        "fail": 523,
+        "fail_rate": 0.849,
         "na": 0,
-        "repos": 615,
-        "scored": 615
+        "repos": 616,
+        "scored": 616
       },
       {
         "check": "Token-Permissions",
-        "fail": 358,
-        "fail_rate": 0.796,
+        "fail": 361,
+        "fail_rate": 0.8,
         "na": 165,
-        "repos": 615,
-        "scored": 450
+        "repos": 616,
+        "scored": 451
       },
       {
         "check": "Maintained",
-        "fail": 485,
-        "fail_rate": 0.789,
+        "fail": 487,
+        "fail_rate": 0.791,
         "na": 0,
-        "repos": 615,
-        "scored": 615
+        "repos": 616,
+        "scored": 616
       },
       {
         "check": "Pinned-Dependencies",
-        "fail": 341,
+        "fail": 342,
         "fail_rate": 0.758,
         "na": 165,
-        "repos": 615,
-        "scored": 450
+        "repos": 616,
+        "scored": 451
       },
       {
         "check": "CI-Tests",
         "fail": 12,
         "fail_rate": 0.4,
         "na": 1,
-        "repos": 615,
+        "repos": 616,
         "scored": 30
       },
       {
@@ -688,23 +735,23 @@
         "fail": 242,
         "fail_rate": 0.393,
         "na": 0,
-        "repos": 615,
-        "scored": 615
+        "repos": 616,
+        "scored": 616
       },
       {
         "check": "Vulnerabilities",
         "fail": 9,
         "fail_rate": 0.25,
         "na": 0,
-        "repos": 615,
+        "repos": 616,
         "scored": 36
       },
       {
         "check": "Dependency-Update-Tool",
-        "fail": 3,
-        "fail_rate": 0.086,
+        "fail": 2,
+        "fail_rate": 0.057,
         "na": 0,
-        "repos": 615,
+        "repos": 616,
         "scored": 35
       },
       {
@@ -712,39 +759,39 @@
         "fail": 8,
         "fail_rate": 0.013,
         "na": 0,
-        "repos": 615,
-        "scored": 615
+        "repos": 616,
+        "scored": 616
       },
       {
         "check": "Dangerous-Workflow",
         "fail": 2,
         "fail_rate": 0.004,
         "na": 165,
-        "repos": 615,
-        "scored": 450
+        "repos": 616,
+        "scored": 451
       },
       {
         "check": "Binary-Artifacts",
         "fail": 2,
         "fail_rate": 0.003,
         "na": 0,
-        "repos": 615,
-        "scored": 615
+        "repos": 616,
+        "scored": 616
       },
       {
         "check": "Contributors",
         "fail": 0,
         "fail_rate": 0.0,
         "na": 0,
-        "repos": 615,
+        "repos": 616,
         "scored": 31
       },
       {
         "check": "Packaging",
         "fail": 0,
         "fail_rate": 0.0,
-        "na": 570,
-        "repos": 615,
+        "na": 571,
+        "repos": 616,
         "scored": 45
       }
     ],
@@ -1023,112 +1070,112 @@
         "check": "Signed-Releases",
         "fail": 3,
         "fail_rate": 1.0,
-        "na": 678,
-        "repos": 681,
+        "na": 680,
+        "repos": 683,
         "scored": 3
       },
       {
         "check": "CII-Best-Practices",
-        "fail": 678,
+        "fail": 680,
         "fail_rate": 0.996,
         "na": 0,
-        "repos": 681,
-        "scored": 681
+        "repos": 683,
+        "scored": 683
       },
       {
         "check": "Fuzzing",
-        "fail": 671,
+        "fail": 673,
         "fail_rate": 0.985,
         "na": 0,
-        "repos": 681,
-        "scored": 681
+        "repos": 683,
+        "scored": 683
       },
       {
         "check": "Branch-Protection",
-        "fail": 462,
+        "fail": 464,
         "fail_rate": 0.951,
         "na": 195,
-        "repos": 681,
-        "scored": 486
+        "repos": 683,
+        "scored": 488
       },
       {
         "check": "SAST",
-        "fail": 609,
+        "fail": 611,
         "fail_rate": 0.896,
         "na": 1,
-        "repos": 681,
-        "scored": 680
+        "repos": 683,
+        "scored": 682
       },
       {
         "check": "Pinned-Dependencies",
-        "fail": 449,
+        "fail": 451,
         "fail_rate": 0.879,
         "na": 170,
-        "repos": 681,
-        "scored": 511
+        "repos": 683,
+        "scored": 513
       },
       {
         "check": "Code-Review",
-        "fail": 525,
-        "fail_rate": 0.771,
+        "fail": 527,
+        "fail_rate": 0.772,
         "na": 0,
-        "repos": 681,
-        "scored": 681
+        "repos": 683,
+        "scored": 683
       },
       {
         "check": "Maintained",
-        "fail": 517,
-        "fail_rate": 0.759,
+        "fail": 519,
+        "fail_rate": 0.76,
         "na": 0,
-        "repos": 681,
-        "scored": 681
+        "repos": 683,
+        "scored": 683
       },
       {
         "check": "Token-Permissions",
-        "fail": 366,
-        "fail_rate": 0.716,
+        "fail": 368,
+        "fail_rate": 0.717,
         "na": 170,
-        "repos": 681,
-        "scored": 511
+        "repos": 683,
+        "scored": 513
       },
       {
         "check": "Security-Policy",
-        "fail": 248,
-        "fail_rate": 0.364,
+        "fail": 249,
+        "fail_rate": 0.365,
         "na": 0,
-        "repos": 681,
-        "scored": 681
+        "repos": 683,
+        "scored": 683
       },
       {
         "check": "License",
         "fail": 8,
         "fail_rate": 0.012,
         "na": 0,
-        "repos": 681,
-        "scored": 681
+        "repos": 683,
+        "scored": 683
       },
       {
         "check": "Dangerous-Workflow",
         "fail": 2,
         "fail_rate": 0.004,
         "na": 170,
-        "repos": 681,
-        "scored": 511
+        "repos": 683,
+        "scored": 513
       },
       {
         "check": "Binary-Artifacts",
         "fail": 2,
         "fail_rate": 0.003,
         "na": 0,
-        "repos": 681,
-        "scored": 681
+        "repos": 683,
+        "scored": 683
       },
       {
         "check": "Packaging",
         "fail": 0,
         "fail_rate": 0.0,
-        "na": 654,
-        "repos": 681,
+        "na": 656,
+        "repos": 683,
         "scored": 27
       }
     ],
@@ -1309,9 +1356,9 @@
       "root": "pkg:npm/jest@30.5.2",
       "root_score": null,
       "shallowest_weak": 1,
-      "unknown": 94,
+      "unknown": 93,
       "vulnerable": 4,
-      "weak": 140,
+      "weak": 141,
       "well_scored": false
     },
     {
@@ -1331,9 +1378,9 @@
       "root": "pkg:npm/webpack@5.113.0",
       "root_score": 5.6,
       "shallowest_weak": 1,
-      "unknown": 9,
+      "unknown": 8,
       "vulnerable": 0,
-      "weak": 37,
+      "weak": 38,
       "well_scored": false
     },
     {
@@ -1353,9 +1400,9 @@
       "root": "pkg:npm/@babel/core@8.1.7",
       "root_score": 7.2,
       "shallowest_weak": 1,
-      "unknown": 8,
+      "unknown": 7,
       "vulnerable": 0,
-      "weak": 12,
+      "weak": 13,
       "well_scored": true
     },
     {
@@ -1364,9 +1411,9 @@
       "root": "pkg:npm/babel-loader@10.1.1",
       "root_score": 6.4,
       "shallowest_weak": 1,
-      "unknown": 8,
+      "unknown": 7,
       "vulnerable": 0,
-      "weak": 18,
+      "weak": 19,
       "well_scored": false
     },
     {
@@ -1430,9 +1477,9 @@
       "root": "pkg:npm/@babel/preset-env@8.1.5",
       "root_score": 7.2,
       "shallowest_weak": 1,
-      "unknown": 9,
+      "unknown": 7,
       "vulnerable": 0,
-      "weak": 23,
+      "weak": 24,
       "well_scored": true
     },
     {
@@ -1441,9 +1488,9 @@
       "root": "pkg:npm/babel-eslint@10.1.0",
       "root_score": 3.2,
       "shallowest_weak": 1,
-      "unknown": 38,
+      "unknown": 37,
       "vulnerable": 0,
-      "weak": 43,
+      "weak": 44,
       "well_scored": false
     },
     {
@@ -1452,9 +1499,9 @@
       "root": "pkg:npm/babel-core@6.26.3",
       "root_score": 7.2,
       "shallowest_weak": 1,
-      "unknown": 8,
+      "unknown": 7,
       "vulnerable": 2,
-      "weak": 27,
+      "weak": 28,
       "well_scored": true
     },
     {
@@ -1529,9 +1576,9 @@
       "root": "pkg:npm/ts-node@10.9.2",
       "root_score": null,
       "shallowest_weak": 1,
-      "unknown": 4,
+      "unknown": 3,
       "vulnerable": 0,
-      "weak": 12,
+      "weak": 13,
       "well_scored": false
     },
     {
@@ -1551,9 +1598,9 @@
       "root": "pkg:npm/webpack-cli@7.3.3",
       "root_score": 6.1,
       "shallowest_weak": 1,
-      "unknown": 11,
+      "unknown": 10,
       "vulnerable": 0,
-      "weak": 46,
+      "weak": 47,
       "well_scored": false
     },
     {
@@ -1573,9 +1620,9 @@
       "root": "pkg:npm/ts-jest@29.4.15",
       "root_score": 5.2,
       "shallowest_weak": 1,
-      "unknown": 98,
+      "unknown": 97,
       "vulnerable": 4,
-      "weak": 143,
+      "weak": 144,
       "well_scored": false
     },
     {
@@ -1628,8 +1675,8 @@
       "root": "pkg:npm/babel-cli@6.26.0",
       "root_score": 7.2,
       "shallowest_weak": 1,
-      "unknown": 29,
-      "vulnerable": 8,
+      "unknown": 28,
+      "vulnerable": 7,
       "weak": 138,
       "well_scored": true
     },
@@ -1716,9 +1763,9 @@
       "root": "pkg:npm/style-loader@4.0.0",
       "root_score": 5.8,
       "shallowest_weak": 2,
-      "unknown": 9,
+      "unknown": 8,
       "vulnerable": 0,
-      "weak": 37,
+      "weak": 38,
       "well_scored": false
     },
     {
@@ -1727,8 +1774,8 @@
       "root": "pkg:npm/tslint@6.1.3",
       "root_score": 3.2,
       "shallowest_weak": 1,
-      "unknown": 7,
-      "vulnerable": 1,
+      "unknown": 6,
+      "vulnerable": 0,
       "weak": 24,
       "well_scored": false
     },
@@ -1738,9 +1785,9 @@
       "root": "pkg:npm/@babel/cli@8.1.7",
       "root_score": 7.2,
       "shallowest_weak": 1,
-      "unknown": 10,
+      "unknown": 9,
       "vulnerable": 0,
-      "weak": 15,
+      "weak": 16,
       "well_scored": true
     },
     {
@@ -1782,9 +1829,9 @@
       "root": "pkg:npm/node-sass@9.0.0",
       "root_score": 3.2,
       "shallowest_weak": 1,
-      "unknown": 38,
-      "vulnerable": 6,
-      "weak": 120,
+      "unknown": 37,
+      "vulnerable": 3,
+      "weak": 118,
       "well_scored": false
     },
     {
@@ -1849,8 +1896,8 @@
       "root_score": 9.1,
       "shallowest_weak": 1,
       "unknown": 1,
-      "vulnerable": 0,
-      "weak": 2,
+      "vulnerable": 1,
+      "weak": 3,
       "well_scored": true
     },
     {
@@ -2134,9 +2181,9 @@
       "root": "pkg:pypi/sphinx-rtd-theme@3.1.0",
       "root_score": 2.9,
       "shallowest_weak": 1,
-      "unknown": 4,
-      "vulnerable": 0,
-      "weak": 10,
+      "unknown": 3,
+      "vulnerable": 1,
+      "weak": 11,
       "well_scored": false
     },
     {
@@ -2245,8 +2292,8 @@
       "root_score": 6.2,
       "shallowest_weak": 2,
       "unknown": 1,
-      "vulnerable": 0,
-      "weak": 2,
+      "vulnerable": 1,
+      "weak": 3,
       "well_scored": false
     },
     {
@@ -2872,7 +2919,7 @@
         "weak_below": 4.0,
         "well_at_least": 6.0,
         "well_scored": 59,
-        "with_weak_dep": 22
+        "with_weak_dep": 23
       },
       {
         "weak_below": 5.0,
@@ -2890,7 +2937,7 @@
         "weak_below": 4.0,
         "well_at_least": 7.0,
         "well_scored": 37,
-        "with_weak_dep": 12
+        "with_weak_dep": 13
       },
       {
         "weak_below": 5.0,
@@ -2908,7 +2955,7 @@
         "weak_below": 4.0,
         "well_at_least": 8.0,
         "well_scored": 15,
-        "with_weak_dep": 4
+        "with_weak_dep": 5
       },
       {
         "weak_below": 5.0,
@@ -2928,7 +2975,7 @@
         "weak_below": 4.0,
         "well_at_least": 6.0,
         "well_scored": 64,
-        "with_weak_dep": 25
+        "with_weak_dep": 27
       },
       {
         "weak_below": 5.0,
@@ -2946,7 +2993,7 @@
         "weak_below": 4.0,
         "well_at_least": 7.0,
         "well_scored": 37,
-        "with_weak_dep": 14
+        "with_weak_dep": 15
       },
       {
         "weak_below": 5.0,
@@ -2964,7 +3011,7 @@
         "weak_below": 4.0,
         "well_at_least": 8.0,
         "well_scored": 12,
-        "with_weak_dep": 3
+        "with_weak_dep": 4
       },
       {
         "weak_below": 5.0,

@@ -118,10 +118,11 @@ def export(client: Client) -> dict:
         if src and dst:
             snap["edges"].append({"origin": d["origin"], "from": src, "to": dst, "type": d["dependencyType"]})
 
+    linked: dict[str, set[str]] = {}
     for h in client.query(f"{{ HasSourceAt(hasSourceAtSpec: {{}}) {{ package {PKG} source {SRC} }} }}")["HasSourceAt"]:
         purl = package_purl(h["package"], allow_name=True)
         if purl:
-            snap["sources"][purl] = source_repo(h["source"])
+            linked.setdefault(purl, set()).add(source_repo(h["source"]))
 
     cards = client.query(
         f"{{ scorecards(scorecardSpec: {{}}) {{ source {SRC} scorecard {{ aggregateScore timeScanned checks {{ check score }} }} }} }}"
@@ -136,6 +137,16 @@ def export(client: Client) -> dict:
                 "date": card["timeScanned"][:10],
                 "checks": {k["check"]: k["score"] for k in card["checks"]},
             }
+
+    # deps.dev can link one package name to several repos (old and new homes, such as
+    # es128/glob-parent and gulpjs/glob-parent). Pick one the same way every run: a repo
+    # with a Scorecard first, then by name, and keep the others for the report.
+    snap["source_alternatives"] = {}
+    for purl, repos in sorted(linked.items()):
+        ranked = sorted(repos, key=lambda r: (r not in snap["scorecards"], r))
+        snap["sources"][purl] = ranked[0]
+        if len(ranked) > 1:
+            snap["source_alternatives"][purl] = ranked
 
     vulns = client.query(
         f"{{ CertifyVuln(certifyVulnSpec: {{}}) {{ package {PKG} vulnerability {{ type vulnerabilityIDs {{ vulnerabilityID }} }} }} }}"

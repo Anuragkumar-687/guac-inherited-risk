@@ -71,12 +71,28 @@ def render(result: dict, roots: list[dict]) -> str:
             out.append(f"| >= {well:g} | " + " | ".join(cells) + " |")
         out.append("")
 
+    peers = result.get("npm_peer_edges")
+    if peers:
+        g, a = peers["q2"]["guac"], peers["q2"]["api"]
+        out += ["### Peer dependencies", "",
+                "npm lists peer dependencies as requirements on the host project, not as packages the dependent "
+                f"installs. {peers['peer_edges']} edges in the npm SBOMs exist only because of a peer dependency. "
+                f"Leaving them out removes {peers['peer_only_packages']} packages from "
+                f"{peers['roots_with_peer_only_packages']} trees (" + ", ".join(
+                    f"{short(k)} {v}" for k, v in peers["most_affected"]) + ").", "",
+                f"Well-scored roots with a weak dependency, with and without peer edges: "
+                f"{g['with_peers']}/{g['well_scored']} and {g['without_peers']}/{g['well_scored']} (GUAC Scorecards), "
+                f"{a['with_peers']}/{a['well_scored']} and {a['without_peers']}/{a['well_scored']} (Scorecard API)."
+                + (" Roots that change: " + ", ".join(short(r) for r in sorted(set(g["changed"]) | set(a["changed"]))) + "."
+                   if g["changed"] or a["changed"] else ""), ""]
+
     gaps = result.get("sbom_gaps")
     if gaps and gaps["by_ecosystem"]:
         out += ["## Components the SBOM lists but does not link to the root", "",
                 "Packages present in an SBOM but not reachable from its root through `dependsOn`, so they fall "
-                "outside the tree used above. Syft links npm packages through `dependencies` only, so peer and "
-                "optional dependencies that npm installs are listed without an edge.", "",
+                "outside the tree used above. Syft on its own links npm packages through `dependencies` only; the "
+                "pipeline rebuilds npm edges from `package-lock.json`, so peer and optional dependencies that npm "
+                "installs are linked.", "",
                 "| Ecosystem | Roots with gaps | Unlinked / listed components |", "|---|---:|---:|"]
         for eco, g in sorted(gaps["by_ecosystem"].items()):
             out.append(f"| {eco} | {g['roots_with_gaps']} of {g['roots']} | {g['unlinked']} / {g['components']} |")
@@ -111,6 +127,13 @@ def render(result: dict, roots: list[dict]) -> str:
         f"only through deps.dev, {cov['api_only']} only in the API, {cov['neither']} in neither.",
         f"- **Lost source links.** {x['packages_without_source']} package versions have no source repository in GUAC "
         f"({', '.join(f'{v} {k}' for k, v in x['packages_without_source_by_eco'].items())}), so they show up as unknown.",
+    ] + ([
+        f"- **Ambiguous source links.** deps.dev links {x['source_alternatives']} packages to more than one repo "
+        "(usually an old and a new home); the pipeline uses the one GUAC has a Scorecard for, then the first by name. "
+        + (f"For {x['source_alternatives_scores_differ']} of them the candidates' Scorecards differ."
+           if x["source_alternatives_scores_differ"] else
+           "Where more than one candidate has a Scorecard in GUAC, it is the same Scorecard."),
+    ] if x.get("source_alternatives") else []) + [
         f"- **Alias double counting.** GUAC stores {x['osv']['guac_raw_ids_vs_distinct'][0]} vulnerability IDs that collapse "
         f"to {x['osv']['guac_raw_ids_vs_distinct'][1]} distinct advisories once OSV aliases are merged.",
         f"- **OSV agreement.** {len(x['osv']['packages_count_disagrees'])} packages disagree between GUAC's OSV enrichment "

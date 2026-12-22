@@ -49,9 +49,15 @@ Well-scored roots with at least one weak dependency, for different cut-offs (GUA
 | >= 7 | 6/9 · 7/11 | 7/9 · 8/11 | 8/9 · 9/11 |
 | >= 8 | 2/3 · 2/2 | 2/3 · 2/2 | 2/3 · 2/2 |
 
+### Peer dependencies
+
+npm lists peer dependencies as requirements on the host project, not as packages the dependent installs. 7 edges in the npm SBOMs exist only because of a peer dependency. Leaving them out removes 0 packages from 0 trees ().
+
+Well-scored roots with a weak dependency, with and without peer edges: 7/9 and 7/9 (GUAC Scorecards), 8/11 and 8/11 (Scorecard API).
+
 ## Components the SBOM lists but does not link to the root
 
-Packages present in an SBOM but not reachable from its root through `dependsOn`, so they fall outside the tree used above. Syft links npm packages through `dependencies` only, so peer and optional dependencies that npm installs are listed without an edge.
+Packages present in an SBOM but not reachable from its root through `dependsOn`, so they fall outside the tree used above. Syft on its own links npm packages through `dependencies` only; the pipeline rebuilds npm edges from `package-lock.json`, so peer and optional dependencies that npm installs are linked.
 
 | Ecosystem | Roots with gaps | Unlinked / listed components |
 |---|---:|---:|
@@ -88,6 +94,6 @@ Same graph, two sources of enrichment: GUAC's built-in deps.dev and OSV enrichme
 - **Question 2 changes.** 5 of 24 roots change either their well-scored status or whether they have a weak dependency: webpack@5.113.0, mocha@12.0.3, fastapi@0.168.0, celery@5.7.0, go.uber.org/zap@v1.28.0.
 - **Coverage.** Of 287 mapped repos: 239 have a Scorecard in both, 3 only through deps.dev, 2 only in the API, 43 in neither.
 - **Lost source links.** 33 package versions have no source repository in GUAC (32 npm, 1 pypi), so they show up as unknown.
-- **Alias double counting.** GUAC stores 62 vulnerability IDs that collapse to 47 distinct advisories once OSV aliases are merged.
+- **Alias double counting.** GUAC stores 61 vulnerability IDs that collapse to 46 distinct advisories once OSV aliases are merged.
 - **OSV agreement.** 0 packages disagree between GUAC's OSV enrichment and a direct OSV query.
 - **Edges.** Every SBOM's declared edges came back out of GUAC unchanged.

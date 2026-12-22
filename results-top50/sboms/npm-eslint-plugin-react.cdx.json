@@ -11588,7 +11588,6 @@
    "ref": "pkg:npm/%40eslint-community/eslint-utils@4.10.1?package-id=3cdb04087c0ca8a6",
    "dependsOn": [
     "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
-    "pkg:npm/eslint-visitor-keys@4.2.1?package-id=86ebaf434de8a421",
     "pkg:npm/eslint@9.39.5?package-id=daa310e6abb64d9a"
    ]
   },
@@ -12029,7 +12028,6 @@
     "pkg:npm/debug@4.4.3?package-id=96b0606cb5228062",
     "pkg:npm/escape-string-regexp@4.0.0?package-id=187134a6087c893e",
     "pkg:npm/eslint-scope@8.4.0?package-id=22d8220afe39a5ff",
-    "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
     "pkg:npm/eslint-visitor-keys@4.2.1?package-id=86ebaf434de8a421",
     "pkg:npm/espree@10.4.0?package-id=5746f35763d604ff",
     "pkg:npm/esquery@1.7.0?package-id=91d7a515c5c689da",
@@ -12053,7 +12051,6 @@
    "dependsOn": [
     "pkg:npm/acorn-jsx@5.3.2?package-id=ce1cd2bfc526c0fd",
     "pkg:npm/acorn@8.19.2?package-id=9a8c2089c072244b",
-    "pkg:npm/eslint-visitor-keys@3.4.3?package-id=38ece9d4db0e79cb",
     "pkg:npm/eslint-visitor-keys@4.2.1?package-id=86ebaf434de8a421"
    ]
   },

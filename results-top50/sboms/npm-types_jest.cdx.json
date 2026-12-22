@@ -2503,7 +2503,6 @@
    "ref": "pkg:npm/chalk@4.1.2?package-id=aaa6fcec50031317",
    "dependsOn": [
     "pkg:npm/ansi-styles@4.3.0?package-id=d7348151a8592cc2",
-    "pkg:npm/ansi-styles@5.2.0?package-id=218f8392b3a7c957",
     "pkg:npm/supports-color@7.2.0?package-id=d0882ed73c03e5f3"
    ]
   },
@@ -2587,7 +2586,6 @@
    "ref": "pkg:npm/pretty-format@30.5.1?package-id=a19203f938451709",
    "dependsOn": [
     "pkg:npm/%40jest/schemas@30.5.0?package-id=6d6ebb14beeb5b2c",
-    "pkg:npm/ansi-styles@4.3.0?package-id=d7348151a8592cc2",
     "pkg:npm/ansi-styles@5.2.0?package-id=218f8392b3a7c957",
     "pkg:npm/react-is@18.3.1?package-id=756017d5bfb89c54",
     "pkg:npm/react-is@19.3.1?package-id=b3f9bbcfe3ad2441"

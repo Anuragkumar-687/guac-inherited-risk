@@ -194,3 +194,77 @@ class NpmEdgesTest(unittest.TestCase):
                              "node_modules/b": {"version": "2.0.0"}}}
         deps = {d["ref"]: d["dependsOn"] for d in sbom.add_npm_edges(bom, lock)["dependencies"]}
         self.assertEqual(deps[a["bom-ref"]], [b1["bom-ref"]])
+
+    def test_name_matched_links_are_replaced_by_the_resolved_copy(self):
+        # gulp: chokidar wants glob-parent ~5.1.2 (hoisted), glob-stream wants ^6.0.2 (nested);
+        # Syft links each of them to both copies.
+        chokidar, stream = comp("pkg:npm/chokidar@3.6.0"), comp("pkg:npm/glob-stream@8.0.4")
+        gp5, gp6, other = comp("pkg:npm/glob-parent@5.1.2"), comp("pkg:npm/glob-parent@6.0.2"), comp("pkg:npm/x@1.0.0")
+        both = [gp5["bom-ref"], gp6["bom-ref"]]
+        bom = {"metadata": {"component": chokidar}, "components": [stream, gp5, gp6, other],
+               "dependencies": [{"ref": chokidar["bom-ref"], "dependsOn": both},
+                                {"ref": stream["bom-ref"], "dependsOn": both},
+                                {"ref": other["bom-ref"], "dependsOn": [gp5["bom-ref"]]}]}
+        lock = {"packages": {
+            "node_modules/chokidar": {"version": "3.6.0", "dependencies": {"glob-parent": "~5.1.2"}},
+            "node_modules/glob-parent": {"version": "5.1.2"},
+            "node_modules/glob-stream": {"version": "8.0.4", "dependencies": {"glob-parent": "^6.0.2"}},
+            "node_modules/glob-stream/node_modules/glob-parent": {"version": "6.0.2"},
+        }}
+        deps = {d["ref"]: d["dependsOn"] for d in sbom.add_npm_edges(bom, lock)["dependencies"]}
+        self.assertEqual(deps[chokidar["bom-ref"]], [gp5["bom-ref"]])
+        self.assertEqual(deps[stream["bom-ref"]], [gp6["bom-ref"]])
+        self.assertEqual(deps[other["bom-ref"]], [gp5["bom-ref"]])  # not in the lockfile: Syft's edge stays
+
+    def test_only_edges_that_exist_just_because_of_a_peer_are_peer_edges(self):
+        plugin, eslint, both = comp("pkg:npm/eslint-plugin-x@1.0.0"), comp("pkg:npm/eslint@9.0.0"), comp("pkg:npm/y@1.0.0")
+        bom = {"metadata": {"component": plugin}, "components": [eslint, both], "dependencies": []}
+        lock = {"packages": {
+            "node_modules/eslint-plugin-x": {"version": "1.0.0", "dependencies": {"y": "^1"},
+                                             "peerDependencies": {"eslint": ">=9", "y": "^1"}},
+            "node_modules/eslint": {"version": "9.0.0", "peer": True},
+            "node_modules/y": {"version": "1.0.0"},
+        }}
+        self.assertEqual(sbom.npm_peer_edges(bom, lock), [["pkg:npm/eslint-plugin-x@1.0.0", "pkg:npm/eslint@9.0.0"]])
+
+
+class WithoutPeersTest(unittest.TestCase):
+    def test_question_2_without_peer_edges(self):
+        snap = {"sources": {"pkg:npm/root@1.0.0": "gh/root", "pkg:npm/host@1.0.0": "gh/host",
+                            "pkg:npm/weak@1.0.0": "gh/weak"},
+                "edges": [{"origin": "o", "from": "pkg:npm/root@1.0.0", "to": "pkg:npm/host@1.0.0", "type": "DIRECT"},
+                          {"origin": "o", "from": "pkg:npm/host@1.0.0", "to": "pkg:npm/weak@1.0.0", "type": "DIRECT"}]}
+        view = analyze.View(snap, {"gh/root": {"score": 8.0}, "gh/host": {"score": 8.0}, "gh/weak": {"score": 2.0}}, {}, {})
+        roots = [{"purl": "pkg:npm/root@1.0.0", "origin": "o"}]
+        trees = {"pkg:npm/root@1.0.0": analyze.tree(snap["edges"], "o", "pkg:npm/root@1.0.0")}
+        out = analyze.without_peers(roots, snap, trees, {"o": [["pkg:npm/root@1.0.0", "pkg:npm/host@1.0.0"]]},
+                                    {"guac": view})
+        self.assertEqual(out["peer_only_packages"], 2)
+        self.assertEqual(out["q2"]["guac"], {"well_scored": 1, "with_peers": 1, "without_peers": 0,
+                                             "changed": ["pkg:npm/root@1.0.0"]})
+
+
+class ExportTest(unittest.TestCase):
+    def test_package_linked_to_two_repos_gets_the_one_with_a_scorecard(self):
+        def pkg(name):
+            return {"type": "npm", "namespaces": [{"namespace": "", "names": [{"name": name, "versions": []}]}]}
+
+        def src(owner, name):
+            return {"namespaces": [{"namespace": f"github.com/{owner}", "names": [{"name": name}]}]}
+
+        class Fake:
+            def query(self, q):
+                if "IsDependency" in q:
+                    return {"IsDependency": []}
+                if "HasSourceAt" in q:
+                    return {"HasSourceAt": [{"package": pkg("glob-parent"), "source": src("gulpjs", "glob-parent")},
+                                            {"package": pkg("glob-parent"), "source": src("es128", "glob-parent")}]}
+                if "scorecards" in q:
+                    card = {"aggregateScore": 5.6, "timeScanned": "2026-08-24T00:00:00Z", "checks": []}
+                    return {"scorecards": [{"source": src("gulpjs", "glob-parent"), "scorecard": card}]}
+                return {"CertifyVuln": []}
+
+        snap = guac.export(Fake())
+        self.assertEqual(snap["sources"]["pkg:npm/glob-parent"], "github.com/gulpjs/glob-parent")
+        self.assertEqual(snap["source_alternatives"]["pkg:npm/glob-parent"],
+                         ["github.com/gulpjs/glob-parent", "github.com/es128/glob-parent"])

@@ -31,11 +31,14 @@ def package_name(purl: str) -> str:
     return purl.rsplit("@", 1)[0]
 
 
-def tree(edges: list[dict], origin: str, root: str) -> dict[str, int]:
-    """Shortest depth of every package reachable from root, using only this SBOM's declared edges."""
+def tree(edges: list[dict], origin: str, root: str, skip: frozenset = frozenset()) -> dict[str, int]:
+    """Shortest depth of every package reachable from root, using only this SBOM's declared edges.
+
+    `skip` holds (from, to) edges to leave out, such as npm peer dependencies.
+    """
     adj = defaultdict(set)
     for e in edges:
-        if e["origin"] == origin and e["type"] == "DIRECT":
+        if e["origin"] == origin and e["type"] == "DIRECT" and (e["from"], e["to"]) not in skip:
             adj[e["from"]].add(e["to"])
     depth = {root: 0}
     queue = deque([root])
@@ -152,6 +155,35 @@ def sensitivity(roots: list[dict], trees: dict[str, dict[str, int]], view: View,
             rows.append({"well_at_least": well, "weak_below": weak, "well_scored": len(well_roots),
                          "with_weak_dep": hit})
     return rows
+
+
+def without_peers(roots: list[dict], snapshot: dict, trees: dict[str, dict[str, int]],
+                  peer_edges: dict[str, list[list[str]]], views: dict[str, View]) -> dict:
+    """Question 2 again with npm peer-dependency edges left out of every tree.
+
+    A peer is a requirement on the host project rather than something the package installs,
+    so whether to count it is a judgment call; this shows how much it matters.
+    """
+    trimmed = {r["purl"]: tree(snapshot["edges"], r["origin"], r["purl"],
+                               frozenset(map(tuple, peer_edges.get(r["origin"], []))))
+               for r in roots}
+    dropped = {r["purl"]: len(trees[r["purl"]]) - len(trimmed[r["purl"]]) for r in roots}
+    q2 = {}
+    for name, view in views.items():
+        well = [r for r in roots if (c := view.card(r["purl"])) and c["score"] >= WELL]
+        def hit(t):
+            return sum(1 for r in well if any(view.status(p) == "weak" for p in t[r["purl"]] if p != r["purl"]))
+        q2[name] = {"well_scored": len(well), "with_peers": hit(trees), "without_peers": hit(trimmed),
+                    "changed": sorted(r["purl"] for r in well
+                                      if any(view.status(p) == "weak" for p in trees[r["purl"]] if p != r["purl"])
+                                      != any(view.status(p) == "weak" for p in trimmed[r["purl"]] if p != r["purl"]))}
+    return {
+        "peer_edges": sum(len(v) for v in peer_edges.values()),
+        "roots_with_peer_only_packages": sum(1 for v in dropped.values() if v),
+        "peer_only_packages": sum(dropped.values()),
+        "most_affected": sorted(([k, v] for k, v in dropped.items() if v), key=lambda kv: (-kv[1], kv[0]))[:6],
+        "q2": q2,
+    }
 
 
 def sbom_gaps(roots: list[dict], sboms: dict[str, dict], trees: dict[str, dict[str, int]], view: View) -> dict:
@@ -273,7 +305,7 @@ def crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edge
 
 
 def analyze(roots: list[dict], snapshot: dict, direct: dict, sbom_edges: dict[str, int],
-            sboms: dict[str, dict] | None = None) -> dict:
+            sboms: dict[str, dict] | None = None, peer_edges: dict[str, list[list[str]]] | None = None) -> dict:
     trees = {r["purl"]: tree(snapshot["edges"], r["origin"], r["purl"]) for r in roots}
     guac_view = View(snapshot, snapshot["scorecards"], snapshot["vulns"], direct["aliases"])
     direct_view = View(snapshot, direct["scorecards"], direct["vulns"], direct["aliases"])
@@ -286,7 +318,7 @@ def analyze(roots: list[dict], snapshot: dict, direct: dict, sbom_edges: dict[st
     for r in roots:
         by_eco[r["ecosystem"]].update(trees[r["purl"]])
 
-    return {
+    result = {
         "definitions": {"weak_below": WEAK, "well_scored_at_least": WELL, "check_fail_below": 5},
         "roots": len(roots),
         "q1_checks_guac": q1_checks(by_eco, guac_view),
@@ -298,3 +330,14 @@ def analyze(roots: list[dict], snapshot: dict, direct: dict, sbom_edges: dict[st
         "sbom_gaps": sbom_gaps(roots, sboms or {}, trees, guac_view),
         "crosscheck": crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edges, as_of),
     }
+    if "source_alternatives" in snapshot:
+        alts = snapshot["source_alternatives"]
+        cards = snapshot["scorecards"]
+        result["crosscheck"]["source_alternatives"] = len(alts)
+        # Do the candidates disagree on the Scorecard GUAC has for them?
+        result["crosscheck"]["source_alternatives_scores_differ"] = sum(
+            1 for repos in alts.values() if len({cards[r]["score"] for r in repos if r in cards}) > 1)
+    if peer_edges:
+        result["npm_peer_edges"] = without_peers(roots, snapshot, trees, peer_edges,
+                                                 {"guac": guac_view, "api": direct_view})
+    return result

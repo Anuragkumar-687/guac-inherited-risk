@@ -23,7 +23,7 @@
     "name": "eslint",
     "origin": "file:///sboms/npm-eslint.cdx.json",
     "purl": "pkg:npm/eslint@10.17.0",
-    "sbom_edges": 111,
+    "sbom_edges": 102,
     "version": "10.17.0"
   },
   {
@@ -68,7 +68,7 @@
     "name": "winston",
     "origin": "file:///sboms/npm-winston.cdx.json",
     "purl": "pkg:npm/winston@3.19.0",
-    "sbom_edges": 37,
+    "sbom_edges": 35,
     "version": "3.19.0"
   },
   {
