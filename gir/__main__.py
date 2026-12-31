@@ -139,7 +139,8 @@ def step_direct() -> None:
     roots = load("roots.lock.json")
     trees = [analyze.tree(snap["edges"], r["origin"], r["purl"]) for r in roots]
     packages = sorted({p for t in trees for p in t})
-    save("direct.json", direct.collect(snap, packages, RESULTS / "raw"))
+    earlier = load("direct.json") if (RESULTS / "direct.json").exists() else None
+    save("direct.json", direct.collect(snap, packages, RESULTS / "raw", earlier))
 
 
 def step_analyze() -> None:

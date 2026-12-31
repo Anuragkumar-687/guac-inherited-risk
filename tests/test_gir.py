@@ -1,6 +1,9 @@
+import tempfile
 import unittest
 
 from datetime import date
+from pathlib import Path
+from unittest import mock
 
 from gir import analyze, direct, guac, sbom
 
@@ -281,3 +284,49 @@ class ExportTest(unittest.TestCase):
         view = analyze.View(snap, {"github.com/gulpjs/glob-parent": {"score": 5.6}}, {}, {})
         self.assertEqual(view.status("pkg:npm/glob-parent@6.0.2"), "ok")
         self.assertEqual(view.status("pkg:npm/glob-parent@2.0.0"), "unknown")  # its own repo has no Scorecard
+
+
+class RepoNamesTest(unittest.TestCase):
+    def test_renames_are_followed_and_deleted_repos_left_out(self):
+        def post(query):
+            self.assertIn('repository(owner: "facebook", name: "react")', query)
+            return {"data": {"r0": {"nameWithOwner": "react/react"}, "r1": None},
+                    "errors": [{"type": "NOT_FOUND", "message": "gone"}]}
+
+        names = direct.github_names(["github.com/facebook/react", "github.com/o/gone", "gitlab.com/o/x"], post)
+        self.assertEqual(names, {"github.com/facebook/react": "github.com/react/react"})
+
+    def test_other_lookup_errors_are_raised(self):
+        with self.assertRaises(RuntimeError):
+            direct.github_names(["github.com/o/x"], lambda q: {"data": {"r0": None}, "errors": [{"type": "FORBIDDEN"}]})
+
+    def test_top_up_run_keeps_spellings_and_as_of_date(self):
+        spelled = "github.com/Raynos/for-each"  # the repo has since moved to ljharb/for-each
+        urls = {direct.SCORECARD_API + spelled: {"score": 3.4, "date": "2026-12-01", "checks": []},
+                direct.SCORECARD_API + "github.com/o/late": {"score": 5.0, "date": "2026-12-28", "checks": []}}
+        snap = {"sources": {"pkg:npm/for-each": "github.com/raynos/for-each", "pkg:npm/late": "github.com/o/late"}}
+        earlier = {"as_of": "2026-12-14", "scorecard_names": {"github.com/raynos/for-each": spelled}, "scorecards": {}}
+        with mock.patch.object(direct.Fetcher, "get", lambda self, url, body=None: urls.get(url)), \
+                mock.patch.object(direct, "github_names", lambda repos: {"github.com/raynos/for-each": "github.com/ljharb/for-each"}), \
+                tempfile.TemporaryDirectory() as tmp:
+            out = direct.collect(snap, [], Path(tmp), earlier)
+        self.assertEqual(out["scorecards"]["github.com/raynos/for-each"]["score"], 3.4)
+        self.assertEqual(out["as_of"], "2026-12-14")
+        self.assertEqual(out["repo_names"], {"github.com/raynos/for-each": "github.com/ljharb/for-each"})
+
+    def test_folder_links_point_at_the_repo(self):
+        self.assertEqual(direct.repo_root("github.com/babel/babel/tree/master/packages/babel-core"), "github.com/babel/babel")
+        self.assertEqual(direct.repo_root("go.googlesource.com/text"), "go.googlesource.com/text")
+
+    def test_all_names_of_a_repo_share_its_scorecard(self):
+        old, new = "github.com/facebook/react", "github.com/react/react"
+        snap = {"sources": {"pkg:npm/react": new, "pkg:npm/react-is": old}, "scorecards": {old: {"score": 7.0, "date": "2026-08-24"}}}
+        merged, api = analyze.merge_repo_names(snap, {"scorecards": {old: {"score": 7.3, "date": "2026-12-14"}, new: None},
+                                                      "repo_names": {old: new}})
+        self.assertEqual(set(merged["sources"].values()), {new})
+        self.assertEqual(analyze.View(merged, merged["scorecards"], {}, {}).card("pkg:npm/react@19.0.0")["score"], 7.0)
+        self.assertEqual(api["scorecards"], {new: {"score": 7.3, "date": "2026-12-14"}})
+
+    def test_newest_scorecard_wins(self):
+        cards = {"old": {"score": 1.0, "date": "2026-11-01"}, "new": {"score": 2.0, "date": "2026-01-01"}}
+        self.assertEqual(analyze.merge_cards(cards, {"old": "new"})["new"]["score"], 1.0)

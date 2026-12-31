@@ -140,9 +140,9 @@ def export(client: Client) -> dict:
             }
 
     # GUAC's deps.dev ingest attaches each version's source repo to the package name
-    # (PkgMatchTypeAllVersions), so a package whose versions were published from different
-    # repos ends up linked to all of them (glob-parent 2.0.0 from es128, 5.x and 6.x from
-    # gulpjs). Those names get no name-level link here; version_sources() fills in the
+    # (PkgMatchTypeAllVersions), so a package whose versions name different repos ends up
+    # linked to all of them (@jridgewell/trace-mapping 0.3.9 from its own repo, 0.3.31 from
+    # jridgewell/sourcemaps). Those names get no name-level link here; version_sources() fills in the
     # repo of each version instead.
     snap["source_alternatives"] = {}
     for purl, repos in sorted(linked.items()):
@@ -190,4 +190,3 @@ def version_sources(snap: dict, packages: list[str], fetch) -> dict[str, str | N
         if repo:
             snap["sources"][purl] = repo
     return found
-

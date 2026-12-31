@@ -127,12 +127,16 @@ def render(result: dict, roots: list[dict]) -> str:
         f"only through deps.dev, {cov['api_only']} only in the API, {cov['neither']} in neither.",
         f"- **Lost source links.** {x['packages_without_source']} package versions have no source repository in GUAC "
         f"({', '.join(f'{v} {k}' for k, v in x['packages_without_source_by_eco'].items())}), so they show up as unknown.",
+        f"- **Repository names.** GUAC's source links use {x['repo_names']['linked']} names for "
+        f"{x['repos_mapped']} repositories: {x['repo_names']['folder_links']} are links into a folder of a repo and "
+        f"{x['repo_names']['renamed']} are old names of renamed repos. They are merged before anything is counted.",
     ] + ([
         f"- **Per-version source repos.** GUAC attaches each version's source repo to the package name, so "
-        f"{vs['packages']} packages whose versions were published from different repos are linked to all of them. "
+        f"{vs['packages']} packages whose versions name different repos are linked to all of them. For "
+        f"{vs['same_repo']} of these the names are old and new names of one repo. "
         f"The pipeline looks up the repo of each of their {vs['versions']} versions on deps.dev instead"
         + (f" ({vs['without_repo']} have none)" if vs["without_repo"] else "")
-        + f"; {len(vs['guac_without_scorecard'])} of those repos have no Scorecard in GUAC, so the versions count as "
+        + f"; {len(vs['guac_without_scorecard'])} versions come from a repo with no Scorecard in GUAC and count as "
         "unknown rather than borrowing another repo's score"
         + (": " + ", ".join(short(p) for p in vs["guac_without_scorecard"]) if vs["guac_without_scorecard"] else "")
         + ".",

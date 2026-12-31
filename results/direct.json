@@ -233,6 +233,16 @@
       "GO-2026-7052"
     ]
   },
+  "as_of": "2026-12-14",
+  "repo_names": {
+    "github.com/epoberezkin/ajv-keywords": "github.com/ajv-validator/ajv-keywords",
+    "github.com/facebook/jest": "github.com/jestjs/jest",
+    "github.com/jonschlinkert/is-extglob": "github.com/micromatch/is-extglob",
+    "github.com/ljharb/es-object-atoms": "github.com/es-shims/es-object-atoms",
+    "github.com/npm/wrappy": "github.com/isaacs/wrappy",
+    "github.com/raynos/function-bind": "github.com/ljharb/function-bind",
+    "github.com/visionmedia/node-cookie-signature": "github.com/tj/node-cookie-signature"
+  },
   "scorecard_names": {
     "github.com/3rd-eden/fn.name": "github.com/3rd-Eden/fn.name",
     "github.com/3rd-eden/kuler": "github.com/3rd-Eden/kuler",

@@ -94,6 +94,7 @@ Same graph, two sources of enrichment: GUAC's built-in deps.dev and OSV enrichme
 - **Question 2 changes.** 5 of 24 roots change either their well-scored status or whether they have a weak dependency: webpack@5.113.0, mocha@12.0.3, fastapi@0.168.0, celery@5.7.0, go.uber.org/zap@v1.28.0.
 - **Coverage.** Of 287 mapped repos: 239 have a Scorecard in both, 3 only through deps.dev, 2 only in the API, 43 in neither.
 - **Lost source links.** 33 package versions have no source repository in GUAC (32 npm, 1 pypi), so they show up as unknown.
+- **Repository names.** GUAC's source links use 287 names for 287 repositories: 0 are links into a folder of a repo and 7 are old names of renamed repos. They are merged before anything is counted.
 - **Alias double counting.** GUAC stores 61 vulnerability IDs that collapse to 46 distinct advisories once OSV aliases are merged.
 - **OSV agreement.** 0 packages disagree between GUAC's OSV enrichment and a direct OSV query.
 - **Edges.** Every SBOM's declared edges came back out of GUAC unchanged.

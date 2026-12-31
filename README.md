@@ -12,13 +12,13 @@ compared with calling the Scorecard API and OSV directly, as most quick pilots d
 
 ## At a glance
 
-On the 50 most depended-on packages per ecosystem (147 roots, 1,687 package versions, 980 repos):
+On the 50 most depended-on packages per ecosystem (147 roots, 1,687 package versions, 907 repos):
 
-- **Hidden dependency risk.** 20 of the 37 well-scored roots (Scorecard >= 7) depend on at least one
+- **Hidden dependency risk.** 20 of the 39 well-scored roots (Scorecard >= 7) depend on at least one
   weak package, and 8 on a package with a known OSV advisory. Depending on the thresholds, that is
-  anywhere from 15 to 22 of 37 ([table](#thresholds)).
+  anywhere from 15 to 22 of 39 ([table](#thresholds)).
 - **The data source matters.** Through GUAC, Scorecards come from deps.dev and are dated 2026-08-24.
-  Against the Scorecard API, 49 repos cross the "< 5" line and 25 of 147 roots change their answer.
+  Against the Scorecard API, 47 repos cross the "< 5" line and 25 of 147 roots change their answer.
 - **Missing data has causes.** 150 package versions lose their source link in GUAC because of URL forms
   it rejects. Syft's npm SBOMs left 1,283 installed peer and optional dependencies unlinked from the
   root and linked some packages to the wrong copy of a dependency; the pipeline now builds npm edges
@@ -62,6 +62,7 @@ and GUAC's `guacone`/`guacgql`:
 brew install syft
 go install github.com/guacsec/guac/cmd/guacone@v1.1.0
 go install github.com/guacsec/guac/cmd/guacgql@v1.1.0
+export GITHUB_TOKEN=...     # for the direct step, to follow renamed repos
 python3 -m gir all          # or: sbom | guac | direct | analyze
 python3 -m gir top 50       # roots-top50.json from ecosyste.ms
 python3 -m gir all --roots roots-top50.json --results results-top50
@@ -108,20 +109,23 @@ Setup pitfalls worth knowing:
   (ossf/wg-bear#101). `pycqa/isort` returns a 2022-08-15 result and `peculiarventures/x509`
   returns 404, while `PyCQA/isort` and `PeculiarVentures/x509` return current ones. The
   direct step retries with GitHub's own spelling when a lookup 404s or is more than a year
-  old (set `GITHUB_TOKEN` for the GitHub API).
+  old.
+- One repository can have several names in GUAC: an old name, a new one, and links into its
+  folders (`babel/babel/tree/master/packages/...`). The direct step asks GitHub for the current name
+  of each, and the analysis merges them, Scorecards included. This needs `GITHUB_TOKEN`.
 
 ## At 147 roots
 
-The same effects hold on the larger sample (1,687 package versions, 980 repos):
+The same effects hold on the larger sample (1,687 package versions, 907 repos):
 
-- GUAC's Scorecards: median age 112 days vs 14 for the API; 49 repos cross the < 5
+- GUAC's Scorecards: median age 112 days vs 14 for the API; 47 repos cross the < 5
   threshold and 25 of 147 roots change their question 2 classification.
 - 150 package versions have no source link in GUAC v1.1.0 (123 npm, 23 PyPI, 4 Go). With
   guacsec/guac#3363 and #3364 applied, 32 remained in the Dec 16 run, and GUAC ingested 963
   Scorecards instead of 858.
 - Shared weak points show up in npm: `picocolors` (Scorecard 3.2) is in 18 of 50 root
   trees, `escape-string-regexp` (3.7) and `supports-color` (4.2) in 16, `js-tokens` (2.9) in 15.
-- Alias double counting is small here (66 IDs, 65 advisories); the 24-root figure was
+- Alias double counting is small here (64 IDs, 63 advisories); the 24-root figure was
   driven by `golang.org/x` modules.
 - Ranking by dependents favours npm build tooling (typescript, eslint, babel), and only
   17 of the 49 Go roots have any module dependencies.
@@ -135,8 +139,8 @@ The definitions used everywhere else are the middle cell.
 
 | Well-scored at | weak < 4 | weak < 5 | weak < 6 |
 |---|---:|---:|---:|
-| >= 6 | 27/64 · 23/59 | 34/64 · 28/59 | 37/64 · 30/59 |
-| >= 7 | 15/37 · 13/37 | **20/37** · 17/37 | 22/37 · 18/37 |
+| >= 6 | 28/67 · 26/64 | 35/67 · 31/64 | 38/67 · 33/64 |
+| >= 7 | 15/39 · 13/39 | **20/39** · 17/39 | 22/39 · 18/39 |
 | >= 8 | 4/12 · 5/15 | 6/12 · 7/15 | 7/12 · 8/15 |
 
 The answer to question 2 moves more with the weak cut-off than with the data source, so the study
@@ -156,7 +160,7 @@ matched by name. PyPI and Go SBOMs had none. `rollup` is the example raised on o
 The pipeline now adds the missing edges from `package-lock.json` (`sbom.add_npm_edges`), the same way it
 uses `go mod graph` for Go, and every unlinked component is now in a tree. The Syft side is anchore/syft#5746. GUAC keeps all the added
 edges. The trees grow from 1,473 to 1,687 package versions. Which well-scored roots have a weak
-dependency does not change with GUAC's Scorecards (20 of 37), but with the Scorecard API it goes from
+dependency does not change with GUAC's Scorecards (20 of 37 in that run), but with the Scorecard API it goes from
 16 to 17 (rollup), and the shared weak points get sharper: `picocolors` goes from 13 to 18 npm trees.
 
 Syft also links npm packages to their dependencies by name, so when a lockfile has two versions of
@@ -173,7 +177,7 @@ edges that exist only because of a peer to `peer_edges.json`; the report gives q
 without them. In the 147-root run, 226 edges are peer-only, and leaving them out removes 1,077 packages
 from 17 trees (`ts-jest` loses 300, since `jest`, `babel-jest`, `@babel/core` and `typescript` are its
 peers). Question 2 is the same either way:
-20 of 37 with GUAC's Scorecards, 17 of 37 with the API.
+20 of 39 with GUAC's Scorecards, 17 of 39 with the API.
 
 ## Corrections
 
@@ -193,8 +197,8 @@ peers). Question 2 is the same either way:
 - 2026-12-23, later: package versions are now scored against the repo they were published from.
   GUAC's deps.dev ingest attaches each version's source repo to the package name
   (`PkgMatchTypeAllVersions` in `pkg/ingestor/parser/deps_dev/deps_dev.go`), so a package whose
-  versions came from different repos is linked to all of them: 14 npm packages in the 147-root run,
-  such as `glob-parent` (2.0.0 from `es128/glob-parent`, 5.1.2 and 6.0.2 from `gulpjs/glob-parent`).
+  versions name different repos is linked to all of them: 14 npm packages in the 147-root run
+  (10 of them turned out to be renames of one repo, see the next entry).
   Earlier runs scored every version against whichever repo the export kept, and the first commit of
   the day picked the one with a Scorecard, which gave `@jridgewell/trace-mapping` 0.3.31 the 2.8 of
   its old repo although it is published from `jridgewell/sourcemaps`, which has no Scorecard in GUAC.
@@ -203,6 +207,18 @@ peers). Question 2 is the same either way:
   repo count goes from 967 to 980 and 49 repos cross the weak line against the API (was 47). At the
   default thresholds question 2 is unchanged (20 of 37 with GUAC's Scorecards, 17 of 37 with the API);
   together with the OSV changes, the weak < 4 column of the threshold table is 1–2 higher than on Dec 16.
+- 2026-12-31: repositories are now counted once, whatever name a package uses for them. GUAC's source
+  links in the 147-root run use 980 names for 907 repos: 55 are old names of renamed repos and 63 are
+  links into a folder, mostly Babel 6 packages. This was wrong in every earlier version, and the
+  previous entry made it worse by treating renames such as `es128/glob-parent` and
+  `gulpjs/glob-parent` as different repos. What changes:
+  - 39 roots are well-scored, not 37, so question 2 is 20 of 39 (17 of 39 with the API). `react` and
+    `react-dom` point to `react/react`, but the Scorecard (7.0) is still published under
+    `facebook/react`. Neither has a weak dependency.
+  - 47 repos cross the weak line against the API, not 49; the other two were counted under both names.
+  - `jest-worker` 30.5.1 gets jest's 6.1, so 6 of the 32 versions are unknown, not 7.
+
+  The 25 roots that change their answer, the peer comparison and the 24-root results stay the same.
 
 ## Limitations
 
@@ -211,6 +227,8 @@ peers). Question 2 is the same either way:
 - PyPI resolution uses `uv lock` with `requires-python >= 3.12` and includes optional
   markers as uv resolves them; npm uses `--package-lock-only`, so dev dependencies of the
   root are excluded but optional peer dependencies may be included.
+- A renamed repo is matched to a Scorecard under its old name only if some package in the run still
+  uses that name.
 - Go edges are module-requirement edges from `go mod graph`, not package imports.
 - A dependency's Scorecard describes its repository's default branch today, not the
   version in use.

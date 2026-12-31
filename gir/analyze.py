@@ -243,6 +243,27 @@ def days_between(a: str, b: str) -> int:
     return (date.fromisoformat(b) - date.fromisoformat(a)).days
 
 
+def merge_cards(cards: dict, names: dict[str, str]) -> dict:
+    """Scorecards keyed by current repo name: the newest one, preferring the current name's on a tie."""
+    out: dict = {}
+    for repo in sorted(cards, key=lambda r: (r in names, r)):
+        card, name = cards[repo], names.get(repo, repo)
+        if card and (not out.get(name) or card["date"] > out[name]["date"]):
+            out[name] = card
+        else:
+            out.setdefault(name, None)
+    return out
+
+
+def merge_repo_names(snapshot: dict, direct: dict) -> tuple[dict, dict]:
+    """Treat every name of a repository (old names, links into its folders) as one repository."""
+    names = direct.get("repo_names", {})
+    snapshot = {**snapshot, "scorecards": merge_cards(snapshot["scorecards"], names)}
+    for key in ("sources", "version_sources"):
+        snapshot[key] = {p: names.get(r, r) for p, r in snapshot.get(key, {}).items()}
+    return snapshot, {**direct, "scorecards": merge_cards(direct["scorecards"], names)}
+
+
 def crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edges, as_of: str) -> dict:
     repos = sorted(set(snapshot["sources"].values()))
     g, d = guac_view.cards, direct_view.cards
@@ -306,13 +327,15 @@ def crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edge
 
 def analyze(roots: list[dict], snapshot: dict, direct: dict, sbom_edges: dict[str, int],
             sboms: dict[str, dict] | None = None, peer_edges: dict[str, list[list[str]]] | None = None) -> dict:
+    linked = set(snapshot["sources"].values())
+    snapshot, direct = merge_repo_names(snapshot, direct)
     trees = {r["purl"]: tree(snapshot["edges"], r["origin"], r["purl"]) for r in roots}
     guac_view = View(snapshot, snapshot["scorecards"], snapshot["vulns"], direct["aliases"])
     direct_view = View(snapshot, direct["scorecards"], direct["vulns"], direct["aliases"])
 
-    # Ages are measured against the day the Scorecard API was queried (its newest result),
-    # so rerunning the analysis later gives the same numbers.
-    as_of = max((c["date"] for c in direct["scorecards"].values() if c), default=date.today().isoformat())
+    # Ages are measured against the day the Scorecard API was queried (its newest result at
+    # the time), so rerunning the analysis later gives the same numbers.
+    as_of = direct.get("as_of") or date.today().isoformat()
 
     by_eco: dict[str, set[str]] = defaultdict(set)
     for r in roots:
@@ -330,10 +353,18 @@ def analyze(roots: list[dict], snapshot: dict, direct: dict, sbom_edges: dict[st
         "sbom_gaps": sbom_gaps(roots, sboms or {}, trees, guac_view),
         "crosscheck": crosscheck(roots, trees, snapshot, direct, guac_view, direct_view, sbom_edges, as_of),
     }
+    names = direct.get("repo_names", {})
+    result["crosscheck"]["repo_names"] = {
+        "linked": len(linked),
+        "folder_links": sum(1 for r in linked if r.startswith("github.com/") and r.count("/") > 2),
+        "renamed": sum(1 for r in linked if r in names and r.count("/") == 2),
+    }
     if snapshot.get("source_alternatives"):
-        found = snapshot.get("version_sources", {})
+        found = snapshot["version_sources"]
         result["crosscheck"]["version_sources"] = {
             "packages": len(snapshot["source_alternatives"]),
+            "same_repo": sum(1 for repos in snapshot["source_alternatives"].values()
+                             if len({names.get(r, r) for r in repos}) == 1),
             "versions": len(found),
             "without_repo": sum(1 for r in found.values() if not r),
             "guac_without_scorecard": sorted(p for p, r in found.items() if r and r not in snapshot["scorecards"]),
