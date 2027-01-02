@@ -1,4 +1,9 @@
+import io
+import subprocess
+import tempfile
 import unittest
+from contextlib import redirect_stderr
+from pathlib import Path
 from unittest.mock import patch
 
 from gir import check_npm
@@ -67,9 +72,26 @@ class CheckNpmTest(unittest.TestCase):
         self.bom["components"].pop()
         self.assertEqual(check_npm.compare(self.bom, self.rows)["missing_components"], ["pkg:npm/fsevents@2.3.3"])
 
-    def test_duplicate_installations_are_ambiguous(self):
-        self.rows[-1]["version"] = "5.1.2"
-        with self.assertRaisesRegex(ValueError, "multiple installed"):
+    def test_copies_of_one_version_contribute_all_their_children(self):
+        # The two copies resolve different glob-parent versions but share fsevents.
+        self.rows.append(row("fsevents", "fsevents@2.3.3"))
+        self.rows[1]["to"].append("node_modules/fsevents")
+        self.rows[2]["to"].append("node_modules/glob-stream/node_modules/chokidar")
+        self.rows.append(row("glob-stream/node_modules/chokidar", "chokidar@3.6.0",
+                             "glob-stream/node_modules/glob-parent", "fsevents"))
+        self.bom["dependencies"][3]["dependsOn"].append("a")
+        result = check_npm.compare(self.bom, self.rows)
+        self.assertFalse(result["matches"])
+        self.assertEqual(result["missing_edges"], [("pkg:npm/chokidar@3.6.0", "pkg:npm/glob-parent@6.0.2")])
+
+        self.bom["dependencies"][2]["dependsOn"].append("new")
+        result = check_npm.compare(self.bom, self.rows)
+        self.assertTrue(result["matches"])
+        self.assertEqual(result["installed_edges"], 7)
+
+    def test_duplicate_query_location_is_ambiguous(self):
+        self.rows.append(self.rows[-1])
+        with self.assertRaisesRegex(ValueError, "duplicate npm query location"):
             check_npm.compare(self.bom, self.rows)
 
     def test_duplicate_refs_for_one_version_are_ambiguous(self):
@@ -88,6 +110,20 @@ class CheckNpmTest(unittest.TestCase):
         for bad in ("linux", "linux//glibc", "linux/x64/glibc/extra"):
             with self.assertRaises(ValueError):
                 check_npm.target_flags(bad)
+
+    @patch("gir.check_npm.run")
+    def test_ci_failure_includes_npm_stderr(self, run):
+        detail = "npm error package.json and package-lock.json are not in sync"
+        run.side_effect = ["10.9.8", subprocess.CalledProcessError(1, ["npm", "ci"], stderr=detail + "\n")]
+        stderr = io.StringIO()
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ("sbom.json", "package.json", "package-lock.json"):
+                (Path(tmp) / name).write_text("{}")
+            argv = ["gir.check_npm", str(Path(tmp) / "sbom.json"), tmp]
+            with patch("sys.argv", argv), redirect_stderr(stderr), self.assertRaises(SystemExit) as exit_code:
+                check_npm.main()
+        self.assertEqual(exit_code.exception.code, 2)
+        self.assertIn(detail, stderr.getvalue())
 
     @patch("gir.check_npm.run")
     def test_ci_runs_in_disposable_directory_with_scripts_disabled(self, run):

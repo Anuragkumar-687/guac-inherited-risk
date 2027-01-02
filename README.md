@@ -95,15 +95,22 @@ They describe installation layouts and cannot establish native runtime behavior.
 The JSON includes the npm version and lockfile hash. For each target,
 `sbom_reachable_edges` counts links from the study root across the full SBOM.
 `installed_edges` follows `npm query '*'` locations from that root. Both
-exclude the wrapper. Missing components, missing edges and extra links between
+exclude the wrapper. If npm installs the same name and version in several
+locations, the check resolves each copy's children separately and combines
+their links to match the SBOM's single entry for that version. Each distinct
+parent and child version pair counts once.
+
+Missing components, missing edges and extra links between
 installed versions fail the check. For example, linking a parent to both
 versions of `glob-parent` when it resolves only one produces an extra edge.
 Links from installed parents to packages outside that target appear separately
 in `outside_target_edges` and can be valid for other platforms.
 
 Exit codes are 0 for a match on every target, 1 for a mismatch and 2 for
-unusable input or a failed command. The check rejects ambiguous copies of the
-same name and version. It leaves the SBOM and the study reports unchanged.
+unusable input or a failed command. Failed npm commands include npm's stderr
+when available. Duplicate query locations and multiple SBOM references for
+one name and version remain ambiguous and fail the check. The SBOM and study
+reports stay unchanged.
 
 ## What going through GUAC changes
 

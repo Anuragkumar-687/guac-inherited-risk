@@ -66,8 +66,7 @@ def installed_graph(rows: list[dict], root: str) -> tuple[set[str], set[tuple[st
         pending.extend(row["to"])
     if keys[start] != root:
         raise ValueError(f"installed {keys[start]}, expected {root}")
-    if len(set(keys.values())) != len(keys):
-        raise ValueError("multiple installed locations for one npm name and version")
+    # Resolve children at each location, then combine edges by package name and version.
     edges = {(key, keys[child]) for path, key in keys.items() for child in by_path[path]["to"]}
     return set(keys.values()), edges
 
@@ -138,7 +137,10 @@ def main() -> int:
         results = {t: compare(bom, install(manifest, lock, flags)) for t, flags in targets.items()}
         print(json.dumps({"npm": npm, "lock_sha256": hashlib.sha256(lock).hexdigest(), "targets": results}, indent=2))
         return 0 if all(r["matches"] for r in results.values()) else 1
-    except (OSError, AttributeError, KeyError, TypeError, ValueError, subprocess.CalledProcessError) as err:
+    except subprocess.CalledProcessError as err:
+        detail = (err.stderr or "").strip()
+        parser.error(f"{err}\n{detail}" if detail else str(err))
+    except (OSError, AttributeError, KeyError, TypeError, ValueError) as err:
         parser.error(str(err))
 
 
