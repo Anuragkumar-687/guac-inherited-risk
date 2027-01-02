@@ -73,6 +73,46 @@ The SBOMs, GUAC export (`snapshot.json`), direct-API responses (`raw/`) and anal
 are committed, so `python3 -m gir analyze` reproduces the report offline. CI checks that it
 reproduces byte for byte on every push.
 
+### Check npm edges against an installation
+
+After the `sbom` step, use the **same** workspace and anchored SBOM to check which
+exact parent and child versions npm linked. For example, for a locally generated
+Rollup run with `--results results-top50`:
+
+```bash
+python3 -m gir.check_npm results-top50/sboms/npm-rollup.cdx.json .work/npm-rollup \
+  --target host --target linux/x64/glibc --target win32/x64
+```
+
+This optional check needs npm (tested with 10.9.8 and 11.6.2). The repository
+doesn't include the original lockfiles. Resolving the same root again can change
+transitive versions. Use a trusted workspace. Each target gets a temporary copy
+of only `package.json` and `package-lock.json`. The check runs `npm ci` with
+lifecycle scripts disabled, dev dependencies omitted and peers and optionals
+included. It may download packages. The default target is the host. Other
+targets use npm's OS, CPU and optional libc overrides on the same machine.
+They describe installation layouts and cannot establish native runtime behavior.
+
+The JSON includes the npm version and lockfile hash. For each target,
+`sbom_reachable_edges` counts links from the study root across the full SBOM.
+`installed_edges` follows `npm query '*'` locations from that root. Both
+exclude the wrapper. If npm installs the same name and version in several
+locations, the check resolves each copy's children separately and combines
+their links to match the SBOM's single entry for that version. Each distinct
+parent and child version pair counts once.
+
+Missing components, missing edges and extra links between
+installed versions fail the check. For example, linking a parent to both
+versions of `glob-parent` when it resolves only one produces an extra edge.
+Links from installed parents to packages outside that target appear separately
+in `outside_target_edges` and can be valid for other platforms.
+
+Exit codes are 0 for a match on every target, 1 for a mismatch and 2 for
+unusable input or a failed command. Failed npm commands include npm's stderr
+when available. Duplicate query locations and multiple SBOM references for
+one name and version remain ambiguous and fail the check. The SBOM and study
+reports stay unchanged.
+
 ## What going through GUAC changes
 
 From the 2026-12-13 run, with Scorecard API lookups redone on 2026-12-14 (details in the report):
